@@ -1,0 +1,22 @@
+# Signing material. This repo is public: none of this may ever be committed.
+*.keystore
+*.jks
+*.p12
+*.pem
+keystore.properties
+play-service-account*.json
+.env
+.env.*
+
+# Build output
+*.aab
+*.apk
+*.idsig
+build/
+.gradle/
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.DS_Store
