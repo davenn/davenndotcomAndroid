@@ -96,7 +96,8 @@ public final class TripActivity extends Activity {
             Ui.text(this, card, "✈  " + f.from + " → " + f.to, 18, Ui.TEXT);
             String line = f.status.equals("done") ? (f.airline + " " + f.number).trim()
                     : f.status.equals("choose") ? "Which flight was it? Tap to choose"
-                    : f.status.equals("unknown") ? "Flight not found. Tap to add it" : "Flight number usually arrives the next day";
+                    : f.status.equals("unknown") ? "Flight not found. Tap to add it" : db.meta("fa_key", "").isEmpty()
+                    ? "Add a FlightAware key to get the flight number" : "Looking up the flight number";
             Ui.text(this, card, Tracker.date(this, f) + "   " + line, 15, Ui.MUTED);
             card.setOnClickListener(v -> edit(f));
         }
@@ -139,6 +140,7 @@ public final class TripActivity extends Activity {
             else if (i == n + 2) run(() -> Tracker.answer(this, f.id, "connection"));
             else run(() -> {
                 Notify.cancel(this, f.id);
+                Notify.cancelChoice(this, f.id);
                 db.delete(f);
                 if (db.flights("trip = ?", trip.id).isEmpty()) Tracker.deleteTrip(this, trip);
             });

@@ -92,10 +92,10 @@ public final class MainActivity extends Activity {
                 startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://davenn.com/travelbuddy.html"))));
         if (db.home() != null) Ui.button(this, more, "Change home", v -> askHome());
         if (db.meta("token", null) != null) Ui.button(this, more, "Sign out of davenn.com", v -> signOut());
-        Ui.button(this, more, "OpenSky key", v -> askOpenSky());
+        if (!db.meta("fa_key", "").isEmpty()) Ui.button(this, more, "Change FlightAware key", v -> askKey());
         String status = "";
         if (db.meta("sync_status", null) != null) status += "davenn.com: " + db.meta("sync_status", "") + "\n";
-        if (db.meta("sky_status", null) != null) status += "Flight lookup: " + db.meta("sky_status", "") + "\n";
+        if (db.meta("fa_status", null) != null) status += "Flight lookup: " + db.meta("fa_status", "") + "\n";
         List<Fix> last = db.fixes(System.currentTimeMillis() - 86_400_000, Long.MAX_VALUE);
         status += last.isEmpty() ? "No location checked in the last day" : "Last location check: "
                 + DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(new Date(last.get(last.size() - 1).t));
@@ -137,6 +137,12 @@ public final class MainActivity extends Activity {
             why = "Use your Flight Tracker account, so new trips join the flights you already logged.";
             button = "Sign in";
             go = this::askSignIn;
+        } else if (db.meta("fa_key", "").isEmpty()) {
+            title = "Get flight numbers";
+            why = "FlightAware can tell which flight you were on, usually within the hour. It needs a free personal key. "
+                    + "Trips are logged without it too.";
+            button = "Add FlightAware key";
+            go = this::askKey;
         } else {
             return;
         }
@@ -221,17 +227,18 @@ public final class MainActivity extends Activity {
         });
     }
 
-    private void askOpenSky() {
+    private void askKey() {
         LinearLayout l = Ui.column(this, 20);
-        EditText id = field(l, "Client ID", false), secret = field(l, "Client secret", true);
-        id.setText(db.meta("sky_id", ""));
-        new AlertDialog.Builder(this).setTitle("OpenSky key")
-                .setMessage("OpenSky finds your flight number. Make a free account at opensky-network.org, "
-                        + "create an API client on the account page, and paste its ID and secret here.").setView(l)
+        EditText key = field(l, "API key", true);
+        new AlertDialog.Builder(this).setTitle("FlightAware key")
+                .setMessage("Make a Personal AeroAPI account at flightaware.com/aeroapi, create a key, and paste it here. "
+                        + "It stays on this phone. The app stops at $4 of lookups a month, under FlightAware's $5 free amount.")
+                .setView(l)
                 .setPositiveButton("Save", (d, w) -> {
-                    db.setMeta("sky_id", id.getText().toString().trim());
-                    String s = secret.getText().toString().trim();
-                    if (!s.isEmpty()) db.setMeta("sky_secret", s);
+                    String k = key.getText().toString().trim();
+                    if (k.isEmpty()) return;
+                    db.setMeta("fa_key", k);
+                    db.setMeta("fa_status", null);
                     db.lookUpNow();
                     background(() -> Tracker.online(getApplicationContext()));
                 }).setNegativeButton("Cancel", null).show();

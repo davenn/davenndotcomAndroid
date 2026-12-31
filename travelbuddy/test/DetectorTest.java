@@ -121,18 +121,19 @@ public final class DetectorTest {
         check("drive ends and miles", true, "PHX".equals(d.get(0).from) && d.get(0).to == null && "PHX".equals(d.get(1).to)
                 && Math.abs(d.get(0).km - real) < 25 && Math.abs(d.get(1).km - real) < 25 && Math.abs(d.get(0).lat - CHINO[0]) < .1);
 
+        List<String> none = new ArrayList<>();
         List<Matcher.Seen> seen = Arrays.asList(
-                new Matcher.Seen("SWA1422 ", "KPHX", "KDEN", 10_000, 16_000),
-                new Matcher.Seen("UAL389", "KPHX", "KDEN", 13_000, 19_500),
-                new Matcher.Seen("N512QS", "KPHX", "KDEN", 11_000, 17_000),
-                new Matcher.Seen("SKW3301", "KABQ", "KDEN", 11_000, 15_000),
-                new Matcher.Seen("FFT77", null, "KDEN", 11_000, 15_000));
-        Matcher.Result r = Matcher.match("KPHX", "KDEN", 9_800, 17_000, seen);
-        check("one flight fits", "true WN 1422 Southwest", r.sure + " " + r.options.get(0).number() + " " + r.options.get(0).airline());
-        r = Matcher.match("KPHX", "KDEN", 9_800, 20_000, seen);
-        check("two fit, so ask", "false 2", r.sure + " " + r.options.size());
-        r = Matcher.match("KTUS", "KDEN", 9_800, 20_000, seen);
-        check("unknown origin is never automatic", "false 1", r.sure + " " + r.options.size());
+                new Matcher.Seen("WN", "1422", none, 10_000, 16_000),
+                new Matcher.Seen("OO", "3301", Arrays.asList("NH7301", "UA5301"), 13_000, 19_500),
+                new Matcher.Seen("F9", "77", none, 1_000, 7_000),    // left before the phone did
+                new Matcher.Seen("AA", "9", none, 12_000, 0),        // still flying
+                new Matcher.Seen(null, null, none, 11_000, 15_000)); // no number
+        List<Matcher.Seen> r = Matcher.match(9_800, 17_000, seen);
+        check("one flight fits", "1 WN 1422 Southwest", r.size() + " " + r.get(0).number + " " + r.get(0).airline);
+        r = Matcher.match(9_800, 20_000, seen);
+        check("two fit, so ask", 2, r.size());
+        check("waits for a landing time", "true false", Matcher.tooSoon(9_800, 17_000, seen) + " " + Matcher.tooSoon(12_000 + 1_300, 17_000, seen));
+        check("regional flight shows the ticket's airline", "UA 5301 United", r.get(1).number + " " + r.get(1).airline);
 
         if (failed > 0) { System.out.println(failed + " failed"); System.exit(1); }
     }

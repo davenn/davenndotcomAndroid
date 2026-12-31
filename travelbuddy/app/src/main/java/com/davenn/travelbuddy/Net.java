@@ -9,17 +9,21 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
-import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
+import java.time.DateTimeException;
+import java.time.Instant;
+import java.time.OffsetDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
-/** The only two places this app talks to: davenn.com and OpenSky. */
+/** The only two places this app talks to: davenn.com and FlightAware. */
 final class Net {
     @SuppressWarnings("serial")
     static final class Denied extends IOException { Denied(String m) { super(m); } }
 
     private static final class Reply { int code; String body; }
+
+    static final int MAX_PAGES = 2; // 15 flights a page, 5 cents each
 
     private Net() {}
 
@@ -65,40 +69,49 @@ final class Net {
         return o;
     }
 
-    static String openSkyToken(String id, String secret) throws IOException {
-        Reply r = send("https://auth.opensky-network.org/auth/realms/opensky-network/protocol/openid-connect/token",
-                new String[0][], "application/x-www-form-urlencoded",
-                "grant_type=client_credentials&client_id=" + URLEncoder.encode(id, "UTF-8")
-                        + "&client_secret=" + URLEncoder.encode(secret, "UTF-8"));
-        if (r.code == 400 || r.code == 401) throw new Denied("OpenSky did not accept that client ID and secret");
-        if (r.code != 200) throw new IOException("OpenSky error " + r.code);
+    static final class Flights {
+        final List<Matcher.Seen> list = new ArrayList<>();
+        boolean complete; // false when there were more flights than we asked to pay for
+        int pages;        // what FlightAware charges by
+    }
+
+    /**
+     * Nonstop flights from one airport to another, by FlightAware's AeroAPI. Codes are ICAO,
+     * times are Unix seconds, and FlightAware only looks back 10 days.
+     */
+    static Flights flightAware(String from, String to, long start, long end, String key) throws IOException {
+        Reply r = send("https://aeroapi.flightaware.com/aeroapi/airports/" + from + "/flights/to/" + to
+                + "?type=Airline&connection=nonstop&max_pages=" + MAX_PAGES
+                + "&start=" + Instant.ofEpochSecond(start) + "&end=" + Instant.ofEpochSecond(end),
+                new String[][] {{"x-apikey", key}, {"Accept", "application/json"}}, null, null);
+        if (r.code == 401 || r.code == 403) throw new Denied("FlightAware did not accept that key");
+        if (r.code == 429) throw new IOException("FlightAware is busy or this month's lookups are used up");
+        if (r.code != 200) throw new IOException("FlightAware error " + r.code);
         try {
-            return new JSONObject(r.body).getString("access_token");
-        } catch (JSONException e) {
-            throw new IOException("OpenSky did not answer properly");
+            JSONObject o = new JSONObject(r.body);
+            Flights out = new Flights();
+            out.pages = Math.max(1, o.optInt("num_pages", 1));
+            out.complete = o.isNull("links") || o.getJSONObject("links").isNull("next");
+            JSONArray a = o.getJSONArray("flights");
+            for (int i = 0; i < a.length(); i++) {
+                JSONArray segments = a.getJSONObject(i).getJSONArray("segments");
+                if (segments.length() != 1) continue;
+                JSONObject f = segments.getJSONObject(0);
+                List<String> shares = new ArrayList<>();
+                JSONArray c = f.optJSONArray("codeshares_iata");
+                for (int k = 0; c != null && k < c.length(); k++) shares.add(c.optString(k));
+                out.list.add(new Matcher.Seen(text(f, "operator_iata"), text(f, "flight_number"), shares,
+                        time(f, "actual_off"), time(f, "actual_on")));
+            }
+            return out;
+        } catch (JSONException | DateTimeException e) {
+            throw new IOException("FlightAware did not answer properly");
         }
     }
 
-    /** kind is "arrival" or "departure"; begin and end are Unix seconds. */
-    static List<Matcher.Seen> openSky(String kind, String icao, long begin, long end, String token) throws IOException {
-        String[][] h = token == null ? new String[0][] : new String[][] {{"Authorization", "Bearer " + token}};
-        Reply r = send("https://opensky-network.org/api/flights/" + kind + "?airport=" + icao
-                + "&begin=" + begin + "&end=" + end, h, null, null);
-        List<Matcher.Seen> out = new ArrayList<>();
-        if (r.code == 404) return out; // how OpenSky says "none"
-        if (r.code == 401 || r.code == 403) throw new Denied("OpenSky needs a free client ID and secret");
-        if (r.code != 200) throw new IOException("OpenSky error " + r.code);
-        try {
-            JSONArray a = new JSONArray(r.body);
-            for (int i = 0; i < a.length(); i++) {
-                JSONObject o = a.getJSONObject(i);
-                out.add(new Matcher.Seen(text(o, "callsign"), text(o, "estDepartureAirport"),
-                        text(o, "estArrivalAirport"), o.optLong("firstSeen"), o.optLong("lastSeen")));
-            }
-        } catch (JSONException e) {
-            throw new IOException("OpenSky did not answer properly");
-        }
-        return out;
+    private static long time(JSONObject o, String k) {
+        String s = text(o, k);
+        return s == null || s.isEmpty() ? 0 : OffsetDateTime.parse(s).toEpochSecond();
     }
 
     private static String text(JSONObject o, String k) { return o.isNull(k) ? null : o.optString(k); }

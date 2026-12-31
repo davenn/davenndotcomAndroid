@@ -15,7 +15,9 @@ import java.io.IOException;
 import java.io.StringReader;
 import java.io.StringWriter;
 import java.time.Instant;
+import java.time.YearMonth;
 import java.time.ZoneId;
+import java.time.ZoneOffset;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Properties;
@@ -120,7 +122,6 @@ final class Tracker {
         Db.Flight f = new Db.Flight();
         f.trip = trip.id; f.from = a.code; f.to = b.code;
         f.lastSeen = lastSeen; f.firstSeen = firstSeen;
-        f.nextTry = firstSeen + 6 * HOUR; // OpenSky publishes flights overnight
         if (nearHome) f.answer = "final"; // no point asking
         db.save(f);
         if (!nearHome) {
@@ -195,7 +196,7 @@ final class Tracker {
             save(c, d);
             t.end = System.currentTimeMillis();
         }
-        for (Db.Flight f : Db.get(c).flights("trip = ?", t.id)) Notify.cancel(c, f.id);
+        for (Db.Flight f : Db.get(c).flights("trip = ?", t.id)) { Notify.cancel(c, f.id); Notify.cancelChoice(c, f.id); }
         t.deleted = true;
         t.dirty = true;
         Db.get(c).save(t);
@@ -207,7 +208,7 @@ final class Tracker {
         f.number = number; f.airline = airline; f.departed = dep; f.arrived = arr;
         f.status = "done"; f.options = "";
         Db.get(c).save(f);
-        Notify.cancel(c, f.id);
+        Notify.cancelChoice(c, f.id);
     }
 
     // ── Everything that needs the internet. Each part can fail alone and is retried. ──
@@ -222,45 +223,62 @@ final class Tracker {
         db.prune(open == null ? keep : Math.min(keep, open.start));
     }
 
+    /** FlightAware gives $5 of lookups a month and charges 5 cents a page. Stop well short of that. */
+    private static final int MONTHLY_PAGES = 80;
+
     private static void matchFlights(Context c) {
         Db db = Db.get(c);
+        String key = db.meta("fa_key", "");
         long now = System.currentTimeMillis();
         List<Db.Flight> due = db.flights("status = 'waiting' AND next_try <= ?", "" + now);
-        if (due.isEmpty()) return;
-        try {
-            String id = db.meta("sky_id", ""), secret = db.meta("sky_secret", "");
-            String token = id.isEmpty() ? null : Net.openSkyToken(id, secret);
-            for (Db.Flight f : due) {
+        if (due.isEmpty() || key.isEmpty()) return;
+        synchronized (LOOKUP) {
+            for (Db.Flight each : due) {
+                Db.Flight f = db.flight(each.id);
+                if (f == null || !f.status.equals("waiting") || f.nextTry > now) continue; // another run got here first
+                String month = YearMonth.now(ZoneOffset.UTC).toString();
+                String[] used = db.meta("fa_used", month + " 0").split(" ");
+                int pages = used[0].equals(month) ? Integer.parseInt(used[1]) : 0;
+                if (pages + Net.MAX_PAGES > MONTHLY_PAGES) {
+                    db.setMeta("fa_status", "Paused until next month to stay free");
+                    db.lookUpAfter(now + 12 * HOUR);
+                    return;
+                }
                 Airport a = airports(c).get(f.from), b = airports(c).get(f.to);
                 long s = f.lastSeen / 1000, e = f.firstSeen / 1000;
-                List<Matcher.Seen> seen = new ArrayList<>(Net.openSky("arrival", b.icao, s, e + 1200, token));
-                seen.addAll(Net.openSky("departure", a.icao, s - 1200, e, token));
-                Matcher.Result r = Matcher.match(a.icao, b.icao, s, e, seen);
-                settle(c, f.id, r);
+                try {
+                    // Starts early because a late flight may be listed by the time it was due out.
+                    Net.Flights r = Net.flightAware(a.icao, b.icao, s - 4 * 3600, e + 600, key);
+                    db.setMeta("fa_used", month + " " + (pages + r.pages));
+                    db.setMeta("fa_status", null);
+                    boolean wait = f.tries < 3 && Matcher.tooSoon(s, e, r.list);
+                    settle(c, f.id, wait ? new ArrayList<>() : Matcher.match(s, e, r.list), r.complete);
+                } catch (IOException x) {
+                    db.setMeta("fa_status", message(x));
+                    db.lookUpAfter(now + HOUR);
+                    return;
+                }
             }
-            db.setMeta("sky_status", null);
-        } catch (IOException e) {
-            db.setMeta("sky_status", message(e));
-            db.lookUpAfter(now + HOUR);
         }
     }
 
-    private static synchronized void settle(Context c, String id, Matcher.Result r) {
+    private static final Object LOOKUP = new Object();
+
+    private static synchronized void settle(Context c, String id, List<Matcher.Seen> fit, boolean complete) {
         Db db = Db.get(c);
         Db.Flight f = db.flight(id);
         if (f == null || !f.status.equals("waiting")) return; // changed by hand meanwhile
-        if (r.sure) {
-            Matcher.Seen s = r.options.get(0);
-            setFlight(c, id, s.number(), s.airline(), s.first * 1000, s.last * 1000);
+        if (fit.size() == 1 && complete) {
+            Matcher.Seen s = fit.get(0);
+            setFlight(c, id, s.number, s.airline, s.off * 1000, s.on * 1000);
+            Notify.found(c, db.flight(id));
             return;
         }
-        long now = System.currentTimeMillis();
-        boolean settled = now - f.firstSeen > 30 * HOUR; // the overnight update has surely run
-        if (!r.options.isEmpty() && settled) {
+        if (!fit.isEmpty()) {
             StringBuilder sb = new StringBuilder();
-            for (Matcher.Seen s : r.options) {
+            for (Matcher.Seen s : fit) {
                 if (sb.length() > 0) sb.append('\n');
-                sb.append(s.number()).append('|').append(s.airline()).append('|').append(s.first).append('|').append(s.last);
+                sb.append(s.number).append('|').append(s.airline).append('|').append(s.off).append('|').append(s.on);
             }
             f.options = sb.toString();
             f.status = "choose";
@@ -268,9 +286,12 @@ final class Tracker {
             Notify.choose(c, f);
             return;
         }
+        // The landing time can take a while to appear. Try again soon, then less and less often.
+        long now = System.currentTimeMillis();
+        long[] wait = {HOUR / 2, HOUR, 3 * HOUR, 12 * HOUR};
+        f.nextTry = now + (f.tries < wait.length ? wait[f.tries] : DAY);
         f.tries++;
-        f.nextTry = now + 8 * HOUR;
-        if (now - f.firstSeen > 5 * DAY) f.status = "unknown";
+        if (now - f.firstSeen > 9 * DAY) f.status = "unknown"; // FlightAware looks back 10 days
         db.save(f);
     }
 

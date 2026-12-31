@@ -8,7 +8,7 @@ import android.content.Context;
 import android.content.Intent;
 
 final class Notify {
-    private static final String CHANNEL = "trips";
+    private static final String CHANNEL = "trips", CHOICE = "?";
 
     private Notify() {}
 
@@ -34,11 +34,17 @@ final class Notify {
     static void landed(Context c, Db.Flight f, String city) {
         int h = f.id.hashCode();
         show(c, f.id, start(c, f.trip).setContentTitle("Landed in " + city)
-                .setContentText(f.from + " to " + f.to)
+                .setContentText((f.airline + " " + f.number + "  " + f.from + " to " + f.to).trim())
+                .setOnlyAlertOnce(true)
                 .addAction(button(c, "Final destination", new Intent("answer").putExtra("flight", f.id)
                         .putExtra("answer", "final"), h))
                 .addAction(button(c, "Connection", new Intent("answer").putExtra("flight", f.id)
                         .putExtra("answer", "connection"), h + 1)));
+    }
+
+    /** Adds the flight number to the landing question, if that is still unanswered. */
+    static void found(Context c, Db.Flight f) {
+        if (f.answer.isEmpty()) landed(c, f, Tracker.airports(c).get(f.to).city);
     }
 
     static void choose(Context c, Db.Flight f) {
@@ -50,13 +56,15 @@ final class Notify {
             b.addAction(button(c, o[0], new Intent("choose").putExtra("flight", f.id)
                     .putExtra("option", options[i]), f.id.hashCode() + 2 + i));
         }
-        show(c, f.id, b);
+        show(c, f.id + CHOICE, b);
     }
 
     static void tripDone(Context c, Db.Trip t) {
         show(c, t.id, start(c, t.id).setContentTitle("Welcome home from " + t.name)
                 .setContentText("Tap to see the trip and pick photos for an album."));
     }
+
+    static void cancelChoice(Context c, String flight) { cancel(c, flight + CHOICE); }
 
     static void cancel(Context c, String tag) { c.getSystemService(NotificationManager.class).cancel(tag, 1); }
 }

@@ -1,80 +1,84 @@
 package com.davenn.travelbuddy;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
-/** Picks the flight that fits what the phone saw, from OpenSky's list for the route. */
+/** Picks the flight that fits what the phone saw, from the flights on that route. */
 final class Matcher {
     private static final long SLACK = 20 * 60; // seconds
 
     static final class Seen {
-        final String callsign, from, to; // ICAO airports, null when OpenSky could not tell
-        final long first, last;          // Unix seconds
+        final String number, airline; // "UA 389", "United"
+        final long off, on;           // wheels up and down, Unix seconds; 0 while unknown
 
-        Seen(String callsign, String from, String to, long first, long last) {
-            this.callsign = callsign == null ? "" : callsign.trim();
-            this.from = from; this.to = to; this.first = first; this.last = last;
+        /** Codes as the airline's two-character IATA code; codeshares like "UA5301". */
+        Seen(String operator, String flight, List<String> codeshares, long off, long on) {
+            String code = operator == null ? "" : operator, n = flight == null ? "" : flight;
+            // A regional airline flies under a big one's name, which is what the ticket says.
+            if (REGIONAL.contains(code)) {
+                for (String c : codeshares) {
+                    if (c.length() > 2 && SELLERS.contains(c.substring(0, 2))) {
+                        code = c.substring(0, 2);
+                        n = c.substring(2);
+                        break;
+                    }
+                }
+            }
+            number = (code + " " + n).trim();
+            String name = AIRLINES.get(code);
+            airline = name == null ? "" : name;
+            this.off = off;
+            this.on = on;
         }
-
-        String number() {
-            String[] a = AIRLINES.get(callsign.substring(0, 3));
-            String n = callsign.substring(3);
-            return a == null ? callsign : a[0] + " " + n.replaceFirst("^0+(?=\\d)", "");
-        }
-
-        String airline() {
-            String[] a = AIRLINES.get(callsign.substring(0, 3));
-            return a == null ? "" : a[1];
-        }
-    }
-
-    static final class Result {
-        final List<Seen> options;
-        /** True when there is one option and nothing about it was guessed. */
-        final boolean sure;
-
-        Result(List<Seen> options, boolean sure) { this.options = options; this.sure = sure; }
     }
 
     private Matcher() {}
 
-    static Result match(String from, String to, long winStart, long winEnd, List<Seen> seen) {
-        Map<String, Seen> exact = new LinkedHashMap<>(), partial = new LinkedHashMap<>();
-        for (Seen s : seen) {
-            if (!s.callsign.matches("[A-Z]{3}[0-9][0-9A-Z]*")) continue; // private planes
-            if (s.first < winStart - SLACK || s.last > winEnd + SLACK || s.last <= s.first) continue;
-            boolean f = from.equals(s.from), t = to.equals(s.to);
-            if (f && t) exact.put(s.callsign, s);
-            else if ((f && s.to == null) || (t && s.from == null)) partial.put(s.callsign, s);
+    /** Every flight that left after the phone was last at one airport and landed before it was at the other. */
+    static List<Seen> match(long lastSeen, long firstSeen, List<Seen> flights) {
+        Map<String, Seen> fit = new LinkedHashMap<>();
+        for (Seen s : flights) {
+            if (s.number.isEmpty() || s.off <= 0 || s.on <= s.off) continue;
+            if (s.off < lastSeen - SLACK || s.on > firstSeen + SLACK) continue;
+            fit.put(s.number, s);
         }
-        if (!exact.isEmpty()) return new Result(new ArrayList<>(exact.values()), exact.size() == 1);
-        return new Result(new ArrayList<>(partial.values()), false);
+        return new ArrayList<>(fit.values());
     }
 
-    private static final Map<String, String[]> AIRLINES = new HashMap<>();
+    /** True while a flight that could be this one has left but has no landing time yet. */
+    static boolean tooSoon(long lastSeen, long firstSeen, List<Seen> flights) {
+        for (Seen s : flights) {
+            if (s.on == 0 && s.off >= lastSeen - SLACK && s.off < firstSeen) return true;
+        }
+        return false;
+    }
+
+    private static final Set<String> SELLERS = new HashSet<>(Arrays.asList("AA", "DL", "UA", "AS", "AC", "WS"));
+    private static final Set<String> REGIONAL = new HashSet<>(Arrays.asList(
+            "OO", "YX", "MQ", "9E", "OH", "PT", "YV", "G7", "QX", "C5", "ZW", "QK"));
+    private static final Map<String, String> AIRLINES = new HashMap<>();
     static {
         String[] list = {
-            "AAL|AA|American", "DAL|DL|Delta", "UAL|UA|United", "SWA|WN|Southwest", "AAY|G4|Allegiant",
-            "ASA|AS|Alaska", "JBU|B6|JetBlue", "FFT|F9|Frontier", "NKS|NK|Spirit", "HAL|HA|Hawaiian",
-            "SCX|SY|Sun Country", "MXY|MX|Breeze", "VXP|XP|Avelo", "SKW|OO|SkyWest", "RPA|YX|Republic",
-            "ENY|MQ|Envoy Air", "EDV|9E|Endeavor Air", "JIA|OH|PSA Airlines", "PDT|PT|Piedmont",
-            "ASH|YV|Mesa", "GJS|G7|GoJet", "QXE|QX|Horizon Air", "UCA|C5|CommuteAir", "AWI|ZW|Air Wisconsin",
-            "ACA|AC|Air Canada", "WJA|WS|WestJet", "JZA|QK|Jazz", "ROU|RV|Air Canada Rouge", "POE|PD|Porter",
-            "AMX|AM|Aeromexico", "VOI|Y4|Volaris", "VIV|VB|Viva", "CMP|CM|Copa", "AVA|AV|Avianca",
-            "BAW|BA|British Airways", "VIR|VS|Virgin Atlantic", "EIN|EI|Aer Lingus", "ICE|FI|Icelandair",
-            "DLH|LH|Lufthansa", "AFR|AF|Air France", "KLM|KL|KLM", "SWR|LX|Swiss", "AUA|OS|Austrian",
-            "IBE|IB|Iberia", "TAP|TP|TAP Air Portugal", "SAS|SK|SAS", "FIN|AY|Finnair", "THY|TK|Turkish",
-            "RYR|FR|Ryanair", "EZY|U2|easyJet", "VLG|VY|Vueling", "WZZ|W6|Wizz Air",
-            "UAE|EK|Emirates", "QTR|QR|Qatar Airways", "ETD|EY|Etihad", "JAL|JL|Japan Airlines", "ANA|NH|ANA",
-            "KAL|KE|Korean Air", "AAR|OZ|Asiana", "CPA|CX|Cathay Pacific", "SIA|SQ|Singapore Airlines",
-            "QFA|QF|Qantas", "ANZ|NZ|Air New Zealand", "LAN|LA|LATAM", "TAM|JJ|LATAM Brasil"
+            "AA|American", "DL|Delta", "UA|United", "WN|Southwest", "G4|Allegiant",
+            "AS|Alaska", "B6|JetBlue", "F9|Frontier", "NK|Spirit", "HA|Hawaiian",
+            "SY|Sun Country", "MX|Breeze", "XP|Avelo", "OO|SkyWest", "YX|Republic",
+            "MQ|Envoy Air", "9E|Endeavor Air", "OH|PSA Airlines", "PT|Piedmont", "YV|Mesa",
+            "G7|GoJet", "QX|Horizon Air", "C5|CommuteAir", "ZW|Air Wisconsin", "AC|Air Canada",
+            "WS|WestJet", "QK|Jazz", "RV|Air Canada Rouge", "PD|Porter", "AM|Aeromexico",
+            "Y4|Volaris", "VB|Viva", "CM|Copa", "AV|Avianca", "BA|British Airways",
+            "VS|Virgin Atlantic", "EI|Aer Lingus", "FI|Icelandair", "LH|Lufthansa", "AF|Air France",
+            "KL|KLM", "LX|Swiss", "OS|Austrian", "IB|Iberia", "TP|TAP Air Portugal",
+            "SK|SAS", "AY|Finnair", "TK|Turkish", "FR|Ryanair", "U2|easyJet",
+            "VY|Vueling", "W6|Wizz Air", "EK|Emirates", "QR|Qatar Airways", "EY|Etihad",
+            "JL|Japan Airlines", "NH|ANA", "KE|Korean Air", "OZ|Asiana", "CX|Cathay Pacific",
+            "SQ|Singapore Airlines", "QF|Qantas", "NZ|Air New Zealand", "LA|LATAM", "JJ|LATAM Brasil",
         };
-        for (String s : list) {
-            String[] a = s.split("\\|");
-            AIRLINES.put(a[0], new String[] {a[1], a[2]});
-        }
+        for (String s : list) AIRLINES.put(s.substring(0, 2), s.substring(3));
     }
 }

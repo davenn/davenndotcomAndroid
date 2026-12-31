@@ -12,9 +12,10 @@ cannot check the location in the background. Plain Java, no libraries.
    for a second location to agree, and picks the airports at each end.
 3. A notification asks **Final destination** or **Connection**. With no answer,
    leaving the airport means final and another flight means connection.
-4. `Matcher` compares OpenSky's flights on that route with when the phone was
-   last at one airport and first at the other. One fit is saved. More than one
-   asks which. OpenSky publishes flights overnight, so this is the next day.
+4. `Matcher` compares FlightAware's flights on that route with when the phone
+   was last at one airport and first at the other. One fit is saved. More than
+   one asks which. This happens at landing, then again later if the landing time
+   has not been published yet.
 5. `Drives` totals the driving before, between and after flights.
 6. Back home, the trip closes and `Tracker` sends it to `ft_sync_trip`.
 7. `TripActivity` shows camera photos from the trip's dates and hands the
@@ -35,10 +36,12 @@ Java 17. Add a case there for any flight it gets wrong.
 ## Setup on the phone
 
 The app asks for each step: location "all the time", notifications, home, and
-the davenn.com sign-in. For flight numbers, make a free account at
-[opensky-network.org](https://opensky-network.org), create an API client there,
-and enter its ID and secret under **OpenSky key**. OpenSky's free data is for
-non-commercial use, so check its terms before publishing this app.
+the davenn.com sign-in, and a FlightAware AeroAPI key for flight numbers. The
+key is typed on the phone and never belongs in this public repo.
+
+A lookup is one or two pages at 5 cents each, and FlightAware's Personal tier
+includes $5 a month. The app stops at 80 pages a month. The Personal tier is for
+personal use only, so publishing this app would need a different plan.
 
 `assets/airports.txt` comes from [OurAirports](https://ourairports.com/data/)
 (public domain) and [airportsdata](https://pypi.org/project/airportsdata/)
