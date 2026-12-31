@@ -43,6 +43,24 @@ repo**. Commit the generated project, including `twa-manifest.json`.
 3. Run `bubblewrap build`.
 4. Upload `app-release-bundle.aab` in Play Console.
 
+## Release a native app
+
+For `travelbuddy/` and `lanbuddy/`, which are not on Play. GitHub builds, signs
+and publishes the APK.
+
+1. Raise `versionCode` and `versionName` in the app's `app/build.gradle`, and
+   push to `main`.
+2. In **Actions > Android apps**, choose **Run workflow** and pick the app.
+
+Once only: in **Settings > Secrets and variables > Actions**, add a repository
+secret named `SIGNING_KEY` holding the keystore file as base64. Both apps must
+always be signed with this key, or phones refuse the update.
+
+To get updates on a phone, add this repo to
+[Obtainium](https://github.com/ImranR98/Obtainium) once per app, filter release
+titles by `Travel Buddy` or `LAN Buddy`, and turn on falling back to older
+releases.
+
 ## Known problems on Windows
 
 - **Setup quits after "Decompressing", with no error.** Bubblewrap's unzip

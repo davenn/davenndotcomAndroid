@@ -1,0 +1,100 @@
+name: Android apps
+
+# Every push that touches a native app builds it, as a check. Nothing is published.
+# To publish: Actions > Android apps > Run workflow, and pick the app.
+on:
+  push:
+    paths: ['travelbuddy/**', 'lanbuddy/**', '.github/workflows/android.yml']
+  workflow_dispatch:
+    inputs:
+      app:
+        description: App to release
+        type: choice
+        options: [travelbuddy, lanbuddy]
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [travelbuddy, lanbuddy]
+    defaults:
+      run:
+        working-directory: ${{ matrix.app }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Test
+        run: if [ -f test/run.sh ]; then sh test/run.sh; fi
+      - name: Build
+        run: sh ./gradlew --no-daemon assembleRelease
+
+  release:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency: release
+    permissions:
+      contents: write
+    env:
+      APP: ${{ inputs.app }}
+      GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        working-directory: ${{ inputs.app }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Check the version and the key
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+        run: |
+          version=$(sed -n "s/.*versionName '\([^']*\)'.*/\1/p" app/build.gradle)
+          case "$APP" in travelbuddy) name='Travel Buddy' ;; lanbuddy) name='LAN Buddy' ;; esac
+          if [ -z "$SIGNING_KEY" ]; then
+            echo "::error::Add the signing key as a repository secret named SIGNING_KEY first. See the README."
+            exit 1
+          fi
+          if gh release view "$APP-v$version" >/dev/null 2>&1; then
+            echo "::error::$name $version is already released. Raise versionCode and versionName in $APP/app/build.gradle."
+            exit 1
+          fi
+          { echo "VERSION=$version"; echo "NAME=$name"; } >> "$GITHUB_ENV"
+      - name: Test
+        run: if [ -f test/run.sh ]; then sh test/run.sh; fi
+      - name: Build
+        run: sh ./gradlew --no-daemon assembleRelease
+      - name: Sign
+        env:
+          SIGNING_KEY: ${{ secrets.SIGNING_KEY }}
+          # The only key that can update the apps already installed. This is its public fingerprint.
+          EXPECTED: 9c8c5a6477215c1981b695e410bd48fe286dd9dd3740055213d697b30ff22b07
+        run: |
+          tools=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          key="$RUNNER_TEMP/key.keystore"
+          trap 'rm -f "$key"' EXIT
+          printf '%s' "$SIGNING_KEY" | base64 --decode --ignore-garbage > "$key"
+          # Android's standard debug password. What has to stay secret is the key file.
+          "$tools/apksigner" sign --ks "$key" --ks-pass pass:android \
+            --out "$RUNNER_TEMP/$APP-$VERSION.apk" app/build/outputs/apk/release/app-release-unsigned.apk
+          "$tools/apksigner" verify --print-certs "$RUNNER_TEMP/$APP-$VERSION.apk" | tee "$RUNNER_TEMP/certs"
+          if ! grep -q "$EXPECTED" "$RUNNER_TEMP/certs"; then
+            echo "::error::SIGNING_KEY is a different key, so phones would refuse this as an update."
+            exit 1
+          fi
+      - name: Publish
+        run: |
+          gh release create "$APP-v$VERSION" "$RUNNER_TEMP/$APP-$VERSION.apk" \
+            --target "$GITHUB_SHA" --title "$NAME $VERSION" \
+            --notes "Download the APK below on an Android phone and open it. See [$APP/README.md](https://github.com/$GITHUB_REPOSITORY/tree/main/$APP)."
