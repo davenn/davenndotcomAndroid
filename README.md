@@ -10,6 +10,7 @@ app that opens the live page full screen. The apps themselves live in
 |---|---|---|---|
 | `cribbage/` | `/cribbage.html` | `com.davenn.cribbage` | Generated, not on Play yet |
 | `travelbuddy/` | `/travelbuddy.html` | `com.davenn.travelbuddy` | Native app, not a Trusted Web Activity; see [its README](travelbuddy/README.md) |
+| `lanbuddy/` | none, it works offline | `com.davenn.lanbuddy` | Native app, not tested on a phone yet; see [its README](lanbuddy/README.md) |
 
 A package ID can never change once the app is on Google Play.
 

@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.davenn.lanbuddy'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.davenn.lanbuddy'
+        minSdk 29
+        targetSdk 36   // 37 would also need the ACCESS_LOCAL_NETWORK runtime permission
+        versionCode 2
+        versionName '0.2'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
