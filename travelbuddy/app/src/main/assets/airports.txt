@@ -1,0 +1,3181 @@
+AAA|NTGA|Anaa|PF|-17.3526|-145.5100|Pacific/Tahiti|M
+AAC|HEAR|El Arish|EG|31.0733|33.8358|Africa/Cairo|M
+AAE|DABB|Annabah|DZ|36.8222|7.8092|Africa/Algiers|M
+AAL|EKYT|Aalborg|DK|57.0928|9.8492|Europe/Copenhagen|M
+AAM|FAMD|Malamala|ZA|-24.8181|31.5446|Africa/Johannesburg|M
+AAN|OMAL|Al Ain|AE|24.2617|55.6092|Asia/Dubai|M
+AAP|WALS|Samarinda|ID|-0.3756|117.2514|Asia/Makassar|M
+AAQ|URKA|Anapa|RU|45.0021|37.3473|Europe/Moscow|M
+AAR|EKAH|Aarhus|DK|56.3000|10.6190|Europe/Copenhagen|M
+AAT|ZWAT|Altay|CN|47.7499|88.0858|Asia/Shanghai|M
+AAY|OYGD|Al Ghaydah|YE|16.1917|52.1750|Asia/Aden|M
+ABA|UNAA|Abakan|RU|53.7400|91.3850|Asia/Krasnoyarsk|M
+ABD|OIAA|Abadan|IR|30.3711|48.2283|Asia/Tehran|M
+ABE|KABE|Allentown|US|40.6524|-75.4404|America/New_York|M
+ABI|KABI|Abilene|US|32.4113|-99.6819|America/Chicago|M
+ABJ|DIAP|Abidjan|CI|5.2614|-3.9263|Africa/Abidjan|M
+ABK|HAKD|Kabri Dehar|ET|6.7340|44.2530|Africa/Addis_Ababa|M
+ABQ|KABQ|Albuquerque|US|35.0389|-106.6083|America/Denver|M
+ABR|KABR|Aberdeen|US|45.4468|-98.4224|America/Chicago|M
+ABS|HEBL|Abu Simbel|EG|22.3760|31.6117|Africa/Cairo|M
+ABT|OEBA|Al Bahah|SA|20.2961|41.6343|Asia/Riyadh|M
+ABV|DNAA|Abuja|NG|9.0067|7.2630|Africa/Lagos|L
+ABX|YMAY|Albury|AU|-36.0678|146.9580|Australia/Sydney|M
+ABY|KABY|Albany|US|31.5355|-84.1945|America/New_York|M
+ABZ|EGPD|Aberdeen|GB|57.2019|-2.1978|Europe/London|M
+ACA|MMAA|Acapulco|MX|16.7571|-99.7540|America/Mexico_City|L
+ACC|DGAA|Accra|GH|5.6052|-0.1668|Africa/Accra|L
+ACE|GCRR|Lanzarote Island|ES|28.9455|-13.6052|Atlantic/Canary|L
+ACH|LSZR|Altenrhein|CH|47.4850|9.5608|Europe/Zurich|M
+ACI|EGJA|Saint Anne|GG|49.7061|-2.2147|Europe/Guernsey|M
+ACK|KACK|Nantucket|US|41.2533|-70.0605|America/New_York|M
+ACT|KACT|Waco|US|31.6122|-97.2303|America/Chicago|M
+ACV|KACV|Arcata/Eureka|US|40.9778|-124.1085|America/Los_Angeles|M
+ACX|ZUYI|Xingyi|CN|25.0864|104.9594|Asia/Shanghai|M
+ACY|KACY|Atlantic City|US|39.4576|-74.5772|America/New_York|M
+ADB|LTBJ|Izmir|TR|38.2924|27.1570|Europe/Istanbul|L
+ADD|HAAB|Addis Ababa|ET|8.9779|38.7993|Africa/Addis_Ababa|L
+ADE|OYAA|Aden|YE|12.8295|45.0288|Asia/Aden|M
+ADF|LTCP|Adiyaman|TR|37.7314|38.4689|Europe/Istanbul|M
+ADJ|OJAM|Amman|JO|31.9727|35.9916|Asia/Amman|M
+ADK|PADK|Adak Island|US|51.8836|-176.6425|America/Adak|M
+ADL|YPAD|Adelaide|AU|-34.9450|138.5310|Australia/Adelaide|L
+ADQ|PADQ|Kodiak|US|57.7498|-152.4939|America/Anchorage|M
+ADU|OITL|Ardabil|IR|38.3257|48.4244|Asia/Tehran|M
+ADZ|SKSP|San Andres|CO|12.5836|-81.7112|America/Bogota|M
+AEB|ZBGS|Baise|CN|23.7206|106.9600|Asia/Shanghai|M
+AEG|WIME|Padang Sidempuan|ID|1.3989|99.4306|Asia/Jakarta|M
+AEH|FTTC|Abeche|TD|13.8470|20.8443|Africa/Ndjamena|M
+AEP|SABE|Buenos Aires|AR|-34.5592|-58.4156|America/Argentina/Buenos_Aires|L
+AER|URSS|Sochi|RU|43.4499|39.9566|Europe/Moscow|L
+AES|ENAL|Ålesund|NO|62.5625|6.1197|Europe/Oslo|M
+AEU|OIBA|Abumusa|IR|25.8757|55.0330|Asia/Tehran|M
+AEX|KAEX|Alexandria|US|31.3283|-92.5482|America/Chicago|M
+AEY|BIAR|Akureyri|IS|65.6600|-18.0727|Atlantic/Reykjavik|M
+AFA|SAMR|San Rafael|AR|-34.5883|-68.4039|America/Argentina/Mendoza|M
+AFL|SBAT|Alta Floresta|BR|-9.8664|-56.1050|America/Cuiaba|M
+AFZ|OIMS|Sabzevar|IR|36.1681|57.5952|Asia/Tehran|M
+AGA|GMAD|Agadir|MA|30.3250|-9.4131|Africa/Casablanca|M
+AGF|LFBA|Agen/La Garenne|FR|44.1747|0.5906|Europe/Paris|M
+AGH|ESTA|Angelholm|SE|56.2961|12.8471|Europe/Stockholm|M
+AGP|LEMG|Malaga|ES|36.6749|-4.4991|Europe/Madrid|L
+AGR|VIAG|Agra|IN|27.1558|77.9609|Asia/Kolkata|M
+AGS|KAGS|Augusta|US|33.3700|-81.9645|America/New_York|M
+AGT|SGES|Ciudad del Este|PY|-25.4600|-54.8400|America/Asuncion|L
+AGU|MMAS|Aguascalientes|MX|21.7056|-102.3180|America/Mexico_City|M
+AGV|SVAC|Acarigua|VE|9.5534|-69.2379|America/Caracas|M
+AGX|VOAT|Agatti|IN|10.8237|72.1760|Asia/Kolkata|M
+AHB|OEAB|Abha|SA|18.2404|42.6566|Asia/Riyadh|M
+AHE|NTHE|Ahe Atoll|PF|-14.4281|-146.2570|Pacific/Tahiti|M
+AHN|KAHN|Athens|US|33.9486|-83.3259|America/New_York|M
+AHO|LIEA|Alghero|IT|40.6321|8.2908|Europe/Rome|M
+AHU|GMTA|Al Hoceima|MA|35.1771|-3.8395|Africa/Casablanca|M
+AIN|PAWI|Wainwright|US|70.6380|-159.9948|America/Anchorage|M
+AJA|LFKJ|Ajaccio/Napoleon Bonaparte|FR|41.9236|8.8029|Europe/Paris|M
+AJF|OESK|Al-Jawf|SA|29.7851|40.1000|Asia/Riyadh|M
+AJI|LTCO|Agri|TR|39.6545|43.0260|Europe/Istanbul|M
+AJL|VELP|Aizawl|IN|23.8406|92.6197|Asia/Kolkata|M
+AJN|FMCV|Ouani|KM|-12.1317|44.4303|Indian/Comoro|M
+AJR|ESNX|Arvidsjaur|SE|65.5903|19.2819|Europe/Stockholm|M
+AJU|SBAR|Aracaju|BR|-10.9840|-37.0703|America/Maceio|M
+AJY|DRZA|Agadez|NE|16.9660|8.0001|Africa/Niamey|M
+AKF|HLKF|Kufra|LY|24.1787|23.3140|Africa/Tripoli|M
+AKJ|RJEC|Asahikawa|JP|43.6708|142.4470|Asia/Tokyo|M
+AKL|NZAA|Auckland|NZ|-37.0081|174.7920|Pacific/Auckland|L
+AKN|PAKN|King Salmon|US|58.6765|-156.6487|America/Anchorage|M
+AKR|DNAK|Akure|NG|7.2467|5.3010|Africa/Lagos|M
+AKU|ZWAK|Aksu|CN|41.2625|80.2917|Asia/Shanghai|M
+AKV|CYKO|Akulivik|CA|60.8186|-78.1486|America/Toronto|M
+AKX|UATT|Aktyubinsk|KZ|50.2458|57.2067|Asia/Aqtobe|M
+AKY|VYSW|Sittwe|MM|20.1327|92.8726|Asia/Yangon|M
+ALA|UAAA|Almaty|KZ|43.3521|77.0405|Asia/Almaty|L
+ALB|KALB|Albany|US|42.7491|-73.8020|America/New_York|M
+ALC|LEAL|Alicante|ES|38.2822|-0.5582|Europe/Madrid|L
+ALF|ENAT|Alta|NO|69.9761|23.3717|Europe/Oslo|M
+ALG|DAAG|Algiers|DZ|36.6910|3.2154|Africa/Algiers|L
+ALH|YABA|Albany|AU|-34.9433|117.8090|Australia/Perth|M
+ALO|KALO|Waterloo|US|42.5584|-92.4010|America/Chicago|M
+ALP|OSAP|Aleppo|SY|36.1807|37.2244|Asia/Damascus|M
+ALS|KALS|Alamosa|US|37.4351|-105.8679|America/Denver|M
+ALW|KALW|Walla Walla|US|46.0925|-118.2841|America/Los_Angeles|M
+AMA|KAMA|Amarillo|US|35.2194|-101.7059|America/Chicago|M
+AMD|VAAH|Ahmedabad|IN|23.0772|72.6347|Asia/Kolkata|M
+AMH|HAAM|Arba Minch|ET|6.0394|37.5905|Africa/Addis_Ababa|M
+AMM|OJAI|Amman|JO|31.7226|35.9932|Asia/Amman|L
+AMQ|WAPP|Ambon|ID|-3.7075|128.0894|Asia/Jayapura|M
+AMS|EHAM|Amsterdam|NL|52.3086|4.7639|Europe/Amsterdam|L
+AMV|ULDD|Amderma|RU|69.7633|61.5564|Europe/Moscow|M
+ANC|PANC|Anchorage|US|61.1741|-149.9981|America/Anchorage|L
+ANE|LFJR|Angers/Marce|FR|47.5603|-0.3122|Europe/Paris|M
+ANF|SCFA|Antofagasta|CL|-23.4445|-70.4451|America/Santiago|M
+ANI|PANI|Aniak|US|61.5814|-159.5453|America/Anchorage|M
+ANM|FMNH|Antalaha|MG|-14.9994|50.3202|Indian/Antananarivo|M
+ANN|PANT|Annette|US|55.0423|-131.5709|America/Metlakatla|M
+ANR|EBAW|Antwerp|BE|51.1122|4.2737|Europe/Brussels|M
+ANU|TAPA|St. George|AG|17.1367|-61.7927|America/Antigua|M
+ANV|PANV|Anvik|US|62.6473|-160.1901|America/Anchorage|M
+ANX|ENAN|Andenes|NO|69.2925|16.1442|Europe/Oslo|M
+AOE|LTBY|Eskişehir|TR|39.8099|30.5194|Europe/Istanbul|M
+AOG|ZYAS|Anshan|CN|41.1053|122.8540|Asia/Shanghai|M
+AOI|LIPY|Ancona|IT|43.6163|13.3623|Europe/Rome|M
+AOJ|RJSA|Aomori|JP|40.7347|140.6910|Asia/Tokyo|M
+AOK|LGKP|Karpathos Island|GR|35.4214|27.1460|Europe/Athens|M
+AOO|KAOO|Altoona|US|40.2964|-78.3200|America/New_York|M
+AOR|WMKA|Alor Satar|MY|6.1897|100.3980|Asia/Kuala_Lumpur|M
+APL|FQNP|Nampula|MZ|-15.1056|39.2818|Africa/Maputo|M
+APN|KAPN|Alpena|US|45.0781|-83.5603|America/Detroit|M
+APO|SKLC|Carepa|CO|7.8120|-76.7164|America/Bogota|M
+APW|NSFA|Apia|WS|-13.8300|-172.0080|Pacific/Apia|M
+AQA|SBAQ|Araraquara|BR|-21.8120|-48.1330|America/Sao_Paulo|M
+AQG|ZSAQ|Anqing|CN|30.5822|117.0500|Asia/Shanghai|M
+AQI|OEPA|Qaisumah|SA|28.3352|46.1251|Asia/Riyadh|M
+AQJ|OJAQ|Aqaba|JO|29.6116|35.0181|Asia/Amman|M
+AQP|SPQU|Arequipa|PE|-16.3411|-71.5831|America/Lima|M
+ARC|PARC|Arctic Village|US|68.1147|-145.5794|America/Anchorage|M
+ARH|ULAA|Archangelsk|RU|64.6003|40.7167|Europe/Moscow|M
+ARI|SCAR|Arica|CL|-18.3485|-70.3387|America/Santiago|M
+ARK|HTAR|Arusha|TZ|-3.3678|36.6333|Africa/Dar_es_Salaam|M
+ARM|YARM|Armidale|AU|-30.5281|151.6170|Australia/Sydney|M
+ARN|ESSA|Stockholm|SE|59.6519|17.9186|Europe/Stockholm|L
+ART|KART|Watertown|US|43.9918|-76.0194|America/New_York|M
+ARU|SBAU|Aracatuba|BR|-21.1413|-50.4247|America/Sao_Paulo|M
+ARW|LRAR|Arad|RO|46.1766|21.2620|Europe/Bucharest|M
+ASA|HHSB|Assab|ER|13.0718|42.6450|Africa/Asmara|M
+ASB|UTAA|Ashgabat|TM|37.9868|58.3610|Asia/Ashgabat|L
+ASE|KASE|Aspen|US|39.2219|-106.8682|America/Denver|M
+ASF|URWA|Astrakhan|RU|46.2833|48.0063|Europe/Astrakhan|M
+ASI|FHAW|Ascension Island|SH|-7.9696|-14.3937|Atlantic/St_Helena|M
+ASJ|RJKA|Amami|JP|28.4306|129.7130|Asia/Tokyo|M
+ASM|HHAS|Asmara|ER|15.2919|38.9107|Africa/Asmara|M
+ASO|HASO|Asosa|ET|10.0185|34.5863|Africa/Addis_Ababa|M
+ASP|YBAS|Alice Springs|AU|-23.8067|133.9020|Australia/Darwin|M
+ASR|LTAU|Kayseri|TR|38.7704|35.4954|Europe/Istanbul|M
+ASU|SGAS|Asuncion|PY|-25.2400|-57.5200|America/Asuncion|L
+ASV|HKAM|Amboseli National Park|KE|-2.6450|37.2531|Africa/Nairobi|M
+ASW|HESN|Aswan|EG|23.9644|32.8200|Africa/Cairo|M
+ATC|MYCA|Arthur's Town|BS|24.6294|-75.6738|America/Nassau|M
+ATH|LGAV|Athens|GR|37.9364|23.9445|Europe/Athens|L
+ATL|KATL|Atlanta|US|33.6367|-84.4279|America/New_York|L
+ATM|SBHT|Altamira|BR|-3.2539|-52.2540|America/Santarem|M
+ATQ|VIAR|Amritsar|IN|31.7096|74.7973|Asia/Kolkata|M
+ATW|KATW|Appleton|US|44.2581|-88.5191|America/Chicago|M
+ATY|KATY|Watertown|US|44.9140|-97.1547|America/Chicago|M
+ATZ|HEAT|Assiut|EG|27.0465|31.0120|Africa/Cairo|M
+AUA|TNCA|Oranjestad|AW|12.5014|-70.0152|America/Aruba|L
+AUC|SKUC|Arauca|CO|7.0689|-70.7369|America/Bogota|M
+AUG|KAUG|Augusta|US|44.3207|-69.7973|America/New_York|M
+AUH|OMAA|Abu Dhabi|AE|24.4330|54.6511|Asia/Dubai|L
+AUQ|NTMN|Atuona|PF|-9.7688|-139.0110|Pacific/Marquesas|M
+AUR|LFLW|Aurillac|FR|44.8914|2.4219|Europe/Paris|M
+AUS|KAUS|Austin|US|30.1945|-97.6699|America/Chicago|L
+AUX|SWGN|Araguaina|BR|-7.2279|-48.2405|America/Araguaina|M
+AVA|ZUAS|Anshun|CN|26.2606|105.8733|Asia/Shanghai|M
+AVI|MUCA|Ciego de Avila|CU|22.0271|-78.7896|America/Havana|M
+AVK|ZMAH|Arvaikheer|MN|46.2503|102.8020|Asia/Ulaanbaatar|M
+AVL|KAVL|Asheville|US|35.4361|-82.5420|America/New_York|M
+AVN|LFMV|Avignon/Caumont|FR|43.9073|4.9018|Europe/Paris|M
+AVP|KAVP|Wilkes-Barre/Scranton|US|41.3385|-75.7234|America/New_York|M
+AVV|YMAV|Melbourne|AU|-38.0394|144.4690|Australia/Melbourne|M
+AWA|HALA|Hawassa|ET|7.1007|38.3970|Africa/Addis_Ababa|M
+AWK|PWAK|Wake Island|UM|19.2825|166.6367|Pacific/Wake|M
+AWZ|OIAW|Ahwaz|IR|31.3374|48.7620|Asia/Tehran|M
+AXA|TQPF|The Valley|AI|18.2048|-63.0551|America/Anguilla|M
+AXD|LGAL|Alexandroupolis|GR|40.8559|25.9563|Europe/Athens|M
+AXF|ZBAL|Bayanhot|CN|38.7483|105.5886|Asia/Shanghai|M
+AXM|SKAR|Armenia|CO|4.4528|-75.7664|America/Bogota|M
+AXP|MYAP|Spring Point|BS|22.4418|-73.9709|America/Nassau|M
+AXR|NTGU|Rautini|PF|-15.2483|-146.6170|Pacific/Tahiti|M
+AXT|RJSK|Akita|JP|39.6156|140.2190|Asia/Tokyo|M
+AXU|HAAX|Axum|ET|14.1468|38.7728|Africa/Addis_Ababa|M
+AYP|SPHO|Ayacucho|PE|-13.1548|-74.2044|America/Lima|M
+AYQ|YAYE|Ayers Rock|AU|-25.1861|130.9760|Australia/Darwin|M
+AYT|LTAI|Antalya|TR|36.8987|30.8005|Europe/Istanbul|L
+AZA|KIWA|Phoenix|US|33.3078|-111.6555|America/Phoenix|M
+AZD|OIYY|Yazd|IR|31.9049|54.2765|Asia/Tehran|M
+AZN|UZKA|Andizhan|UZ|40.7277|72.2940|Asia/Tashkent|M
+AZO|KAZO|Kalamazoo|US|42.2340|-85.5514|America/Detroit|M
+AZR|DAUA|Adrar|DZ|27.8376|-0.1864|Africa/Algiers|M
+AZS|MDCY|Samana|DO|19.2670|-69.7420|America/Santo_Domingo|M
+BAG|RPUB|Baguio City|PH|16.3751|120.6200|Asia/Manila|M
+BAH|OBBI|Manama|BH|26.2708|50.6336|Asia/Bahrain|L
+BAL|LTCJ|Batman|TR|37.9290|41.1166|Europe/Istanbul|M
+BAQ|SKBQ|Barranquilla|CO|10.8896|-74.7808|America/Bogota|M
+BAR|ZJQH|Qionghai|CN|19.1406|110.4589|Asia/Shanghai|M
+BAV|ZBOW|Baotou|CN|40.5600|109.9970|Asia/Shanghai|M
+BAX|UNBB|Barnaul|RU|53.3638|83.5385|Asia/Barnaul|M
+BAY|LRBM|Baia Mare|RO|47.6584|23.4700|Europe/Bucharest|M
+BBA|SCBA|Balmaceda|CL|-45.9161|-71.6895|America/Coyhaique|M
+BBI|VEBS|Bhubaneswar|IN|20.2444|85.8178|Asia/Kolkata|M
+BBK|FBKE|Kasane|BW|-17.8329|25.1624|Africa/Gaborone|M
+BBM|VDBG|Battambang|KH|13.0956|103.2240|Asia/Phnom_Penh|M
+BBN|WBGZ|Bario|MY|3.7339|115.4790|Asia/Kuching|M
+BBO|HCMI|Berbera|SO|10.3892|44.9411|Africa/Mogadishu|M
+BCA|MUBA|Baracoa|CU|20.3653|-74.5062|America/Havana|M
+BCD|RPVB|Bacolod City|PH|10.7764|123.0150|Asia/Manila|M
+BCI|YBAR|Barcaldine|AU|-23.5653|145.3070|Australia/Brisbane|M
+BCL|MRBC|Pococi|CR|10.7687|-83.5856|America/Costa_Rica|M
+BCM|LRBC|Bacau|RO|46.5219|26.9103|Europe/Bucharest|M
+BCN|LEBL|Barcelona|ES|41.2971|2.0785|Europe/Madrid|L
+BCU|DNBC|Bauchi|NG|10.4828|9.7438|Africa/Lagos|M
+BDA|TXKF|Hamilton|BM|32.3640|-64.6787|Atlantic/Bermuda|M
+BDB|YBUD|Bundaberg|AU|-24.9039|152.3190|Australia/Brisbane|M
+BDH|OIBL|Bandar Lengeh|IR|26.5320|54.8248|Asia/Tehran|M
+BDJ|WAOO|Banjarmasin|ID|-3.4339|114.7566|Asia/Makassar|M
+BDL|KBDL|Windsor Locks|US|41.9390|-72.6843|America/New_York|M
+BDO|WICC|Bandung|ID|-6.9019|107.5761|Asia/Jakarta|M
+BDQ|VABO|Vadodara|IN|22.3362|73.2263|Asia/Kolkata|M
+BDR|KBDR|Bridgeport|US|41.1635|-73.1262|America/New_York|M
+BDS|LIBR|Brindisi|IT|40.6576|17.9470|Europe/Rome|L
+BDT|FZFD|Gbadolite|CD|4.2532|20.9753|Africa/Kinshasa|M
+BDU|ENDU|Malselv|NO|69.0558|18.5404|Europe/Oslo|M
+BEB|EGPL|Balivanich|GB|57.4811|-7.3628|Europe/London|M
+BEF|MNBL|Bluefileds|NI|11.9910|-83.7741|America/Managua|M
+BEG|LYBE|Belgrad|RS|44.8184|20.3091|Europe/Belgrade|L
+BEJ|WAQT|Tanjung Redep|ID|2.1609|117.4347|Asia/Makassar|M
+BEL|SBBE|Belem|BR|-1.3793|-48.4763|America/Belem|L
+BEN|HLLB|Benghazi|LY|32.0968|20.2695|Africa/Tripoli|M
+BER|EDDB|Berlin|DE|52.3622|13.5007|Europe/Berlin|L
+BES|LFRB|Brest/Guipavas|FR|48.4479|-4.4185|Europe/Paris|M
+BET|PABE|Bethel|US|60.7786|-161.8372|America/Anchorage|M
+BEU|YBIE|Bedourie|AU|-24.3461|139.4600|Australia/Brisbane|M
+BEW|FQBR|Beira|MZ|-19.7964|34.9076|Africa/Maputo|M
+BEY|OLBA|Beirut|LB|33.8209|35.4884|Asia/Beirut|L
+BFD|KBFD|Bradford|US|41.8030|-78.6400|America/New_York|M
+BFF|KBFF|Scottsbluff|US|41.8740|-103.5956|America/Denver|M
+BFI|KBFI|Seattle|US|47.5300|-122.3019|America/Los_Angeles|M
+BFJ|ZUBJ|Bijie|CN|27.2671|105.4716|Asia/Shanghai|M
+BFL|KBFL|Bakersfield|US|35.4339|-119.0577|America/Los_Angeles|M
+BFN|FABL|Bloemfontain|ZA|-29.0927|26.3024|Africa/Johannesburg|M
+BFS|EGAA|Belfast|GB|54.6575|-6.2158|Europe/London|L
+BFV|VTUO|Buri Ram|TH|15.2295|103.2530|Asia/Bangkok|M
+BGA|SKBG|Bucaramanga|CO|7.1265|-73.1848|America/Bogota|M
+BGC|LPBG|Bragança|PT|41.8578|-6.7071|Europe/Lisbon|M
+BGF|FEFF|Bangui|CF|4.3985|18.5188|Africa/Bangui|M
+BGI|TBPB|Bridgetown|BB|13.0746|-59.4925|America/Barbados|M
+BGK|MZBG|Big Creek|BZ|16.5200|-88.4092|America/Belize|M
+BGM|KBGM|Binghamton|US|42.2084|-75.9796|America/New_York|M
+BGO|ENBR|Bergen|NO|60.2934|5.2181|Europe/Oslo|L
+BGR|KBGR|Bangor|US|44.8074|-68.8281|America/New_York|M
+BGW|ORBI|Baghdad|IQ|33.2625|44.2346|Asia/Baghdad|L
+BGY|LIME|Bergamo|IT|45.6739|9.7042|Europe/Rome|L
+BHB|KBHB|Bar Harbor|US|44.4497|-68.3615|America/New_York|M
+BHD|EGAC|Belfast|GB|54.6181|-5.8725|Europe/London|M
+BHE|NZWB|Blenheim|NZ|-41.5183|173.8700|Pacific/Auckland|M
+BHH|OEBH|Bisha|SA|19.9844|42.6209|Asia/Riyadh|M
+BHI|SAZB|Bahia Blanca|AR|-38.7250|-62.1693|America/Argentina/Buenos_Aires|M
+BHJ|VABJ|Bhuj|IN|23.2878|69.6702|Asia/Kolkata|M
+BHK|UZSB|Bukhara|UZ|39.7750|64.4833|Asia/Samarkand|M
+BHM|KBHM|Birmingham|US|33.5639|-86.7523|America/Chicago|M
+BHO|VABP|Bhopal|IN|23.2875|77.3374|Asia/Kolkata|M
+BHQ|YBHI|Broken Hill|AU|-32.0014|141.4720|Australia/Broken_Hill|M
+BHS|YBTH|Bathurst|AU|-33.4094|149.6520|Australia/Sydney|M
+BHU|VABV|Bhavnagar|IN|21.7522|72.1852|Asia/Kolkata|M
+BHV|OPBW|Bahawalpur|PK|29.3481|71.7180|Asia/Karachi|M
+BHX|EGBB|Birmingham|GB|52.4539|-1.7480|Europe/London|L
+BIA|LFKB|Bastia/Poretta|FR|42.5527|9.4837|Europe/Paris|M
+BIK|WABB|Biak|ID|-1.1894|136.1060|Asia/Jayapura|M
+BIL|KBIL|Billings|US|45.8078|-108.5441|America/Denver|M
+BIM|MYBS|South Bimini|BS|25.6999|-79.2647|America/Nassau|M
+BIO|LEBB|Bilbao|ES|43.3011|-2.9106|Europe/Madrid|M
+BIQ|LFBZ|Biarritz/Anglet/Bayonne|FR|43.4684|-1.5233|Europe/Paris|M
+BIR|VNVT|Biratnagar|NP|26.4842|87.2644|Asia/Kathmandu|M
+BIS|KBIS|Bismarck|US|46.7727|-100.7457|America/Chicago|M
+BJA|DAAE|Bejaia|DZ|36.7120|5.0699|Africa/Algiers|M
+BJB|OIMN|Bojnord|IR|37.4930|57.3082|Asia/Tehran|M
+BJF|ENBS|Båtsfjord|NO|70.6005|29.6914|Europe/Oslo|M
+BJI|KBJI|Bemidji|US|47.5107|-94.9347|America/Chicago|M
+BJL|GBYD|Banjul|GM|13.3380|-16.6522|Africa/Banjul|L
+BJM|HBBA|Bujumbura|BI|-3.3240|29.3185|Africa/Bujumbura|M
+BJR|HABD|Bahir Dar|ET|11.6081|37.3216|Africa/Addis_Ababa|M
+BJV|LTFE|Bodrum|TR|37.2506|27.6643|Europe/Istanbul|L
+BJX|MMLO|Silao|MX|20.9935|-101.4810|America/Mexico_City|L
+BJZ|LEBZ|Badajoz|ES|38.8913|-6.8213|Europe/Madrid|M
+BKI|WBKK|Kota Kinabalu|MY|5.9372|116.0510|Asia/Kuching|M
+BKK|VTBS|Bangkok|TH|13.6811|100.7470|Asia/Bangkok|L
+BKO|GABS|Senou|ML|12.5335|-7.9499|Africa/Bamako|L
+BKQ|YBCK|Blackall|AU|-24.4278|145.4290|Australia/Brisbane|M
+BKS|WIGG|Bengkulu|ID|-3.8611|102.3394|Asia/Jakarta|M
+BKW|KBKW|Beckley|US|37.7873|-81.1242|America/New_York|M
+BLA|SVBC|Barcelona|VE|10.1071|-64.6892|America/Caracas|L
+BLE|ESSD|Borlänge|SE|60.4220|15.5152|Europe/Stockholm|M
+BLF|KBLF|Bluefield|US|37.2959|-81.2075|America/New_York|M
+BLI|KBLI|Bellingham|US|48.7927|-122.5375|America/Los_Angeles|M
+BLJ|DABT|Batna|DZ|35.7521|6.3086|Africa/Algiers|M
+BLK|EGNH|Blackpool|GB|53.7717|-3.0286|Europe/London|M
+BLL|EKBI|Billund|DK|55.7403|9.1518|Europe/Copenhagen|L
+BLQ|LIPE|Bologna|IT|44.5354|11.2887|Europe/Rome|L
+BLR|VOBL|Bangalore|IN|13.1979|77.7063|Asia/Kolkata|L
+BLT|YBTR|Blackwater|AU|-23.6031|148.8070|Australia/Brisbane|M
+BLV|KBLV|Belleville|US|38.5452|-89.8352|America/Chicago|M
+BLZ|FWCL|Blantyre|MW|-15.6791|34.9740|Africa/Blantyre|M
+BMA|ESSB|Stockholm|SE|59.3544|17.9417|Europe/Stockholm|M
+BME|YBRM|Broome|AU|-17.9447|122.2320|Australia/Perth|M
+BMI|KBMI|Bloomington/Normal|US|40.4771|-88.9159|America/Chicago|M
+BMV|VVBM|Buôn Ma Thuột|VN|12.6683|108.1167|Asia/Ho_Chi_Minh|M
+BMY|NWWC|Waala|NC|-19.7206|163.6610|Pacific/Noumea|M
+BNA|KBNA|Nashville|US|36.1245|-86.6782|America/Chicago|L
+BND|OIKB|Bandar Abbas|IR|27.2183|56.3778|Asia/Tehran|M
+BNE|YBBN|Brisbane|AU|-27.3842|153.1170|Australia/Brisbane|L
+BNI|DNBE|Benin City|NG|6.3167|5.5988|Africa/Lagos|M
+BNK|YBNA|Ballina|AU|-28.8339|153.5620|Australia/Sydney|M
+BNN|ENBN|Brønnøy|NO|65.4611|12.2175|Europe/Oslo|M
+BNS|SVBI|Barinas|VE|8.6196|-70.2208|America/Caracas|M
+BNX|LQBK|Banja Luka|BA|44.9414|17.2975|Europe/Sarajevo|M
+BOB|NTTB|Motu Mute|PF|-16.4444|-151.7510|Pacific/Tahiti|M
+BOC|MPBO|Isla Colon|PA|9.3408|-82.2508|America/Panama|M
+BOD|LFBD|Bordeaux/Merignac|FR|44.8283|-0.7156|Europe/Paris|L
+BOG|SKBO|Bogota|CO|4.7016|-74.1469|America/Bogota|L
+BOH|EGHH|Bournemouth|GB|50.7800|-1.8425|Europe/London|M
+BOI|KBOI|Boise|US|43.5644|-116.2229|America/Boise|M
+BOJ|LBBG|Burgas|BG|42.5696|27.5152|Europe/Sofia|L
+BOM|VABB|Mumbai|IN|19.0887|72.8679|Asia/Kolkata|L
+BON|TNCB|Kralendijk|BQ|12.1310|-68.2685|America/Kralendijk|L
+BOO|ENBO|Bodø|NO|67.2692|14.3653|Europe/Oslo|M
+BOS|KBOS|Boston|US|42.3629|-71.0064|America/New_York|L
+BOY|DFOO|Bobo Dioulasso|BF|11.1601|-4.3310|Africa/Ouagadougou|M
+BPE|ZBDH|Qinhuangdao|CN|39.6664|119.0589|Asia/Shanghai|M
+BPL|ZWBL|Bole|CN|44.8950|82.3000|Asia/Shanghai|M
+BPN|WALL|Balikpapan|ID|-1.2672|116.8939|Asia/Makassar|L
+BPS|SBPS|Porto Seguro|BR|-16.4386|-39.0809|America/Bahia|M
+BPT|KBPT|Beaumont/Port Arthur|US|29.9508|-94.0207|America/Chicago|M
+BPX|ZUBD|Bangda|CN|30.5536|97.1083|Asia/Shanghai|M
+BPY|FMNQ|Besalampy|MG|-16.7445|44.4825|Indian/Antananarivo|M
+BQA|RPUR|Baler|PH|15.7298|121.5000|Asia/Manila|M
+BQK|KBQK|Brunswick|US|31.2590|-81.4663|America/New_York|M
+BQL|YBOU|Boulia|AU|-22.9133|139.9000|Australia/Brisbane|M
+BQN|TJBQ|Aguadilla|US|18.4949|-67.1294|America/Puerto_Rico|M
+BQS|UHBB|Blagoveschensk|RU|50.4254|127.4120|Asia/Yakutsk|M
+BQT|UMBB|Brest|BY|52.1083|23.8981|Europe/Minsk|M
+BRC|SAZS|San Carlos de Bariloche|AR|-41.1512|-71.1575|America/Argentina/Salta|M
+BRD|KBRD|Brainerd|US|46.4042|-94.1338|America/Chicago|M
+BRE|EDDW|Bremen|DE|53.0475|8.7867|Europe/Berlin|M
+BRI|LIBD|Bari|IT|41.1389|16.7606|Europe/Rome|L
+BRK|YBKE|Bourke|AU|-30.0392|145.9520|Australia/Sydney|M
+BRL|KBRL|Burlington|US|40.7830|-91.1256|America/Chicago|M
+BRM|SVBM|Barquisimeto|VE|10.0427|-69.3586|America/Caracas|M
+BRN|LSZB|Bern|CH|46.9141|7.4972|Europe/Zurich|M
+BRO|KBRO|Brownsville|US|25.9061|-97.4260|America/Chicago|M
+BRQ|LKTB|Brno|CZ|49.1513|16.6944|Europe/Prague|M
+BRR|EGPR|Eoligarry|GB|57.0228|-7.4431|Europe/London|M
+BRS|EGGD|Bristol|GB|51.3827|-2.7191|Europe/London|M
+BRU|EBBR|Brussels|BE|50.5405|4.2904|Europe/Brussels|M
+BRW|PABR|Utqiagvik|US|71.2849|-156.7686|America/Anchorage|M
+BRX|MDBH|Barahona|DO|18.2515|-71.1204|America/Santo_Domingo|M
+BSB|SBBR|Brasilia|BR|-15.8692|-47.9208|America/Sao_Paulo|L
+BSC|SKBS|Bahia Solano|CO|6.2029|-77.3947|America/Bogota|M
+BSD|ZPBS|Baoshan|CN|25.0533|99.1683|Asia/Shanghai|M
+BSG|FGBT|Bata|GQ|1.9055|9.8057|Africa/Malabo|M
+BSK|DAUB|Biskra|DZ|34.7933|5.7382|Africa/Algiers|M
+BSL|LFSB|Bale/Mulhouse|FR|47.5896|7.5299|Europe/Paris|L
+BSO|RPUO|Basco|PH|20.4513|121.9800|Asia/Manila|M
+BSR|ORMM|Basrah|IQ|30.5491|47.6621|Asia/Baghdad|M
+BTC|VCCB|Batticaloa|LK|7.7058|81.6788|Asia/Colombo|M
+BTH|WIDD|Batam|ID|1.1234|104.1154|Asia/Jakarta|M
+BTJ|WITT|Banda Aceh|ID|5.5202|95.4210|Asia/Jakarta|M
+BTK|UIBB|Bratsk|RU|56.3706|101.6980|Asia/Irkutsk|M
+BTM|KBTM|Butte|US|45.9548|-112.4975|America/Denver|M
+BTR|KBTR|Baton Rouge|US|30.5330|-91.1510|America/Chicago|M
+BTS|LZIB|Bratislava|SK|48.1702|17.2127|Europe/Bratislava|L
+BTU|WBGB|Bintulu|MY|3.1239|113.0200|Asia/Kuching|M
+BTV|KBTV|Burlington|US|44.4720|-73.1533|America/New_York|M
+BUA|AYBK|Buka Island|PG|-5.4223|154.6730|Pacific/Bougainville|M
+BUD|LHBP|Budapest|HU|47.4369|19.2556|Europe/Budapest|L
+BUF|KBUF|Buffalo|US|42.9404|-78.7306|America/New_York|L
+BUN|SKBU|Buenaventura|CO|3.8196|-76.9898|America/Bogota|M
+BUQ|FVBU|Bulawayo|ZW|-20.0174|28.6179|Africa/Harare|M
+BUR|KBUR|Burbank|US|34.2007|-118.3587|America/Los_Angeles|M
+BUS|UGSB|Batumi|GE|41.6103|41.5997|Asia/Tbilisi|M
+BUX|FZKA|Bunia|CD|1.5657|30.2208|Africa/Lubumbashi|M
+BUZ|OIBB|Bushehr|IR|28.9448|50.8346|Asia/Tehran|M
+BVA|LFOB|Beauvais/Tille|FR|49.4544|2.1128|Europe/Paris|M
+BVB|SBBV|Boa Vista|BR|2.8414|-60.6922|America/Boa_Vista|M
+BVC|GVBA|Rabil|CV|16.1365|-22.8889|Atlantic/Cape_Verde|M
+BVE|LFSL|Nespouls|FR|45.0397|1.4855|Europe/Paris|M
+BVG|ENBV|Berlevåg|NO|70.8714|29.0342|Europe/Oslo|M
+BVH|SBVH|Vilhena|BR|-12.6944|-60.0983|America/Porto_Velho|M
+BVI|YBDV|Birdsville|AU|-25.8975|139.3480|Australia/Brisbane|M
+BVJ|USDB|Bovanenkovo|RU|70.3153|68.3336|Asia/Yekaterinburg|M
+BWA|VNBW|Bhairahawa|NP|27.5072|83.4181|Asia/Kathmandu|M
+BWI|KBWI|Baltimore|US|39.1757|-76.6690|America/New_York|L
+BWK|LDSB|Brac Island|HR|43.2857|16.6797|Europe/Zagreb|M
+BWN|WBSB|Bandar Seri Begawan|BN|4.9442|114.9280|Asia/Brunei|L
+BWO|UWSB|Balakovo|RU|51.8583|47.7456|Europe/Saratov|M
+BWT|YWYY|Burnie|AU|-40.9989|145.7310|Australia/Hobart|M
+BXR|OIKM|Bam|IR|29.0842|58.4500|Asia/Tehran|M
+BXU|RPME|Butuan City|PH|8.9513|125.4780|Asia/Manila|M
+BYK|DIBK|Bouake|CI|7.7388|-5.0737|Africa/Abidjan|M
+BYM|MUBY|Bayamo|CU|20.3964|-76.6214|America/Havana|M
+BYN|ZMBH|Bayankhongor|MN|46.1633|100.7040|Asia/Ulaanbaatar|M
+BZE|MZBZ|Belize City|BZ|17.5391|-88.3082|America/Belize|L
+BZG|EPBY|Bydgoszcz|PL|53.0968|17.9777|Europe/Warsaw|M
+BZI|LTBF|Balikesir|TR|39.6193|27.9260|Europe/Istanbul|M
+BZK|UUBP|Bryansk|RU|53.2142|34.1764|Europe/Moscow|M
+BZL|VGBR|Barisal|BD|22.8010|90.3012|Asia/Dhaka|M
+BZN|KBZN|Bozeman|US|45.7768|-111.1503|America/Denver|M
+BZO|LIPB|Bolzano|IT|46.4602|11.3264|Europe/Rome|M
+BZR|LFMU|Beziers/Vias|FR|43.3235|3.3539|Europe/Paris|M
+BZV|FCBB|Brazzaville|CG|-4.2517|15.2530|Africa/Brazzaville|M
+CAB|FNCA|Cabinda|AO|-5.5970|12.1884|Africa/Luanda|M
+CAC|SBCA|Cascavel|BR|-25.0003|-53.5008|America/Sao_Paulo|M
+CAE|KCAE|Columbia|US|33.9388|-81.1195|America/New_York|M
+CAG|LIEE|Cagliari|IT|39.2515|9.0543|Europe/Rome|L
+CAH|VVCM|Cà Mau|VN|9.1775|105.1761|Asia/Ho_Chi_Minh|M
+CAI|HECA|Cairo|EG|30.1219|31.4056|Africa/Cairo|L
+CAJ|SVCN|Canaima|VE|6.2320|-62.8544|America/Caracas|M
+CAK|KCAK|Akron|US|40.9151|-81.4436|America/New_York|M
+CAL|EGEC|Campbeltown|GB|55.4372|-5.6864|Europe/London|M
+CAN|ZGGG|Guangzhou|CN|23.3924|113.2990|Asia/Shanghai|L
+CAP|MTCH|Cap Haitien|HT|19.7330|-72.1947|America/Port-au-Prince|M
+CAT|LPCS|Cascais|PT|38.7250|-9.3552|Europe/Lisbon|M
+CAW|SBCP|Campos Dos Goytacazes|BR|-21.6983|-41.3017|America/Sao_Paulo|M
+CAY|SOCA|Cayenne / Rochambeau|GF|4.8198|-52.3604|America/Cayenne|L
+CAZ|YCBA|Cobar|AU|-31.5383|145.7940|Australia/Sydney|M
+CBB|SLCB|Cochabamba|BO|-17.4211|-66.1771|America/La_Paz|M
+CBH|DAOR|Bechar|DZ|31.6457|-2.2699|Africa/Algiers|M
+CBO|RPMC|Cotabato City|PH|7.1652|124.2100|Asia/Manila|M
+CBQ|DNCA|Calabar|NG|4.9762|8.3472|Africa/Lagos|M
+CBR|YSCB|Canberra|AU|-35.3069|149.1950|Australia/Sydney|M
+CBT|FNCT|Catumbela|AO|-12.4792|13.4869|Africa/Luanda|M
+CCC|MUCC|Cayo Coco|CU|22.4610|-78.3284|America/Havana|M
+CCF|LFMK|Carcassonne/Salvaza|FR|43.2160|2.3063|Europe/Paris|M
+CCJ|VOCL|Calicut|IN|11.1368|75.9553|Asia/Kolkata|M
+CCK|YPCC|Cocos (Keeling) Islands|CC|-12.1883|96.8339|Indian/Cocos|M
+CCM|SBCM|Criciuma|BR|-28.7244|-49.4214|America/Sao_Paulo|M
+CCP|SCIE|Concepcion|CL|-36.7727|-73.0631|America/Santiago|M
+CCS|SVMI|Caracas|VE|10.6031|-66.9906|America/Caracas|L
+CCU|VECC|Kolkata|IN|22.6547|88.4467|Asia/Kolkata|L
+CCZ|MYBC|Chub Cay|BS|25.4171|-77.8809|America/Nassau|M
+CDC|KCDC|Cedar City|US|37.7010|-113.0989|America/Denver|M
+CDE|ZBCD|Chengde|CN|41.1229|118.0713|Asia/Shanghai|M
+CDG|LFPG|Paris|FR|49.0128|2.5500|Europe/Paris|L
+CDP|VOCP|Kadapa|IN|14.5100|78.7728|Asia/Kolkata|M
+CDT|LECH|Castellón de la Plana|ES|40.2142|0.0737|Europe/Madrid|M
+CDV|PACV|Cordova|US|60.4916|-145.4776|America/Anchorage|M
+CEB|RPVM|Lapu-Lapu City|PH|10.3075|123.9790|Asia/Manila|L
+CEC|KCEC|Crescent City|US|41.7802|-124.2365|America/Los_Angeles|M
+CED|YCDU|Ceduna|AU|-32.1306|133.7100|Australia/Adelaide|M
+CEE|ULWC|Cherepovets|RU|59.2767|38.0283|Europe/Moscow|M
+CEI|VTCT|Chiang Rai|TH|19.9523|99.8829|Asia/Bangkok|M
+CEK|USCC|Chelyabinsk|RU|55.3058|61.5033|Asia/Yekaterinburg|M
+CEN|MMCN|Ciudad Obregon|MX|27.3926|-109.8330|America/Hermosillo|M
+CEQ|LFMD|Cannes/Mandelieu|FR|43.5420|6.9535|Europe/Paris|M
+CER|LFRC|Cherbourg/Maupertus|FR|49.6501|-1.4703|Europe/Paris|M
+CFE|LFLC|Clermont-Ferrand/Auvergne|FR|45.7867|3.1692|Europe/Paris|M
+CFG|MUCF|Cienfuegos|CU|22.1500|-80.4142|America/Havana|M
+CFK|DAOI|Chlef|DZ|36.2168|1.3407|Africa/Algiers|M
+CFN|EIDL|Donegal|IE|55.0442|-8.3410|Europe/Dublin|M
+CFR|LFRK|Caen/Carpiquet|FR|49.1733|-0.4500|Europe/Paris|M
+CFS|YSCH|Coffs Harbour|AU|-30.3206|153.1160|Australia/Sydney|M
+CFU|LGKR|Kerkyra Island|GR|39.6019|19.9117|Europe/Athens|M
+CGB|SBCY|Cuiaba|BR|-15.6529|-56.1167|America/Cuiaba|M
+CGD|ZGCD|Changde|CN|28.9189|111.6400|Asia/Shanghai|M
+CGH|SBSP|Sao Paulo|BR|-23.6261|-46.6564|America/Sao_Paulo|M
+CGI|KCGI|Cape Girardeau|US|37.2253|-89.5708|America/Chicago|M
+CGK|WIII|Jakarta|ID|-6.1265|106.6611|Asia/Jakarta|L
+CGM|RPMH|Mambajao|PH|9.2535|124.7070|Asia/Manila|M
+CGN|EDDK|Cologne|DE|50.8659|7.1427|Europe/Berlin|L
+CGO|ZHCC|Zhengzhou|CN|34.5197|113.8410|Asia/Shanghai|L
+CGP|VGEG|Chittagong|BD|22.2496|91.8133|Asia/Dhaka|M
+CGQ|ZYCC|Changchun|CN|43.9962|125.6850|Asia/Shanghai|L
+CGR|SBCG|Campo Grande|BR|-20.4687|-54.6725|America/Campo_Grande|M
+CGY|RPMY|Laguindingan|PH|8.6125|124.4569|Asia/Manila|M
+CHA|KCHA|Chattanooga|US|35.0352|-85.2036|America/New_York|M
+CHC|NZCH|Christchurch|NZ|-43.4894|172.5320|Pacific/Auckland|L
+CHG|ZYCY|Chaoyang|CN|41.5381|120.4350|Asia/Shanghai|M
+CHH|SPPY|Chachapoyas|PE|-6.2018|-77.8561|America/Lima|M
+CHM|SPEO|Chimbote|PE|-9.1496|-78.5238|America/Lima|M
+CHO|KCHO|Charlottesville|US|38.1396|-78.4523|America/New_York|M
+CHQ|LGSA|Souda|GR|35.5317|24.1497|Europe/Athens|M
+CHS|KCHS|Charleston|US|32.8986|-80.0405|America/New_York|M
+CHT|NZCI|Waitangi|NZ|-43.8100|-176.4570|Pacific/Chatham|M
+CHX|MPCH|Changuinola|PA|9.4586|-82.5168|America/Panama|M
+CIA|LIRA|Roma|IT|41.7994|12.5949|Europe/Rome|M
+CID|KCID|Cedar Rapids|US|41.8847|-91.7108|America/Chicago|M
+CIF|ZBCF|Chifeng|CN|42.2350|118.9080|Asia/Shanghai|M
+CIJ|SLCO|Cobija|BO|-11.0404|-68.7830|America/La_Paz|M
+CIT|UAII|Shymkent|KZ|42.3642|69.4789|Asia/Almaty|M
+CIU|KCIU|Sault Ste Marie|US|46.2508|-84.4724|America/Detroit|M
+CIW|TVSC|Canouan|VC|12.6990|-61.3424|America/St_Vincent|M
+CIX|SPHI|Chiclayo|PE|-6.7875|-79.8281|America/Lima|M
+CIY|LICB|Comiso|IT|36.9946|14.6072|Europe/Rome|M
+CJA|SPJR|Cajamarca|PE|-7.1392|-78.4894|America/Lima|M
+CJB|VOCB|Coimbatore|IN|11.0300|77.0434|Asia/Kolkata|M
+CJC|SCCF|Calama|CL|-22.4982|-68.9036|America/Santiago|M
+CJJ|RKTU|Cheongju|KR|36.7166|127.4990|Asia/Seoul|M
+CJL|OPCH|Chitral|PK|35.8866|71.8006|Asia/Karachi|M
+CJM|VTSE|Chumphon|TH|10.7112|99.3617|Asia/Bangkok|M
+CJS|MMCS|Ciudad Juarez|MX|31.6361|-106.4290|America/Ciudad_Juarez|M
+CJU|RKPC|Jeju City|KR|33.5113|126.4930|Asia/Seoul|L
+CKB|KCKB|Clarksburg|US|39.2977|-80.2275|America/New_York|M
+CKG|ZUCK|Chongqing|CN|29.7192|106.6420|Asia/Shanghai|L
+CKH|UESO|Chokurdah|RU|70.6231|147.9020|Asia/Srednekolymsk|M
+CKS|SBCJ|Carajas|BR|-6.1153|-50.0014|America/Belem|M
+CKY|GUCY|Conakry|GN|9.5769|-13.6120|Africa/Conakry|M
+CKZ|LTBH|Canakkale|TR|40.1377|26.4268|Europe/Istanbul|M
+CLD|KCRQ|Carlsbad|US|33.1283|-117.2801|America/Los_Angeles|M
+CLE|KCLE|Cleveland|US|41.4094|-81.8547|America/New_York|L
+CLJ|LRCL|Cluj-Napoca|RO|46.7852|23.6862|Europe/Bucharest|M
+CLL|KCLL|College Station|US|30.5880|-96.3625|America/Chicago|M
+CLM|KCLM|Port Angeles|US|48.1202|-123.4997|America/Los_Angeles|M
+CLO|SKCL|Cali|CO|3.5432|-76.3816|America/Bogota|M
+CLQ|MMIA|Colima|MX|19.2770|-103.5770|America/Mexico_City|M
+CLT|KCLT|Charlotte|US|35.2132|-80.9514|America/New_York|L
+CLY|LFKC|Calvi/Sainte-Catherine|FR|42.5308|8.7932|Europe/Paris|M
+CMA|YCMU|Cunnamulla|AU|-28.0300|145.6220|Australia/Brisbane|M
+CMB|VCBI|Colombo|LK|7.1808|79.8841|Asia/Colombo|L
+CME|MMCE|Ciudad del Carmen|MX|18.6537|-91.7990|America/Merida|M
+CMF|LFLB|Chambery/Aix-les-Bains|FR|45.6381|5.8802|Europe/Paris|M
+CMG|SBCR|Corumba|BR|-19.0119|-57.6714|America/Campo_Grande|M
+CMH|KCMH|Columbus|US|39.9969|-82.8922|America/New_York|L
+CMI|KCMI|Champaign/Urbana|US|40.0386|-88.2765|America/Chicago|M
+CMN|GMMN|Casablanca|MA|33.3675|-7.5900|Africa/Casablanca|L
+CMU|AYCH|Kundiawa|PG|-6.0243|144.9710|Pacific/Port_Moresby|M
+CMW|MUCM|Camaguey|CU|21.4203|-77.8475|America/Havana|M
+CMX|KCMX|Hancock|US|47.1684|-88.4891|America/Detroit|M
+CNB|YCNM|Coonamble|AU|-30.9833|148.3760|Australia/Sydney|M
+CND|LRCK|Constanta|RO|44.3622|28.4883|Europe/Bucharest|M
+CNF|SBCF|Belo Horizonte|BR|-19.6244|-43.9719|America/Sao_Paulo|L
+CNI|ZYCH|Changhai|CN|39.2667|122.6669|Asia/Shanghai|M
+CNJ|YCCY|Cloncurry|AU|-20.6686|140.5040|Australia/Brisbane|M
+CNL|EKSN|Sindal|DK|57.5035|10.2294|Europe/Copenhagen|M
+CNM|KCNM|Carlsbad|US|32.3374|-104.2634|America/Denver|M
+CNN|VOKN|Mattannur|IN|11.9158|75.5458|Asia/Kolkata|M
+CNQ|SARC|Corrientes|AR|-27.4455|-58.7619|America/Argentina/Cordoba|M
+CNS|YBCS|Cairns|AU|-16.8858|145.7550|Australia/Brisbane|M
+CNX|VTCC|Chiang Mai|TH|18.7668|98.9626|Asia/Bangkok|L
+CNY|KCNY|Moab|US|38.7576|-109.7535|America/Denver|M
+COD|KCOD|Cody|US|44.5202|-109.0238|America/Denver|M
+COK|VOCI|Cochin|IN|10.1520|76.4019|Asia/Kolkata|L
+COO|DBBB|Cotonou|BJ|6.3572|2.3843|Africa/Porto-Novo|M
+COR|SACO|Cordoba|AR|-31.3236|-64.2080|America/Argentina/Cordoba|M
+COS|KCOS|Colorado Springs|US|38.8058|-104.7008|America/Denver|M
+COU|KCOU|Columbia|US|38.8177|-92.2178|America/Chicago|M
+CPC|SAZY|Chapelco/San Martin de los Andes|AR|-40.0754|-71.1373|America/Argentina/Salta|M
+CPD|YCBP|Coober Pedy|AU|-29.0400|134.7210|Australia/Adelaide|M
+CPE|MMCP|Campeche|MX|19.8168|-90.5003|America/Merida|M
+CPH|EKCH|Copenhagen|DK|55.6179|12.6560|Europe/Copenhagen|L
+CPO|SCAT|Copiapo|CL|-27.2612|-70.7792|America/Santiago|M
+CPR|KCPR|Casper|US|42.9059|-106.4636|America/Denver|M
+CPT|FACT|Cape Town|ZA|-33.9648|18.6017|Africa/Johannesburg|L
+CPV|SBKG|Campina Grande|BR|-7.2699|-35.8964|America/Fortaleza|M
+CQW|ZUWL|Wulong|CN|29.4658|107.6922|Asia/Shanghai|M
+CRA|LRCV|Craiova|RO|44.3181|23.8886|Europe/Bucharest|M
+CRC|SKGO|Cartago|CO|4.7582|-75.9557|America/Bogota|M
+CRD|SAVC|Comodoro Rivadavia|AR|-45.7853|-67.4655|America/Argentina/Catamarca|M
+CRI|MYCI|Colonel Hill|BS|22.7456|-74.1824|America/Nassau|M
+CRK|RPLC|Angeles City|PH|15.1860|120.5600|Asia/Manila|M
+CRL|EBCI|Brussels|BE|50.2736|4.2710|Europe/Brussels|M
+CRM|RPVF|Catarman|PH|12.5024|124.6360|Asia/Manila|M
+CRP|KCRP|Corpus Christi|US|27.7722|-97.5024|America/Chicago|M
+CRV|LIBC|Crotone|IT|38.9972|17.0802|Europe/Rome|M
+CRW|KCRW|Charleston|US|38.3760|-81.5929|America/New_York|M
+CRZ|UTAV|Turkmenabat|TM|38.9308|63.5638|Asia/Ashgabat|M
+CSG|KCSG|Columbus|US|32.5163|-84.9389|America/New_York|M
+CSK|GOGS|Cap Skirring|SN|12.4102|-16.7461|Africa/Dakar|M
+CSX|ZGHA|Changsha|CN|28.1892|113.2200|Asia/Shanghai|L
+CSY|UWKS|Cheboksary|RU|56.0903|47.3473|Europe/Moscow|M
+CTA|LICC|Catania|IT|37.4668|15.0664|Europe/Rome|L
+CTC|SANC|Catamarca|AR|-28.5956|-65.7517|America/Argentina/Catamarca|M
+CTD|MPCE|Chitre|PA|7.9878|-80.4097|America/Panama|M
+CTG|SKCG|Cartagena|CO|10.4424|-75.5130|America/Bogota|M
+CTL|YBCV|Charleville|AU|-26.4133|146.2620|Australia/Brisbane|M
+CTM|MMCM|Chetumal|MX|18.5047|-88.3268|America/Cancun|M
+CTN|YCKN|Cooktown|AU|-15.4447|145.1840|Australia/Brisbane|M
+CTS|RJCC|Chitose / Tomakomai|JP|42.7752|141.6920|Asia/Tokyo|L
+CTU|ZUUU|Chengdu|CN|30.5785|103.9470|Asia/Shanghai|L
+CUA|MMDA|Ciudad Constitucion|MX|25.0538|-111.6150|America/Mazatlan|M
+CUC|SKCC|Cucuta|CO|7.9276|-72.5115|America/Bogota|M
+CUE|SECU|Cuenca|EC|-2.8895|-78.9844|America/Guayaquil|M
+CUF|LIMZ|Cuneo|IT|44.5470|7.6232|Europe/Rome|M
+CUK|MZCK|Caye Caulker|BZ|17.7347|-88.0333|America/Belize|M
+CUL|MMCL|Culiacan|MX|24.7645|-107.4750|America/Mazatlan|M
+CUM|SVCU|Cumaná|VE|10.4503|-64.1305|America/Caracas|M
+CUN|MMUN|Cancun|MX|21.0365|-86.8771|America/Cancun|L
+CUP|SVCP|Carupano|VE|10.6600|-63.2617|America/Caracas|M
+CUQ|YCOE|Coen|AU|-13.7608|143.1140|Australia/Brisbane|M
+CUR|TNCC|Willemstad|CW|12.1889|-68.9598|America/Curacao|L
+CUU|MMCU|Chihuahua|MX|28.7029|-105.9650|America/Chihuahua|M
+CUZ|SPZO|Cusco|PE|-13.5357|-71.9388|America/Lima|L
+CVG|KCVG|Covington|US|39.0488|-84.6678|America/New_York|L
+CVJ|MMCB|Cuernavaca|MX|18.8348|-99.2613|America/Mexico_City|M
+CVM|MMCV|Ciudad Victoria|MX|23.7033|-98.9565|America/Monterrey|M
+CVQ|YCAR|Carnarvon|AU|-24.8806|113.6720|Australia/Perth|M
+CWA|KCWA|Mosinee|US|44.7778|-89.6659|America/Chicago|M
+CWB|SBCT|Curitiba|BR|-25.5285|-49.1758|America/Sao_Paulo|M
+CWC|UKLN|Chernivtsi|UA|48.2593|25.9808|Europe/Kyiv|M
+CWL|EGFF|Cardiff|GB|51.3967|-3.3433|Europe/London|M
+CXB|VGCB|Cox's Bazar|BD|21.4522|91.9639|Asia/Dhaka|M
+CXI|PLCH|Banana|KI|1.9862|-157.3500|Pacific/Kiritimati|M
+CXJ|SBCX|Caxias Do Sul|BR|-29.1971|-51.1875|America/Sao_Paulo|M
+CXP|WAHL|Cilacap|ID|-7.6444|109.0347|Asia/Jakarta|M
+CXR|VVCR|Nha Trang|VN|11.9956|109.2183|Asia/Ho_Chi_Minh|M
+CYA|MTCA|Les Cayes|HT|18.2711|-73.7883|America/Port-au-Prince|M
+CYB|MWCB|Cayman Brac|KY|19.6870|-79.8828|America/Cayman|M
+CYI|RCKU|Chiayi City|TW|23.4618|120.3930|Asia/Taipei|M
+CYO|MUCL|Cayo Largo del Sur|CU|21.6165|-81.5460|America/Havana|M
+CYP|RPVC|Calbayog City|PH|12.0727|124.5450|Asia/Manila|M
+CYS|KCYS|Cheyenne|US|41.1556|-104.8105|America/Denver|M
+CYW|MMCY|Celaya|MX|20.5460|-100.8870|America/Mexico_City|M
+CYX|UESS|Cherskiy|RU|68.7406|161.3380|Asia/Srednekolymsk|M
+CYZ|RPUY|Cauayan City|PH|16.9299|121.7530|Asia/Manila|M
+CZE|SVCR|Coro|VE|11.4149|-69.6809|America/Caracas|M
+CZL|DABC|Constantine|DZ|36.2760|6.6204|Africa/Algiers|M
+CZM|MMCZ|Cozumel|MX|20.5224|-86.9256|America/Cancun|L
+CZS|SBCZ|Cruzeiro Do Sul|BR|-7.5999|-72.7695|America/Rio_Branco|M
+CZU|SKCZ|Corozal|CO|9.3327|-75.2856|America/Bogota|M
+CZX|ZSCG|Changzhou|CN|31.9197|119.7790|Asia/Shanghai|M
+DAB|KDAB|Daytona Beach|US|29.1799|-81.0580|America/New_York|M
+DAC|VGHS|Dhaka|BD|23.8434|90.3978|Asia/Dhaka|L
+DAD|VVDN|Đà Nẵng|VN|16.0439|108.2003|Asia/Ho_Chi_Minh|M
+DAL|KDAL|Dallas|US|32.8459|-96.8509|America/Chicago|M
+DAM|OSDI|Damascus|SY|33.4115|36.5156|Asia/Damascus|L
+DAR|HTDA|Dar es Salaam|TZ|-6.8781|39.2026|Africa/Dar_es_Salaam|L
+DAU|AYDU|Daru|PG|-9.0868|143.2080|Pacific/Port_Moresby|M
+DAV|MPDA|David|PA|8.3910|-82.4350|America/Panama|M
+DAY|KDAY|Dayton|US|39.9023|-84.2194|America/New_York|M
+DBB|HEAL|El Alamein|EG|30.9245|28.4614|Africa/Cairo|M
+DBO|YSDU|Dubbo|AU|-32.2167|148.5750|Australia/Sydney|M
+DBQ|KDBQ|Dubuque|US|42.4020|-90.7095|America/Chicago|M
+DBV|LDDU|Dubrovnik|HR|42.5614|18.2682|Europe/Zagreb|M
+DCA|KDCA|Washington|US|38.8514|-77.0377|America/New_York|L
+DCF|TDCF|Canefield|DM|15.3367|-61.3922|America/Dominica|M
+DCM|LFCK|Castres/Mazamet|FR|43.5563|2.2892|Europe/Paris|M
+DCY|ZUDC|Daocheng County|CN|29.3231|100.0533|Asia/Shanghai|M
+DDC|KDDC|Dodge City|US|37.7631|-99.9654|America/Chicago|M
+DDG|ZYDD|Dandong|CN|40.0247|124.2860|Asia/Shanghai|M
+DEA|OPDG|Dera Ghazi Khan|PK|29.9610|70.4859|Asia/Karachi|M
+DEB|LHDC|Debrecen|HU|47.4889|21.6153|Europe/Budapest|M
+DEC|KDEC|Decatur|US|39.8346|-88.8657|America/Chicago|M
+DED|VIDN|Dehradun|IN|30.1897|78.1803|Asia/Kolkata|M
+DEF|OIAD|Dezful|IR|32.4344|48.3976|Asia/Tehran|M
+DEL|VIDP|New Delhi|IN|28.5665|77.1031|Asia/Kolkata|L
+DEN|KDEN|Denver|US|39.8617|-104.6732|America/Denver|L
+DFW|KDFW|Dallas-Fort Worth|US|32.8972|-97.0377|America/Chicago|L
+DGA|MZPB|Dangriga|BZ|16.9823|-88.2285|America/Belize|M
+DGO|MMDO|Durango|MX|24.1242|-104.5280|America/Monterrey|L
+DGT|RPVD|Dumaguete City|PH|9.3337|123.3000|Asia/Manila|M
+DHM|VIGG|Dharamshala|IN|32.1651|76.2634|Asia/Kolkata|M
+DHN|KDHN|Dothan|US|31.3210|-85.4495|America/Chicago|M
+DIB|VEMN|Dibrugarh|IN|27.4839|95.0169|Asia/Kolkata|M
+DIE|FMNA|Antsiranana|MG|-12.3494|49.2917|Indian/Antananarivo|M
+DIG|ZPDQ|Shangri-La|CN|27.7936|99.6772|Asia/Shanghai|M
+DIJ|LFSD|Dijon/Longvic|FR|47.2689|5.0900|Europe/Paris|M
+DIL|WPDL|Dili|TL|-8.5464|125.5260|Asia/Dili|M
+DIN|VVDB|Điện Biên Phủ|VN|21.4022|103.0006|Asia/Ho_Chi_Minh|M
+DIR|HADR|Dire Dawa|ET|9.6247|41.8542|Africa/Addis_Ababa|M
+DIS|FCPD|Dolisie|CG|-4.2063|12.6599|Africa/Brazzaville|M
+DIY|LTCC|Diyarbakir|TR|37.8939|40.2010|Europe/Istanbul|M
+DJE|DTTJ|Djerba|TN|33.8750|10.7755|Africa/Tunis|M
+DJG|DAAJ|Djanet|DZ|24.2928|9.4524|Africa/Algiers|M
+DJJ|WAJJ|Jayapura|ID|-2.5718|140.5123|Asia/Jayapura|L
+DKR|GOOY|Dakar|SN|14.7397|-17.4902|Africa/Dakar|M
+DLA|FKKD|Douala|CM|4.0061|9.7195|Africa/Douala|M
+DLC|ZYTL|Dalian|CN|38.9657|121.5390|Asia/Shanghai|L
+DLE|LFGJ|Dole/Tavaux|FR|47.0390|5.4272|Europe/Paris|M
+DLG|PADL|Dillingham|US|59.0447|-158.5055|America/Anchorage|M
+DLH|KDLH|Duluth|US|46.8421|-92.1932|America/Chicago|M
+DLI|VVDL|Đà Lạt|VN|11.7533|108.3681|Asia/Ho_Chi_Minh|M
+DLM|LTBS|Dalaman|TR|36.7131|28.7925|Europe/Istanbul|L
+DLU|ZPDL|Xiaguan|CN|25.6494|100.3190|Asia/Shanghai|M
+DLZ|ZMDZ|Dalanzadgad|MN|43.5917|104.4300|Asia/Ulaanbaatar|M
+DMB|UADD|Taraz|KZ|42.8536|71.3036|Asia/Almaty|M
+DME|UUDD|Moscow|RU|55.4088|37.9063|Europe/Moscow|L
+DMK|VTBD|Bangkok|TH|13.9126|100.6070|Asia/Bangkok|L
+DMM|OEDF|Ad Dammam|SA|26.4712|49.7979|Asia/Riyadh|L
+DMU|VEMR|Dimapur|IN|25.8839|93.7711|Asia/Kolkata|M
+DND|EGPN|Dundee|GB|56.4525|-3.0258|Europe/London|M
+DNH|ZLDH|Dunhuang|CN|40.1611|94.8092|Asia/Shanghai|M
+DNK|UKDD|Dnipro|UA|48.3572|35.1006|Europe/Kyiv|M
+DNR|LFRD|Dinard/Pleurtuit/Saint-Malo|FR|48.5877|-2.0800|Europe/Paris|M
+DNZ|LTAY|Denizli|TR|37.7856|29.7013|Europe/Istanbul|M
+DOD|HTDO|Dodoma|TZ|-6.1704|35.7526|Africa/Dar_es_Salaam|M
+DOG|HSDN|Dongola|SD|19.1539|30.4301|Africa/Khartoum|M
+DOH|OTHH|Doha|QA|25.2606|51.6138|Asia/Qatar|L
+DOL|LFRG|Deauville|FR|49.3653|0.1543|Europe/Paris|M
+DOM|TDPD|Marigot|DM|15.5470|-61.3000|America/Dominica|M
+DPL|RPMG|Dipolog City|PH|8.6020|123.3419|Asia/Manila|M
+DPO|YDPO|Devonport|AU|-41.1697|146.4300|Australia/Hobart|M
+DPS|WADD|Denpasar|ID|-8.7475|115.1692|Asia/Makassar|L
+DQM|OODQ|Duqm|OM|19.5019|57.6342|Asia/Muscat|L
+DRO|KDRO|Durango|US|37.1515|-107.7538|America/Denver|M
+DRP|RPLK|Daraga|PH|13.1122|123.6772|Asia/Manila|M
+DRS|EDDC|Dresden|DE|51.1328|13.7672|Europe/Berlin|M
+DRW|YPDN|Darwin|AU|-12.4147|130.8770|Australia/Darwin|L
+DSK|OPDI|Dera Ismael Khan|PK|31.9094|70.8966|Asia/Karachi|M
+DSM|KDSM|Des Moines|US|41.5340|-93.6631|America/Chicago|M
+DSN|ZBDS|Ordos|CN|39.4900|109.8614|Asia/Shanghai|M
+DSO|ZKSD|Hamhung|KP|39.7452|127.4740|Asia/Pyongyang|M
+DSS|GOBD|Diass|SN|14.6711|-17.0669|Africa/Dakar|L
+DTM|EDLW|Dortmund|DE|51.5183|7.6122|Europe/Berlin|M
+DTW|KDTW|Detroit|US|42.2124|-83.3534|America/Detroit|L
+DUB|EIDW|Dublin|IE|53.4213|-6.2701|Europe/Dublin|L
+DUD|NZDN|Dunedin|NZ|-45.9281|170.1980|Pacific/Auckland|M
+DUE|FNDU|Chitato|AO|-7.4009|20.8185|Africa/Luanda|M
+DUJ|KDUJ|Dubois|US|41.1783|-78.8987|America/New_York|M
+DUM|WIBD|Dumai|ID|1.6092|101.4336|Asia/Jakarta|M
+DUR|FALE|Durban|ZA|-29.6144|31.1197|Africa/Johannesburg|L
+DUS|EDDL|Dusseldorf|DE|51.2895|6.7668|Europe/Berlin|L
+DUT|PADU|Unalaska|US|53.8989|-166.5450|America/Nome|M
+DVL|KDVL|Devils Lake|US|48.1166|-98.9100|America/Chicago|M
+DVO|RPMD|Davao City|PH|7.1255|125.6460|Asia/Manila|L
+DWC|OMDW|Jebel Ali|AE|24.8967|55.1614|Asia/Dubai|L
+DWD|OEDM|Al Dawadmi|SA|24.4497|44.1211|Asia/Riyadh|M
+DXB|OMDB|Dubai|AE|25.2528|55.3644|Asia/Dubai|L
+DYR|UHMA|Anadyr|RU|64.7349|177.7410|Asia/Anadyr|M
+DYU|UTDD|Dushanbe|TJ|38.5433|68.8250|Asia/Dushanbe|M
+DZA|FMCZ|Dzaoudzi|YT|-12.8047|45.2811|Indian/Mayotte|M
+DZN|UAKD|Zhezkazgan|KZ|47.7083|67.7333|Asia/Almaty|M
+EAM|OENG|Nejran|SA|17.6114|44.4192|Asia/Riyadh|M
+EAR|KEAR|Kearney|US|40.7270|-99.0068|America/Chicago|M
+EAS|LESO|Hondarribia|ES|43.3565|-1.7906|Europe/Madrid|M
+EAT|KEAT|Wenatchee|US|47.3988|-120.2068|America/Los_Angeles|M
+EAU|KEAU|Eau Claire|US|44.8658|-91.4843|America/Chicago|M
+EBA|LIRJ|Marina  Di Campo|IT|42.7603|10.2394|Europe/Rome|M
+EBB|HUEN|Kampala|UG|0.0424|32.4435|Africa/Kampala|L
+EBD|HSOB|Al-Ubayyid|SD|13.1532|30.2327|Africa/Khartoum|M
+EBJ|EKEB|Esbjerg|DK|55.5259|8.5534|Europe/Copenhagen|M
+EBL|ORER|Arbil|IQ|36.2376|43.9632|Asia/Baghdad|M
+EBU|LFMH|Saint-Etienne/Boutheon|FR|45.5406|4.2964|Europe/Paris|M
+ECN|LCEN|Nicosia|CY|35.1547|33.4961|Asia/Famagusta|M
+ECP|KECP|Panama City|US|30.3582|-85.7956|America/Chicago|M
+EDI|EGPH|Edinburgh|GB|55.9500|-3.3725|Europe/London|L
+EDL|HKEL|Eldoret|KE|0.4045|35.2389|Africa/Nairobi|M
+EDO|LTFD|Edremit|TR|39.5546|27.0138|Europe/Istanbul|M
+EFL|LGKF|Kefallinia Island|GR|38.1201|20.5005|Europe/Athens|M
+EGC|LFBE|Bergerac/Roumaniere|FR|44.8253|0.5186|Europe/Paris|M
+EGE|KEGE|Eagle|US|39.6427|-106.9159|America/Denver|M
+EGO|UUOB|Belgorod|RU|50.6438|36.5901|Europe/Moscow|M
+EGS|BIEG|Egilsstaðir|IS|65.2833|-14.4014|Atlantic/Reykjavik|M
+EGX|PAII|Egegik|US|58.1855|-157.3754|America/Anchorage|M
+EHU|ZHEC|Ezhou|CN|30.3429|115.0296|Asia/Shanghai|L
+EIE|UNII|Yeniseysk|RU|58.4742|92.1125|Asia/Krasnoyarsk|M
+EIK|URKE|Yeysk|RU|46.6800|38.2100|Europe/Moscow|M
+EIN|EHEH|Eindhoven|NL|51.4501|5.3745|Europe/Amsterdam|L
+EIS|TUPJ|Road Town|VG|18.4448|-64.5430|America/Tortola|M
+EJA|SKEJ|Barrancabermeja|CO|7.0243|-73.8068|America/Bogota|M
+EJH|OEWJ|Al Wajh|SA|26.1986|36.4764|Asia/Riyadh|M
+EKO|KEKO|Elko|US|40.8250|-115.7913|America/Los_Angeles|M
+ELC|YELD|Elcho Island|AU|-12.0194|135.5710|Australia/Darwin|M
+ELD|KELD|El Dorado|US|33.2212|-92.8117|America/Chicago|M
+ELF|HSFS|El Fasher|SD|13.6149|25.3246|Africa/Khartoum|M
+ELG|DAUE|El Menia|DZ|30.5713|2.8596|Africa/Algiers|M
+ELH|MYEH|North Eleuthera|BS|25.4749|-76.6835|America/Nassau|M
+ELM|KELM|Elmira/Corning|US|42.1599|-76.8917|America/New_York|M
+ELP|KELP|El Paso|US|31.8073|-106.3764|America/Denver|M
+ELQ|OEGS|Buraidah|SA|26.3028|43.7744|Asia/Riyadh|M
+ELS|FAEL|East London|ZA|-33.0356|27.8259|Africa/Johannesburg|M
+ELU|DAUO|Guemar|DZ|33.5114|6.7768|Africa/Algiers|M
+EMA|EGNX|Nottingham|GB|52.8311|-1.3281|Europe/London|M
+EMD|YEML|Emerald|AU|-23.5675|148.1790|Australia/Brisbane|M
+EMK|PAEM|Emmonak|US|62.7861|-164.4907|America/Nome|M
+ENF|EFET|Enontekio|FI|68.3626|23.4243|Europe/Helsinki|M
+ENH|ZHES|Enshi|CN|30.3203|109.4850|Asia/Shanghai|M
+ENU|DNEN|Enugu|NG|6.4737|7.5588|Africa/Lagos|M
+ENY|ZLYA|Yan'an|CN|36.6369|109.5540|Asia/Shanghai|M
+EOH|SKMD|Medellin|CO|6.2206|-75.5906|America/Bogota|M
+EOI|EGED|Eday|GB|59.1906|-2.7722|Europe/London|M
+EPR|YESP|Esperance|AU|-33.6844|121.8230|Australia/Perth|M
+EPU|EEPU|Parnu|EE|58.4190|24.4728|Europe/Tallinn|M
+EQS|SAVE|Esquel|AR|-42.9080|-71.1395|America/Argentina/Catamarca|M
+ERC|LTCD|Erzincan|TR|39.7102|39.5270|Europe/Istanbul|M
+ERF|EDDE|Erfurt|DE|50.9798|10.9581|Europe/Berlin|M
+ERH|GMFK|Errachidia|MA|31.9475|-4.3983|Africa/Casablanca|M
+ERI|KERI|Erie|US|42.0831|-80.1739|America/New_York|M
+ERL|ZBER|Erenhot|CN|43.4225|112.0967|Asia/Shanghai|M
+ERS|FYWE|Windhoek|NA|-22.6122|17.0804|Africa/Windhoek|M
+ERZ|LTCE|Erzurum|TR|39.9565|41.1702|Europe/Istanbul|M
+ESB|LTAC|Ankara|TR|40.1281|32.9951|Europe/Istanbul|L
+ESC|KESC|Escanaba|US|45.7227|-87.0937|America/Detroit|M
+ESL|URWI|Elista|RU|46.3739|44.3309|Europe/Moscow|M
+ESR|SCES|El Salvador|CL|-26.3111|-69.7652|America/Santiago|M
+ESU|GMMI|Essaouira|MA|31.3975|-9.6817|Africa/Casablanca|M
+ETM|LLER|Eilat|IL|29.7272|35.0142|Asia/Jerusalem|L
+ETR|SERO|Santa Rosa|EC|-3.4352|-79.9778|America/Guayaquil|M
+ETZ|LFJL|Metz / Nancy|FR|48.9821|6.2513|Europe/Paris|M
+EUG|KEUG|Eugene|US|44.1246|-123.2120|America/Los_Angeles|M
+EUN|GMML|El Aaiun|EH|27.1517|-13.2192|Africa/El_Aaiun|M
+EUX|TNCE|Sint Eustatius|BQ|17.4965|-62.9794|America/Kralendijk|M
+EVE|ENEV|Evenes|NO|68.4913|16.6781|Europe/Oslo|M
+EVG|ESND|Sveg|SE|62.0478|14.4229|Europe/Stockholm|M
+EVN|UDYZ|Yerevan|AM|40.1473|44.3959|Asia/Yerevan|L
+EVV|KEVV|Evansville|US|38.0408|-87.5285|America/Chicago|M
+EWB|KEWB|New Bedford|US|41.6766|-70.9578|America/New_York|M
+EWN|KEWN|New Bern|US|35.0729|-77.0430|America/New_York|M
+EWR|KEWR|Newark|US|40.6925|-74.1687|America/New_York|L
+EXT|EGTE|Exeter|GB|50.7344|-3.4139|Europe/London|M
+EYP|SKYP|El Yopal|CO|5.3191|-72.3840|America/Bogota|M
+EYW|KEYW|Key West|US|24.5561|-81.7600|America/New_York|M
+EZE|SAEZ|Ezeiza|AR|-34.8222|-58.5358|America/Argentina/Buenos_Aires|L
+EZS|LTCA|Elazig|TR|38.6069|39.2914|Europe/Istanbul|M
+FAE|EKVG|Vagar|FO|62.0636|-7.2772|Atlantic/Faroe|M
+FAI|PAFA|Fairbanks|US|64.8154|-147.8567|America/Anchorage|L
+FAO|LPFR|Faro|PT|37.0144|-7.9659|Europe/Lisbon|L
+FAR|KFAR|Fargo|US|46.9206|-96.8157|America/Chicago|M
+FAT|KFAT|Fresno|US|36.7766|-119.7188|America/Los_Angeles|M
+FAV|NTGF|Fakarava Airport|PF|-16.0541|-145.6570|Pacific/Tahiti|M
+FAY|KFAY|Fayetteville|US|34.9912|-78.8803|America/New_York|M
+FBM|FZQA|Lubumbashi|CD|-11.5913|27.5309|Africa/Lubumbashi|M
+FCA|KGPI|Kalispell|US|48.3105|-114.2560|America/Denver|M
+FCO|LIRF|Rome|IT|41.8045|12.2508|Europe/Rome|L
+FDF|TFFF|Fort-de-France|MQ|14.5910|-61.0032|America/Martinique|L
+FDH|EDNY|Friedrichshafen|DE|47.6713|9.5115|Europe/Berlin|M
+FDU|FZBO|Bandundu|CD|-3.3113|17.3817|Africa/Kinshasa|M
+FEG|UZKF|Fergana|UZ|40.3588|71.7450|Asia/Tashkent|M
+FEN|SBFN|Fernando De Noronha|BR|-3.8549|-32.4233|America/Noronha|M
+FEZ|GMFF|Fes|MA|33.9273|-4.9780|Africa/Casablanca|M
+FHU|KFHU|Fort Huachuca Sierra Vista|US|31.5885|-110.3444|America/Phoenix|M
+FIH|FZAA|Kinshasa|CD|-4.3857|15.4446|Africa/Kinshasa|L
+FJR|OMFJ|Fujairah|AE|25.1122|56.3240|Asia/Dubai|M
+FKB|EDSB|Baden-Baden|DE|48.7794|8.0805|Europe/Berlin|M
+FKI|FZIC|Kisangani|CD|0.4816|25.3380|Africa/Lubumbashi|M
+FKQ|WASF|Fakfak|ID|-2.9282|132.0893|Asia/Jayapura|M
+FKS|RJSF|Sukagawa|JP|37.2274|140.4310|Asia/Tokyo|M
+FLA|SKFL|Florencia|CO|1.5892|-75.5644|America/Bogota|M
+FLG|KFLG|Flagstaff|US|35.1403|-111.6692|America/Phoenix|M
+FLL|KFLL|Fort Lauderdale|US|26.0717|-80.1497|America/New_York|L
+FLN|SBFL|Florianopolis|BR|-27.6703|-48.5525|America/Sao_Paulo|L
+FLO|KFLO|Florence|US|34.1854|-79.7239|America/New_York|M
+FLR|LIRQ|Firenze|IT|43.8100|11.2051|Europe/Rome|M
+FLW|LPFL|Santa Cruz das Flores|PT|39.4553|-31.1314|Atlantic/Azores|M
+FLZ|WIMS|Sibolga|ID|1.5536|98.8939|Asia/Jakarta|M
+FMA|SARF|Formosa|AR|-26.2127|-58.2281|America/Argentina/Cordoba|M
+FMI|FZRF|Kalemie|CD|-5.8756|29.2500|Africa/Lubumbashi|M
+FMM|EDJA|Memmingen|DE|47.9888|10.2395|Europe/Berlin|M
+FMO|EDDG|Munster|DE|52.1346|7.6848|Europe/Berlin|M
+FNA|GFLL|Freetown|SL|8.6164|-13.1955|Africa/Freetown|L
+FNC|LPMA|Funchal|PT|32.6979|-16.7745|Atlantic/Madeira|M
+FNI|LFTW|Nimes/Garons|FR|43.7574|4.4164|Europe/Paris|M
+FNJ|ZKPY|Pyongyang|KP|39.2241|125.6700|Asia/Pyongyang|M
+FNT|KFNT|Flint|US|42.9655|-83.7447|America/Detroit|M
+FOC|ZSFZ|Fuzhou|CN|25.9351|119.6630|Asia/Shanghai|L
+FOD|KFOD|Fort Dodge|US|42.5512|-94.1918|America/Chicago|M
+FOE|KFOE|Topeka|US|38.9509|-95.6636|America/Chicago|M
+FOG|LIBF|Foggia|IT|41.4329|15.5350|Europe/Rome|M
+FOR|SBFZ|Fortaleza|BR|-3.7763|-38.5326|America/Fortaleza|M
+FPO|MYGF|Freeport|BS|26.5587|-78.6956|America/Nassau|M
+FRA|EDDF|Frankfurt am Main|DE|50.0264|8.5431|Europe/Berlin|L
+FRL|LIPK|Forli|IT|44.1948|12.0701|Europe/Rome|M
+FRO|ENFL|Florø|NO|61.5836|5.0247|Europe/Oslo|M
+FRS|MGTK|San Benito|GT|16.9138|-89.8664|America/Guatemala|M
+FRW|FBFT|Francistown|BW|-21.1596|27.4745|Africa/Gaborone|M
+FSC|LFKF|Figari Sud-Corse|FR|41.5006|9.0978|Europe/Paris|M
+FSD|KFSD|Sioux Falls|US|43.5820|-96.7419|America/Chicago|M
+FSM|KFSM|Fort Smith|US|35.3366|-94.3661|America/Chicago|M
+FSP|LFVP|Saint-Pierre|PM|46.7629|-56.1731|America/Miquelon|M
+FSZ|RJNS|Shizuoka|JP|34.7960|138.1877|Asia/Tokyo|M
+FTE|SAWC|El Calafate|AR|-50.2803|-72.0531|America/Argentina/Rio_Gallegos|M
+FTI|NSFQ|Fitiuta Village|AS|-14.2161|-169.4235|Pacific/Pago_Pago|M
+FTU|FMSD|Tolanaro|MG|-25.0381|46.9561|Indian/Antananarivo|M
+FUE|GCFV|Fuerteventura Island|ES|28.4527|-13.8638|Atlantic/Canary|L
+FUG|ZSFY|Fuyang|CN|32.8822|115.7344|Asia/Shanghai|M
+FUJ|RJFE|Gotō|JP|32.6663|128.8330|Asia/Tokyo|M
+FUK|RJFF|Fukuoka|JP|33.5859|130.4510|Asia/Tokyo|L
+FUN|NGFU|Funafuti|TV|-8.5250|179.1960|Pacific/Funafuti|M
+FUO|ZGFS|Foshan|CN|23.0833|113.0700|Asia/Shanghai|M
+FUT|NLWF|Futuna Island|WF|-14.3114|-178.0660|Pacific/Wallis|M
+FWA|KFWA|Fort Wayne|US|40.9785|-85.1952|America/Indiana/Indianapolis|M
+GAE|DTTG|Gabès|TN|33.8769|10.1033|Africa/Tunis|M
+GAF|DTTF|Gafsa|TN|34.4220|8.8225|Africa/Tunis|M
+GAJ|RJSC|Yamagata|JP|38.4119|140.3710|Asia/Tokyo|M
+GAN|VRMG|Gan|MV|-0.6933|73.1556|Indian/Maldives|M
+GAO|MUGT|Guantanamo|CU|20.0853|-75.1583|America/Havana|M
+GAQ|GAGO|Gao|ML|16.2484|-0.0055|Africa/Bamako|M
+GAU|VEGT|Guwahati|IN|26.1061|91.5859|Asia/Kolkata|M
+GAY|VEGY|Gaya|IN|24.7443|84.9512|Asia/Kolkata|M
+GBB|UBBQ|Gabala|AZ|40.8267|47.7125|Asia/Baku|M
+GBE|FBSK|Gaborone|BW|-24.5552|25.9182|Africa/Gaborone|L
+GBJ|TFFM|Grand Bourg|GP|15.8687|-61.2700|America/Guadeloupe|M
+GCC|KGCC|Gillette|US|44.3489|-105.5394|America/Denver|M
+GCH|OIAH|Gachsaran|IR|30.3376|50.8280|Asia/Tehran|M
+GCI|EGJB|Saint Peter Port|GG|49.4350|-2.6020|Europe/Guernsey|M
+GCK|KGCK|Garden City|US|37.9275|-100.7244|America/Chicago|M
+GCM|MWCR|Georgetown|KY|19.2928|-81.3577|America/Cayman|L
+GCN|KGCN|Grand Canyon|US|35.9524|-112.1470|America/Phoenix|M
+GDB|VAGD|Gondia|IN|21.5236|80.2878|Asia/Kolkata|M
+GDE|HAGO|Gode|ET|5.9351|43.5786|Africa/Addis_Ababa|M
+GDL|MMGL|Guadalajara|MX|20.5218|-103.3110|America/Mexico_City|L
+GDN|EPGD|Gdańsk|PL|54.3776|18.4662|Europe/Warsaw|L
+GDQ|HAGN|Gondar|ET|12.5199|37.4340|Africa/Addis_Ababa|M
+GDT|MBGT|Cockburn Town|TC|21.4445|-71.1423|America/Grand_Turk|M
+GDX|UHMM|Magadan|RU|59.9110|150.7200|Asia/Magadan|M
+GDZ|URKG|Gelendzhik|RU|44.5821|38.0125|Europe/Moscow|M
+GEA|NWWM|Noumea|NC|-22.2583|166.4730|Pacific/Noumea|L
+GEG|KGEG|Spokane|US|47.6190|-117.5352|America/Los_Angeles|M
+GEL|SBNM|Santo Angelo|BR|-28.2817|-54.1691|America/Sao_Paulo|M
+GEO|SYCJ|Georgetown|GY|6.4985|-58.2541|America/Guyana|M
+GER|MUNG|Nueva Gerona|CU|21.8347|-82.7838|America/Havana|M
+GES|RPMR|General Santos|PH|6.0580|125.0960|Asia/Manila|M
+GET|YGEL|Geraldton|AU|-28.7961|114.7070|Australia/Perth|M
+GEV|ESNG|Gallivare|SE|67.1324|20.8146|Europe/Stockholm|M
+GFF|YGTH|Griffith|AU|-34.2508|146.0670|Australia/Sydney|M
+GFK|KGFK|Grand Forks|US|47.9479|-97.1757|America/Chicago|M
+GGG|KGGG|Longview|US|32.3840|-94.7115|America/Chicago|M
+GGT|MYEF|George Town|BS|23.5626|-75.8780|America/Nassau|M
+GGW|KGGW|Glasgow|US|48.2124|-106.6148|America/Denver|M
+GHA|DAUG|Ghardaia|DZ|32.3841|3.7941|Africa/Algiers|M
+GHB|MYEM|Governor's Harbour|BS|25.2847|-76.3310|America/Nassau|M
+GHT|HLGT|Ghat|LY|25.1456|10.1426|Africa/Tripoli|M
+GIB|LXGB|Gibraltar|GI|36.1512|-5.3497|Europe/Gibraltar|M
+GIG|SBGL|Rio De Janeiro|BR|-22.8100|-43.2506|America/Sao_Paulo|L
+GIL|OPGT|Gilgit|PK|35.9188|74.3336|Asia/Karachi|M
+GIS|NZGS|Gisborne|NZ|-38.6633|177.9780|Pacific/Auckland|M
+GIZ|OEGN|Jazan|SA|16.9011|42.5858|Asia/Riyadh|M
+GJA|MHNJ|Guanaja|HN|16.4454|-85.9066|America/Tegucigalpa|M
+GJL|DAAV|Jijel|DZ|36.7951|5.8736|Africa/Algiers|M
+GJT|KGJT|Grand Junction|US|39.1215|-108.5255|America/Denver|M
+GKA|AYGA|Goronka|PG|-6.0817|145.3920|Pacific/Port_Moresby|M
+GLA|EGPF|Glasgow|GB|55.8719|-4.4331|Europe/London|L
+GLF|MRGF|Golfito|CR|8.6540|-83.1822|America/Costa_Rica|M
+GLH|KGLH|Greenville|US|33.4852|-90.9845|America/Chicago|M
+GLT|YGLA|Gladstone|AU|-23.8697|151.2230|Australia/Brisbane|M
+GMA|FZFK|Gemena|CD|3.2354|19.7713|Africa/Kinshasa|M
+GMB|HAGM|Gambela|ET|8.1288|34.5631|Africa/Addis_Ababa|M
+GME|UMGG|Gomel|BY|52.5270|31.0167|Europe/Minsk|M
+GMO|DNGO|Gombe|NG|10.2980|10.8992|Africa/Lagos|M
+GMP|RKSS|Seoul|KR|37.5583|126.7910|Asia/Seoul|L
+GMR|NTGJ|Totegegie Airport|PF|-23.0799|-134.8900|Pacific/Gambier|M
+GNA|UMMG|Hrodna|BY|53.6020|24.0538|Europe/Minsk|M
+GNB|LFLS|Grenoble/Saint-Geoirs|FR|45.3629|5.3294|Europe/Paris|M
+GND|TGPY|Saint George's|GD|12.0042|-61.7862|America/Grenada|M
+GNS|WIMB|Gunung Sitoli|ID|1.1656|97.7061|Asia/Jakarta|M
+GNV|KGNV|Gainesville|US|29.6900|-82.2718|America/New_York|M
+GNY|LTCS|Sanliurfa|TR|37.4457|38.8956|Europe/Istanbul|M
+GOA|LIMJ|Genova|IT|44.4133|8.8375|Europe/Rome|M
+GOH|BGGH|Nuuk|GL|64.1910|-51.6780|America/Nuuk|M
+GOI|VOGO|Dabolim|IN|15.3808|73.8314|Asia/Kolkata|L
+GOJ|UWGG|Nizhny Novgorod|RU|56.2301|43.7840|Europe/Moscow|M
+GOM|FZNA|Goma|CD|-1.6708|29.2385|Africa/Lubumbashi|M
+GOP|VEGK|Gorakhpur|IN|26.7397|83.4497|Asia/Kolkata|M
+GOQ|ZLGM|Golmud|CN|36.4006|94.7861|Asia/Shanghai|M
+GOT|ESGG|Gothenburg|SE|57.6628|12.2798|Europe/Stockholm|L
+GOU|FKKR|Garoua|CM|9.3359|13.3701|Africa/Douala|M
+GOV|YPGV|Nhulunbuy|AU|-12.2694|136.8180|Australia/Darwin|M
+GOX|VOGA|Mopa|IN|15.7322|73.8680|Asia/Kolkata|M
+GPA|LGRX|Patras|GR|38.1511|21.4256|Europe/Athens|M
+GPI|SKGP|Guapi|CO|2.5701|-77.8986|America/Bogota|M
+GPT|KGPT|Gulfport|US|30.4073|-89.0701|America/Chicago|M
+GRB|KGRB|Green Bay|US|44.4846|-88.1297|America/Chicago|M
+GRI|KGRI|Grand Island|US|40.9675|-98.3096|America/Chicago|M
+GRJ|FAGG|George|ZA|-34.0056|22.3789|Africa/Johannesburg|M
+GRK|KGRK|Fort Hood (Killeen)|US|31.0673|-97.8289|America/Chicago|M
+GRO|LEGE|Girona|ES|41.9010|2.7605|Europe/Madrid|M
+GRQ|EHGG|Groningen|NL|53.1197|6.5794|Europe/Amsterdam|M
+GRR|KGRR|Grand Rapids|US|42.8808|-85.5228|America/Detroit|M
+GRU|SBGR|Sao Paulo|BR|-23.4356|-46.4731|America/Sao_Paulo|L
+GRV|URMG|Grozny|RU|43.3883|45.6986|Europe/Moscow|M
+GRW|LPGR|Santa Cruz da Graciosa|PT|39.0922|-28.0298|Atlantic/Azores|M
+GRX|LEGR|Granada|ES|37.1887|-3.7774|Europe/Madrid|M
+GRZ|LOWG|Graz|AT|46.9911|15.4396|Europe/Vienna|M
+GSJ|MGSJ|Puerto San Jose|GT|13.9362|-90.8358|America/Guatemala|M
+GSO|KGSO|Greensboro|US|36.1013|-79.9411|America/New_York|M
+GSP|KGSP|Greer|US|34.8957|-82.2189|America/New_York|M
+GST|PAGS|Gustavus|US|58.4253|-135.7074|America/Juneau|M
+GSV|UWSG|Saratov|RU|51.7128|46.1712|Europe/Saratov|L
+GTE|YGTE|Groote Eylandt|AU|-13.9750|136.4600|Australia/Darwin|M
+GTF|KGTF|Great Falls|US|47.4823|-111.3703|America/Denver|M
+GTR|KGTR|Columbus/W Point/Starkville|US|33.4483|-88.5914|America/Chicago|M
+GUA|MGGT|Guatemala City|GT|14.5833|-90.5275|America/Guatemala|L
+GUC|KGUC|Gunnison|US|38.5343|-106.9317|America/Denver|M
+GUM|PGUM|Tamuning|GU|13.4840|144.7971|Pacific/Guam|L
+GUR|AYGN|Gurney|PG|-10.3115|150.3340|Pacific/Port_Moresby|M
+GUW|UATG|Atyrau|KZ|47.1219|51.8214|Asia/Atyrau|M
+GVA|LSGG|Geneva|CH|46.2381|6.1090|Europe/Zurich|L
+GWD|OPGD|Gwadar|PK|25.2333|62.3295|Asia/Karachi|M
+GWL|VIGR|Gwalior|IN|26.2933|78.2278|Asia/Kolkata|M
+GWT|EDXW|Westerland|DE|54.9132|8.3405|Europe/Berlin|M
+GXF|OYSY|Sayun|YE|15.9661|48.7883|Asia/Aden|M
+GXG|FNNG|Negage|AO|-7.7545|15.2877|Africa/Luanda|M
+GXH|ZLXH|Xiahe|CN|34.8190|102.6223|Asia/Shanghai|M
+GYD|UBBB|Baku|AZ|40.4675|50.0467|Asia/Baku|L
+GYE|SEGU|Guayaquil|EC|-2.1574|-79.8836|America/Guayaquil|L
+GYM|MMGM|Guaymas|MX|27.9690|-110.9250|America/Hermosillo|M
+GYN|SBGO|Goiania|BR|-16.6320|-49.2207|America/Sao_Paulo|M
+GYS|ZUGU|Guangyuan|CN|32.3911|105.7020|Asia/Shanghai|M
+GZP|LTFG|Gazipasa|TR|36.2992|32.3006|Europe/Istanbul|M
+GZT|LTAJ|Gaziantep|TR|36.9472|37.4787|Europe/Istanbul|M
+HAC|RJTH|Hachijōjima|JP|33.1150|139.7860|Asia/Tokyo|M
+HAD|ESMT|Halmstad|SE|56.6911|12.8202|Europe/Stockholm|M
+HAH|FMCH|Moroni|KM|-11.5337|43.2719|Indian/Comoro|M
+HAJ|EDDV|Hannover|DE|52.4611|9.6851|Europe/Berlin|L
+HAK|ZJHK|Haikou|CN|19.9349|110.4590|Asia/Shanghai|L
+HAM|EDDH|Hamburg|DE|53.6304|9.9882|Europe/Berlin|L
+HAN|VVNB|Hà Nội|VN|21.2217|105.8056|Asia/Ho_Chi_Minh|L
+HAQ|VRMH|Haa Dhaalu|MV|6.7461|73.1683|Indian/Maldives|M
+HAS|OEHL|Hail|SA|27.4379|41.6863|Asia/Riyadh|M
+HAU|ENHD|Karmoy|NO|59.3453|5.2084|Europe/Oslo|M
+HAV|MUHA|Havana|CU|22.9892|-82.4091|America/Havana|L
+HBA|YMHB|Hobart|AU|-42.8361|147.5100|Australia/Hobart|M
+HBX|VOHB|Hubballi|IN|15.3619|75.0844|Asia/Kolkata|M
+HCN|RCKW|Hengchung|TW|22.0411|120.7300|Asia/Taipei|M
+HCR|PAHC|Holy Cross|US|62.1883|-159.7749|America/Anchorage|M
+HCZ|ZGCZ|Chenzhou|CN|25.7532|112.8450|Asia/Shanghai|M
+HDF|EDAH|Heringsdorf|DE|53.8787|14.1523|Europe/Berlin|M
+HDG|ZBHD|Handan|CN|36.5258|114.4256|Asia/Shanghai|M
+HDM|OIHH|Hamadan|IR|34.8692|48.5525|Asia/Tehran|M
+HDN|KHDN|Hayden|US|40.4812|-107.2177|America/Denver|M
+HDY|VTSS|Hat Yai|TH|6.9332|100.3930|Asia/Bangkok|M
+HEA|OAHR|Herat|AF|34.2100|62.2283|Asia/Kabul|M
+HEK|ZYHE|Heihe|CN|50.1716|127.3089|Asia/Shanghai|M
+HEL|EFHK|Helsinki|FI|60.3172|24.9633|Europe/Helsinki|L
+HER|LGIR|Heraklion|GR|35.3397|25.1803|Europe/Athens|L
+HET|ZBHH|Hohhot|CN|40.8514|111.8240|Asia/Shanghai|L
+HFA|LLHA|Haifa|IL|32.8094|35.0431|Asia/Jerusalem|M
+HFE|ZSOF|Hefei|CN|31.9867|116.9750|Asia/Shanghai|M
+HFN|BIHN|Höfn|IS|64.2956|-15.2272|Atlantic/Reykjavik|M
+HFS|ESOH|Hagfors|SE|60.0201|13.5789|Europe/Stockholm|M
+HFT|ENHF|Hammerfest|NO|70.6797|23.6686|Europe/Oslo|M
+HGA|HCMH|Hargeisa|SO|9.5182|44.0888|Africa/Mogadishu|M
+HGH|ZSHC|Hangzhou|CN|30.2295|120.4340|Asia/Shanghai|L
+HGN|VTCH|Mae Hong Son|TH|19.3013|97.9758|Asia/Bangkok|M
+HGU|AYMH|Mount Hagen|PG|-5.8268|144.2960|Pacific/Port_Moresby|M
+HHH|KHXD|Hilton Head Island|US|32.2245|-80.6974|America/New_York|M
+HHN|EDFH|Hahn|DE|49.9487|7.2639|Europe/Berlin|M
+HHQ|VTPH|Hua Hin|TH|12.6362|99.9515|Asia/Bangkok|M
+HIA|ZSSH|Huai'an|CN|33.7908|119.1250|Asia/Shanghai|M
+HIB|KHIB|Hibbing|US|47.3866|-92.8390|America/Chicago|M
+HID|YHID|Horn Island|AU|-10.5864|142.2900|Australia/Brisbane|M
+HII|KHII|Lake Havasu City|US|34.5711|-114.3583|America/Phoenix|M
+HIJ|RJOA|Hiroshima|JP|34.4361|132.9190|Asia/Tokyo|M
+HIN|RKPS|Sacheon|KR|35.0885|128.0700|Asia/Seoul|M
+HIR|AGGH|Honiara|SB|-9.4280|160.0550|Pacific/Guadalcanal|L
+HJJ|ZGCJ|Huaihua|CN|27.4411|109.7000|Asia/Shanghai|M
+HJR|VEKO|Khajuraho|IN|24.8197|79.9186|Asia/Kolkata|M
+HKD|RJCH|Hakodate|JP|41.7700|140.8220|Asia/Tokyo|M
+HKG|VHHH|Hong Kong|HK|22.3089|113.9150|Asia/Hong_Kong|L
+HKK|NZHK|Hokitika|NZ|-42.7136|170.9850|Pacific/Auckland|M
+HKN|AYHK|Hoskins|PG|-5.4622|150.4050|Pacific/Port_Moresby|M
+HKT|VTSP|Phuket|TH|8.1132|98.3169|Asia/Bangkok|L
+HLA|FALA|Johannesburg|ZA|-25.9385|27.9261|Africa/Johannesburg|M
+HLD|ZBLA|Hailar|CN|49.2050|119.8250|Asia/Shanghai|M
+HLN|KHLN|Helena|US|46.6067|-111.9833|America/Denver|M
+HLP|WIHH|Jakarta|ID|-6.2686|106.8917|Asia/Jakarta|M
+HLZ|NZHN|Hamilton|NZ|-37.8667|175.3320|Pacific/Auckland|M
+HMA|USHH|Khanty-Mansiysk|RU|61.0285|69.0861|Asia/Yekaterinburg|M
+HMB|HEMK|Sohag|EG|26.3428|31.7428|Africa/Cairo|M
+HME|DAUH|Hassi Messaoud|DZ|31.6730|6.1404|Africa/Algiers|M
+HMI|ZWHM|Hami|CN|42.8414|93.6692|Asia/Shanghai|M
+HMO|MMHO|Hermosillo|MX|29.0959|-111.0480|America/Hermosillo|L
+HMV|ESUT|Hemavan|SE|65.8061|15.0828|Europe/Stockholm|M
+HNA|RJSI|Hanamaki|JP|39.4286|141.1350|Asia/Tokyo|M
+HND|RJTT|Tokyo|JP|35.5523|139.7800|Asia/Tokyo|L
+HNL|PHNL|Honolulu|US|21.3178|-157.9203|Pacific/Honolulu|L
+HNM|PHHN|Hana|US|20.7956|-156.0144|Pacific/Honolulu|M
+HNS|PAHN|Haines|US|59.2438|-135.5235|America/Juneau|M
+HOB|KHOB|Hobbs|US|32.6873|-103.2175|America/Denver|M
+HOD|OYHD|Hodeida|YE|14.7530|42.9763|Asia/Aden|M
+HOF|OEAH|Hofuf|SA|25.2853|49.4852|Asia/Riyadh|M
+HOG|MUHG|Holguin|CU|20.7856|-76.3151|America/Havana|M
+HOI|NTTO|Otepa|PF|-18.0748|-140.9460|Pacific/Tahiti|M
+HON|KHON|Huron|US|44.3852|-98.2286|America/Chicago|M
+HOR|LPHR|Horta|PT|38.5199|-28.7159|Atlantic/Azores|M
+HOT|KHOT|Hot Springs|US|34.4780|-93.0962|America/Chicago|M
+HOU|KHOU|Houston|US|29.6458|-95.2772|America/Chicago|M
+HOV|ENOV|Ørsta|NO|62.1800|6.0741|Europe/Oslo|M
+HPA|NFTL|Lifuka|TO|-19.7770|-174.3410|Pacific/Tongatapu|M
+HPH|VVCI|Hải Phòng|VN|20.8169|106.7231|Asia/Ho_Chi_Minh|M
+HPN|KHPN|White Plains|US|41.0670|-73.7076|America/New_York|M
+HRB|ZYHB|Harbin|CN|45.6234|126.2500|Asia/Shanghai|L
+HRE|FVRG|Harare|ZW|-17.9328|31.0939|Africa/Harare|L
+HRG|HEGN|Hurghada|EG|27.1783|33.7994|Africa/Cairo|L
+HRI|VCRI|Hambantota|LK|6.2845|81.1242|Asia/Colombo|L
+HRK|UKHH|Kharkiv|UA|49.9248|36.2900|Europe/Kyiv|M
+HRL|KHRL|Harlingen|US|26.2266|-97.6553|America/Chicago|M
+HRM|DAFH|Hassi R'Mel|DZ|32.9304|3.3115|Africa/Algiers|M
+HRO|KHRO|Harrison|US|36.2615|-93.1547|America/Chicago|M
+HSA|UAIT|Turkistan|KZ|43.3067|68.5502|Asia/Almaty|L
+HSC|ZGSG|Shaoguan|CN|24.9731|113.4237|Asia/Shanghai|M
+HSG|RJFS|Saga|JP|33.1497|130.3020|Asia/Tokyo|M
+HSV|KHSV|Huntsville|US|34.6372|-86.7751|America/Chicago|M
+HTA|UIAA|Chita|RU|52.0263|113.3060|Asia/Chita|M
+HTG|UOHH|Khatanga|RU|71.9781|102.4910|Asia/Krasnoyarsk|M
+HTI|YBHM|Hamilton Island|AU|-20.3581|148.9520|Australia/Lindeman|M
+HTN|ZWTN|Hotan|CN|37.0385|79.8649|Asia/Shanghai|M
+HTS|KHTS|Huntington|US|38.3685|-82.5604|America/New_York|M
+HTY|LTDA|Hatay|TR|36.3628|36.2822|Europe/Istanbul|M
+HUH|NTTH|Fare|PF|-16.6872|-151.0220|Pacific/Tahiti|M
+HUI|VVPB|Huế|VN|16.4007|107.7025|Asia/Ho_Chi_Minh|M
+HUN|RCYU|Hualien City|TW|24.0231|121.6180|Asia/Taipei|M
+HUO|ZBHZ|Holingol|CN|45.4872|119.4072|Asia/Shanghai|M
+HUU|SPNC|Huanuco|PE|-9.8788|-76.2048|America/Lima|M
+HUX|MMBT|Huatulco|MX|15.7753|-96.2626|America/Mexico_City|M
+HUY|EGNJ|Grimsby|GB|53.5744|-0.3508|Europe/London|M
+HUZ|ZGHZ|Huizhou|CN|23.0500|114.6000|Asia/Shanghai|M
+HVA|FMNL|Analalava|MG|-14.6297|47.7638|Indian/Antananarivo|M
+HVB|YHBA|Hervey Bay|AU|-25.3189|152.8800|Australia/Brisbane|M
+HVD|ZMKD|Khovd|MN|47.9541|91.6282|Asia/Hovd|M
+HVG|ENHV|Honningsvåg|NO|71.0097|25.9836|Europe/Oslo|M
+HVN|KHVN|New Haven|US|41.2637|-72.8877|America/New_York|M
+HYA|KHYA|Hyannis|US|41.6693|-70.2804|America/New_York|M
+HYD|VOHS|Hyderabad|IN|17.2313|78.4299|Asia/Kolkata|L
+HYN|ZSLQ|Huangyan|CN|28.5622|121.4290|Asia/Shanghai|M
+HYS|KHYS|Hays|US|38.8422|-99.2732|America/Chicago|M
+HZA|ZSHZ|Heze|CN|35.2133|115.7367|Asia/Shanghai|M
+HZH|ZUNP|Liping|CN|26.3228|109.1517|Asia/Shanghai|M
+HZK|BIHU|Húsavík|IS|65.9523|-17.4260|Atlantic/Reykjavik|M
+IAA|UOII|Igarka|RU|67.4372|86.6219|Asia/Krasnoyarsk|M
+IAD|KIAD|Washington|US|38.9475|-77.4599|America/New_York|L
+IAG|KIAG|Niagara Falls|US|43.1084|-78.9462|America/New_York|M
+IAH|KIAH|Houston|US|29.9844|-95.3414|America/Chicago|L
+IAM|DAUZ|Amenas|DZ|28.0515|9.6429|Africa/Algiers|M
+IAS|LRIA|Iasi|RO|47.1785|27.6206|Europe/Bucharest|M
+IBA|DNIB|Ibadan|NG|7.3625|3.9783|Africa/Lagos|M
+IBE|SKIB|Ibague|CO|4.4216|-75.1333|America/Bogota|M
+IBR|RJAH|Omitama|JP|36.1811|140.4150|Asia/Tokyo|M
+IBZ|LEIB|Ibiza|ES|38.8729|1.3731|Europe/Madrid|L
+ICN|RKSI|Seoul|KR|37.4691|126.4510|Asia/Seoul|L
+ICT|KICT|Wichita|US|37.6500|-97.4330|America/Chicago|M
+IDA|KIDA|Idaho Falls|US|43.5137|-112.0708|America/Boise|M
+IDR|VAID|Indore|IN|22.7218|75.8011|Asia/Kolkata|M
+IDY|LFEY|Ile d'Yeu|FR|46.7186|-2.3911|Europe/Paris|M
+IEG|EPZG|Babimost|PL|52.1385|15.7986|Europe/Warsaw|M
+IEV|UKKK|Kyiv|UA|50.4017|30.4497|Europe/Kyiv|M
+IFJ|BIIS|Ísafjörður|IS|66.0581|-23.1353|Atlantic/Reykjavik|M
+IFN|OIFM|Isfahan|IR|32.7508|51.8613|Asia/Tehran|M
+IFO|UKLI|Ivano-Frankivsk|UA|48.8842|24.6861|Europe/Kyiv|M
+IFP|KIFP|Bullhead City|US|35.1546|-114.5593|America/Phoenix|M
+IGA|MYIG|Matthew Town|BS|20.9750|-73.6669|America/Nassau|M
+IGD|LTCT|Igdir|TR|39.9766|43.8766|Europe/Istanbul|M
+IGR|SARI|Puerto Iguazu|AR|-25.7373|-54.4734|America/Argentina/Cordoba|M
+IGT|URMS|Magas|RU|43.3223|45.0126|Europe/Moscow|M
+IGU|SBFI|Foz Do Iguacu|BR|-25.6003|-54.4850|America/Sao_Paulo|M
+IJK|USII|Izhevsk|RU|56.8281|53.4575|Europe/Samara|M
+IKA|OIIE|Tehran|IR|35.4161|51.1522|Asia/Tehran|L
+IKI|RJDB|Iki|JP|33.7490|129.7850|Asia/Tokyo|M
+IKS|UEST|Tiksi|RU|71.6977|128.9030|Asia/Yakutsk|M
+IKT|UIII|Irkutsk|RU|52.2680|104.3890|Asia/Irkutsk|M
+IKU|UCFL|Tamchy|KG|42.5883|76.7133|Asia/Bishkek|M
+ILD|LEDA|Lleida|ES|41.7282|0.5350|Europe/Madrid|M
+ILF|CZBD|Ilford|CA|56.0614|-95.6139|America/Winnipeg|M
+ILG|KILG|Wilmington|US|39.6787|-75.6066|America/New_York|M
+ILM|KILM|Wilmington|US|34.2712|-77.9029|America/New_York|M
+ILO|RPVI|Iloilo City|PH|10.8330|122.4934|Asia/Manila|M
+ILP|NWWE|Ile des Pins|NC|-22.5889|167.4560|Pacific/Noumea|M
+ILQ|SPLO|Ilo|PE|-17.6950|-71.3440|America/Lima|M
+ILR|DNIL|Ilorin|NG|8.4400|4.4940|Africa/Lagos|M
+ILS|MSSS|San Salvador|SV|13.6995|-89.1199|America/El_Salvador|M
+ILY|EGPI|Port Ellen|GB|55.6819|-6.2567|Europe/London|M
+IMF|VEIM|Imphal|IN|24.7600|93.8967|Asia/Kolkata|M
+IMP|SBIZ|Imperatriz|BR|-5.5313|-47.4600|America/Fortaleza|M
+IMT|KIMT|Iron Mountain Kingsford|US|45.8184|-88.1145|America/Menominee|M
+INC|ZLIC|Yinchuan|CN|38.3210|106.3898|Asia/Shanghai|M
+IND|KIND|Indianapolis|US|39.7173|-86.2946|America/Indiana/Indianapolis|L
+INH|FQIN|Inhambabe|MZ|-23.8764|35.4085|Africa/Maputo|M
+INI|LYNI|Nis|RS|43.3373|21.8537|Europe/Belgrade|M
+INL|KINL|International Falls|US|48.5656|-93.4022|America/Chicago|M
+INN|LOWI|Innsbruck|AT|47.2602|11.3440|Europe/Vienna|M
+INU|ANYN|Yaren District|NR|-0.5475|166.9190|Pacific/Nauru|M
+INV|EGPE|Inverness|GB|57.5425|-4.0475|Europe/London|M
+INZ|DAUI|In Salah|DZ|27.2510|2.5120|Africa/Algiers|M
+IOA|LGIO|Ioannina|GR|39.6964|20.8225|Europe/Athens|M
+IOM|EGNS|Castletown|IM|54.0833|-4.6239|Europe/Isle_of_Man|M
+IOS|SBIL|Ilheus|BR|-14.8160|-39.0332|America/Bahia|M
+IPC|SCIP|Isla De Pascua|CL|-27.1648|-109.4220|Pacific/Easter|M
+IPH|WMKI|Ipoh|MY|4.5680|101.0920|Asia/Kuala_Lumpur|M
+IPI|SKIP|Ipiales|CO|0.8619|-77.6718|America/Bogota|M
+IPN|SBIP|Ipatinga|BR|-19.4707|-42.4876|America/Sao_Paulo|M
+IPT|KIPT|Williamsport|US|41.2417|-76.9218|America/New_York|M
+IQM|ZWCM|Qiemo|CN|38.1494|85.5328|Asia/Shanghai|M
+IQN|ZLQY|Qingyang|CN|35.7997|107.6030|Asia/Shanghai|M
+IQQ|SCDA|Iquique|CL|-20.5352|-70.1813|America/Santiago|M
+IQT|SPQT|Iquitos|PE|-3.7847|-73.3088|America/Lima|M
+IRG|YLHR|Lockhart River|AU|-12.7869|143.3050|Australia/Brisbane|M
+IRJ|SANL|La Rioja|AR|-29.3816|-66.7958|America/Argentina/La_Rioja|M
+IRK|KIRK|Kirksville|US|40.0935|-92.5449|America/Chicago|M
+IRP|FZJH|Isiro|CD|2.8276|27.5883|Africa/Lubumbashi|M
+ISA|YBMA|Mount Isa|AU|-20.6639|139.4890|Australia/Brisbane|M
+ISB|OPIS|Islamabad|PK|33.5491|72.8256|Asia/Karachi|L
+ISE|LTFC|Isparta|TR|37.8554|30.3684|Europe/Istanbul|M
+ISG|ROIG|Ishigaki|JP|24.3445|124.1870|Asia/Tokyo|M
+ISK|VAOZ|Nasik|IN|20.1191|73.9129|Asia/Kolkata|M
+ISL|LTBA|Istanbul|TR|40.9769|28.8146|Europe/Istanbul|L
+ISP|KISP|New York|US|40.7961|-73.1007|America/New_York|M
+IST|LTFM|Arnavutköy, Istanbul|TR|41.2753|28.7520|Europe/Istanbul|L
+ISU|ORSJ|Sulaymaniyah|IQ|35.5605|45.3145|Asia/Baghdad|M
+ITB|SBIH|Itaituba|BR|-4.2423|-56.0007|America/Santarem|M
+ITH|KITH|Ithaca|US|42.4914|-76.4587|America/New_York|M
+ITM|RJOO|Osaka|JP|34.7855|135.4380|Asia/Tokyo|L
+ITO|PHTO|Hilo|US|19.7203|-155.0485|Pacific/Honolulu|M
+IUE|NIUE|Alofi|NU|-19.0790|-169.9256|Pacific/Niue|M
+IVC|NZNV|Invercargill|NZ|-46.4124|168.3130|Pacific/Auckland|M
+IVL|EFIV|Ivalo|FI|68.6073|27.4053|Europe/Helsinki|M
+IWA|UUBI|Ivanovo|RU|56.9394|40.9408|Europe/Moscow|M
+IWJ|RJOW|Masuda|JP|34.6764|131.7900|Asia/Tokyo|M
+IWK|RJOI|Iwakuni|JP|34.1439|132.2360|Asia/Tokyo|M
+IXA|VEAT|Agartala|IN|23.8907|91.2393|Asia/Kolkata|M
+IXB|VEBD|Siliguri|IN|26.6812|88.3286|Asia/Kolkata|M
+IXC|VICG|Chandigarh|IN|30.6735|76.7885|Asia/Kolkata|M
+IXD|VIAL|Allahabad|IN|25.4401|81.7339|Asia/Kolkata|M
+IXE|VOML|Mangalore|IN|12.9613|74.8901|Asia/Kolkata|M
+IXG|VOBM|Belagavi|IN|15.8583|74.6178|Asia/Kolkata|M
+IXI|VELR|Lilabari|IN|27.2955|94.0976|Asia/Kolkata|M
+IXJ|VIJU|Jammu|IN|32.6891|74.8374|Asia/Kolkata|M
+IXL|VILH|Leh|IN|34.1359|77.5465|Asia/Kolkata|M
+IXM|VOMD|Madurai|IN|9.8345|78.0934|Asia/Kolkata|M
+IXP|VIPK|Pathankot|IN|32.2338|75.6346|Asia/Kolkata|M
+IXR|VERC|Ranchi|IN|23.3143|85.3217|Asia/Kolkata|M
+IXS|VEKU|Silchar|IN|24.9129|92.9787|Asia/Kolkata|M
+IXU|VAAU|Aurangabad|IN|19.8627|75.3981|Asia/Kolkata|M
+IXY|VAKE|Kandla|IN|23.1127|70.1003|Asia/Kolkata|M
+IXZ|VOPB|Port Blair|IN|11.6412|92.7297|Asia/Kolkata|M
+IYK|KIYK|Inyokern|US|35.6587|-117.8295|America/Los_Angeles|M
+IZA|SBZM|Juiz De Fora|BR|-21.5131|-43.1731|America/Sao_Paulo|M
+IZO|RJOC|Izumo|JP|35.4136|132.8900|Asia/Tokyo|M
+IZT|MMIT|Ixtepec|MX|16.4493|-95.0937|America/Mexico_City|M
+JAC|KJAC|Jackson|US|43.6073|-110.7377|America/Denver|M
+JAE|SPJE|Jaen|PE|-5.5925|-78.7740|America/Lima|M
+JAF|VCCJ|Jaffna|LK|9.7923|80.0701|Asia/Colombo|M
+JAI|VIJP|Jaipur|IN|26.8242|75.8122|Asia/Kolkata|M
+JAK|MTJA|Jacmel|HT|18.2411|-72.5185|America/Port-au-Prince|M
+JAL|MMJA|Xalapa|MX|19.4751|-96.7975|America/Mexico_City|M
+JAN|KJAN|Jackson|US|32.3112|-90.0759|America/Chicago|M
+JAU|SPJJ|Jauja|PE|-11.7831|-75.4734|America/Lima|M
+JAX|KJAX|Jacksonville|US|30.4940|-81.6878|America/New_York|L
+JBQ|MDJB|La Isabela|DO|18.5725|-69.9856|America/Santo_Domingo|M
+JBR|KJBR|Jonesboro|US|35.8317|-90.6464|America/Chicago|M
+JDF|SBJF|Juiz De Fora|BR|-21.7915|-43.3868|America/Sao_Paulo|M
+JDH|VIJO|Jodhpur|IN|26.2511|73.0489|Asia/Kolkata|M
+JDZ|ZSJD|Jingdezhen|CN|29.3386|117.1760|Asia/Shanghai|M
+JED|OEJN|Jeddah|SA|21.6796|39.1565|Asia/Riyadh|L
+JEE|MTJE|Jeremie|HT|18.6631|-74.1703|America/Port-au-Prince|M
+JEG|BGAA|Aasiaat|GL|68.7218|-52.7847|America/Nuuk|M
+JER|EGJJ|Saint Helier|JE|49.2079|-2.1955|Europe/Jersey|M
+JFK|KJFK|New York|US|40.6399|-73.7787|America/New_York|L
+JGA|VAJM|Jamnagar|IN|22.4655|70.0126|Asia/Kolkata|M
+JGS|ZSGS|Ji'an|CN|26.8569|114.7370|Asia/Shanghai|M
+JHB|WMKJ|Senai|MY|1.6413|103.6700|Asia/Kuala_Lumpur|M
+JHG|ZPJH|Jinghong|CN|21.9739|100.7600|Asia/Shanghai|M
+JHM|PHJH|Lahaina|US|20.9629|-156.6730|Pacific/Honolulu|M
+JHS|BGSS|Sisimiut|GL|66.9513|-53.7293|America/Nuuk|M
+JIB|HDAM|Djibouti City|DJ|11.5473|43.1595|Africa/Djibouti|L
+JIJ|HAJJ|Jijiga|ET|9.3303|42.9108|Africa/Addis_Ababa|M
+JIM|HAJM|Jimma|ET|7.6661|36.8166|Africa/Addis_Ababa|M
+JIQ|ZUQJ|Chongqing|CN|29.5146|108.8337|Asia/Shanghai|M
+JJD|SBJE|Jijoca de Jericoacoara (Cruz)|BR|-2.9067|-40.3580|America/Fortaleza|M
+JJN|ZSQZ|Quanzhou|CN|24.7964|118.5900|Asia/Shanghai|M
+JKG|ESGJ|Jonkoping|SE|57.7576|14.0687|Europe/Stockholm|M
+JKH|LGHI|Chios Island|GR|38.3432|26.1406|Europe/Athens|M
+JKR|VNJP|Janakpur|NP|26.7108|85.9244|Asia/Kathmandu|M
+JLN|KJLN|Joplin|US|37.1532|-94.4988|America/Chicago|M
+JLR|VAJB|Jabalpur|IN|23.1778|80.0520|Asia/Kolkata|M
+JMK|LGMK|Mykonos Island|GR|37.4351|25.3481|Europe/Athens|M
+JMS|KJMS|Jamestown|US|46.9297|-98.6782|America/Chicago|M
+JMU|ZYJM|Jiamusi|CN|46.8434|130.4650|Asia/Shanghai|M
+JNB|FAOR|Johannesburg|ZA|-26.1337|28.2423|Africa/Johannesburg|L
+JNU|PAJN|Juneau|US|58.3547|-134.5785|America/Juneau|M
+JNZ|ZYJZ|Jinzhou|CN|41.1014|121.0620|Asia/Shanghai|M
+JOE|EFJO|Joensuu / Liperi|FI|62.6629|29.6075|Europe/Helsinki|M
+JOG|WAHH|Yogyakarta|ID|-7.7867|110.4319|Asia/Jakarta|M
+JOI|SBJV|Joinville|BR|-26.2245|-48.7974|America/Sao_Paulo|M
+JOL|RPMJ|Jolo|PH|6.0537|121.0110|Asia/Manila|M
+JOS|DNJO|Jos|NG|9.6397|8.8692|Africa/Lagos|M
+JPA|SBJP|Joao Pessoa|BR|-7.1458|-34.9486|America/Fortaleza|M
+JRH|VEJT|Jorhat|IN|26.7315|94.1755|Asia/Kolkata|M
+JRO|HTKJ|Arusha|TZ|-3.4294|37.0745|Africa/Dar_es_Salaam|M
+JSH|LGST|Crete Island|GR|35.2161|26.1013|Europe/Athens|M
+JSI|LGSK|Skiathos|GR|39.1771|23.5037|Europe/Athens|M
+JSR|VGJR|Jashahor|BD|23.1838|89.1608|Asia/Dhaka|M
+JST|KJST|Johnstown|US|40.3156|-78.8347|America/New_York|M
+JTC|SBAE|Bauru|BR|-22.1578|-49.0683|America/Sao_Paulo|M
+JTR|LGSR|Santorini Island|GR|36.3992|25.4793|Europe/Athens|M
+JUB|HSSJ|Juba|SS|4.8720|31.6011|Africa/Juba|L
+JUJ|SASJ|San Salvador de Jujuy|AR|-24.3928|-65.0978|America/Argentina/Jujuy|M
+JUL|SPJL|Juliaca|PE|-15.4671|-70.1582|America/Lima|M
+JUZ|ZSJU|Quzhou|CN|28.9658|118.8990|Asia/Shanghai|M
+JWA|FBJW|Jwaneng|BW|-24.6023|24.6910|Africa/Gaborone|M
+JXA|ZYJX|Jixi|CN|45.2997|131.1794|Asia/Shanghai|M
+JYV|EFJY|Jyvaskylan Maalaiskunta|FI|62.3995|25.6783|Europe/Helsinki|M
+JZH|ZUJZ|Jiuzhaigou|CN|32.8533|103.6822|Asia/Shanghai|M
+KAC|OSKL|Kamishly|SY|37.0206|41.1914|Asia/Damascus|M
+KAD|DNKA|Kaduna|NG|10.6958|7.3203|Africa/Lagos|M
+KAJ|EFKI|Kajaani|FI|64.2855|27.6924|Europe/Helsinki|M
+KAN|DNKN|Kano|NG|12.0480|8.5237|Africa/Lagos|M
+KAO|EFKS|Kuusamo|FI|65.9876|29.2394|Europe/Helsinki|M
+KAT|NZKT|Kaitaia|NZ|-35.0700|173.2850|Pacific/Auckland|M
+KAW|VYKT|Kawthoung|MM|10.0493|98.5380|Asia/Yangon|M
+KBL|OAKB|Kabul|AF|34.5659|69.2123|Asia/Kabul|M
+KBP|UKBB|Kyiv|UA|50.3450|30.8947|Europe/Kyiv|L
+KBR|WMKC|Kota Baharu|MY|6.1669|102.2930|Asia/Kuala_Lumpur|M
+KBS|GFBO|Bo|SL|7.9444|-11.7610|Africa/Freetown|M
+KBV|VTSG|Krabi|TH|8.0991|98.9862|Asia/Bangkok|M
+KCH|WBGG|Kuching|MY|1.4847|110.3470|Asia/Kuching|M
+KCM|LTCN|Kahramanmaraş|TR|37.5388|36.9535|Europe/Istanbul|M
+KCT|VCCK|Galle|LK|5.9937|80.3203|Asia/Colombo|M
+KCZ|RJOK|Nankoku|JP|33.5461|133.6690|Asia/Tokyo|M
+KDH|OAKN|Kandahar|AF|31.5058|65.8478|Asia/Kabul|M
+KDL|EEKA|Kardla|EE|58.9908|22.8307|Europe/Tallinn|M
+KDM|VRMT|Huvadhu Atoll|MV|0.4883|72.9961|Indian/Maldives|M
+KDO|VRMK|Kadhdhoo|MV|1.8583|73.5197|Indian/Maldives|M
+KDU|OPSD|Skardu|PK|35.3355|75.5360|Asia/Karachi|M
+KEF|BIKF|Reykjavik|IS|63.9850|-22.6056|Atlantic/Reykjavik|L
+KEJ|UNEE|Kemerovo|RU|55.2701|86.1072|Asia/Novokuznetsk|M
+KEM|EFKE|Kemi / Tornio|FI|65.7787|24.5821|Europe/Helsinki|M
+KEN|GFKE|Kenema|SL|7.8913|-11.1766|Africa/Freetown|M
+KEP|VNNG|Nepalgunj|NP|28.1017|81.6690|Asia/Kathmandu|M
+KER|OIKK|Kerman|IR|30.2744|56.9511|Asia/Tehran|M
+KET|VYKG|Kengtung|MM|21.3016|99.6360|Asia/Yangon|M
+KGA|FZUA|Kananga|CD|-5.9001|22.4692|Africa/Lubumbashi|M
+KGC|YKSC|Kingscote|AU|-35.7139|137.5210|Australia/Adelaide|M
+KGD|UMKK|Kaliningrad|RU|54.8900|20.5926|Europe/Kaliningrad|M
+KGF|UAKK|Karaganda|KZ|49.6708|73.3344|Asia/Almaty|M
+KGI|YPKG|Kalgoorlie|AU|-30.7894|121.4617|Australia/Perth|M
+KGL|HRYR|Kigali|RW|-1.9686|30.1395|Africa/Kigali|L
+KGP|USRK|Kogalym|RU|62.1904|74.5338|Asia/Yekaterinburg|M
+KGS|LGKO|Kos Island|GR|36.7933|27.0917|Europe/Athens|M
+KGT|ZUKD|Kangding|CN|30.1425|101.7387|Asia/Shanghai|M
+KHD|OICK|Khoram Abad|IR|33.4354|48.2829|Asia/Tehran|M
+KHG|ZWSH|Kashgar|CN|39.5429|76.0200|Asia/Shanghai|M
+KHH|RCKH|Kaohsiung City|TW|22.5771|120.3500|Asia/Taipei|L
+KHI|OPKC|Karachi|PK|24.9065|67.1608|Asia/Karachi|L
+KHN|ZSCN|Nanchang|CN|28.8650|115.9000|Asia/Shanghai|L
+KHS|OOKB|Khasab|OM|26.1710|56.2406|Asia/Muscat|M
+KHV|UHHH|Khabarovsk|RU|48.5280|135.1880|Asia/Vladivostok|M
+KID|ESMK|Kristianstad|SE|55.9217|14.0855|Europe/Stockholm|M
+KIH|OIBK|Kish Island|IR|26.5262|53.9802|Asia/Tehran|M
+KIJ|RJSN|Niigata|JP|37.9559|139.1210|Asia/Tokyo|M
+KIM|FAKM|Kimberley|ZA|-28.8028|24.7652|Africa/Johannesburg|M
+KIN|MKJP|Kingston|JM|17.9357|-76.7875|America/Jamaica|L
+KIR|EIKY|Killarney|IE|52.1809|-9.5238|Europe/Dublin|M
+KIS|HKKI|Kisumu|KE|-0.0861|34.7289|Africa/Nairobi|M
+KIX|RJBB|Osaka|JP|34.4273|135.2440|Asia/Tokyo|L
+KJA|UNKL|Krasnoyarsk|RU|56.1729|92.4933|Asia/Krasnoyarsk|L
+KJB|VOKU|Kurnool|IN|15.7137|78.1616|Asia/Kolkata|M
+KJH|ZUKJ|Kaili|CN|26.9748|107.9869|Asia/Shanghai|M
+KKC|VTUK|Khon Kaen|TH|16.4666|102.7840|Asia/Bangkok|M
+KKE|NZKK|Kerikeri|NZ|-35.2628|173.9120|Pacific/Auckland|M
+KKJ|RJFR|Kitakyūshū|JP|33.8459|131.0350|Asia/Tokyo|M
+KKN|ENKR|Kirkenes|NO|69.7258|29.8913|Europe/Oslo|M
+KKR|NTGK|Raitahiti|PF|-15.6633|-146.8850|Pacific/Tahiti|M
+KKS|OIFK|Kashan|IR|33.8953|51.5770|Asia/Tehran|M
+KKW|FZCA|Kikwit|CD|-5.0358|18.7856|Africa/Kinshasa|M
+KKX|RJKI|Kikai|JP|28.3213|129.9280|Asia/Tokyo|M
+KLH|VAKP|Kolhapur|IN|16.6647|74.2894|Asia/Kolkata|M
+KLO|RPVK|Kalibo|PH|11.6794|122.3760|Asia/Manila|M
+KLR|ESMQ|Kalmar|SE|56.6855|16.2876|Europe/Stockholm|M
+KLU|LOWK|Klagenfurt am Worthersee|AT|46.6425|14.3377|Europe/Vienna|M
+KLV|LKKV|Karlovy Vary|CZ|50.2030|12.9150|Europe/Prague|M
+KLX|LGKL|Kalamata|GR|37.0683|22.0255|Europe/Athens|M
+KMA|AYKM|Kerema|PG|-7.9636|145.7710|Pacific/Port_Moresby|M
+KME|HRZA|Kamembe|RW|-2.4622|28.9079|Africa/Kigali|M
+KMG|ZPPP|Kunming|CN|24.9924|102.7440|Asia/Shanghai|L
+KMI|RJFM|Miyazaki|JP|31.8772|131.4490|Asia/Tokyo|M
+KMJ|RJFT|Kumamoto|JP|32.8373|130.8550|Asia/Tokyo|M
+KMQ|RJNK|Kanazawa|JP|36.3946|136.4070|Asia/Tokyo|M
+KMS|DGSI|Kumasi|GH|6.7146|-1.5908|Africa/Accra|M
+KMW|UUBA|Kostroma|RU|57.7969|41.0194|Europe/Moscow|M
+KND|FZOA|Kindu|CD|-2.9192|25.9154|Africa/Lubumbashi|M
+KNG|WASK|Kaimana|ID|-3.6447|133.6956|Asia/Jayapura|M
+KNH|RCBS|Shang-I|TW|24.4279|118.3590|Asia/Taipei|M
+KNO|WIMM|Medan|ID|3.6422|98.8853|Asia/Jakarta|L
+KNQ|NWWD|Kone|NC|-21.0543|164.8370|Pacific/Noumea|M
+KNS|YKII|King Island|AU|-39.8775|143.8780|Australia/Hobart|M
+KNU|VICX|Kanpur|IN|26.4043|80.4101|Asia/Kolkata|M
+KNX|YPKU|Kununurra|AU|-15.7781|128.7080|Australia/Perth|M
+KOA|PHKO|Kailua-Kona|US|19.7388|-156.0456|Pacific/Honolulu|M
+KOC|NWWK|Koumac|NC|-20.5463|164.2560|Pacific/Noumea|M
+KOI|EGPA|Orkney Islands|GB|58.9578|-2.9050|Europe/London|M
+KOJ|RJFK|Kagoshima|JP|31.8034|130.7190|Asia/Tokyo|L
+KOK|EFKK|Kokkola / Kruunupyy|FI|63.7212|23.1431|Europe/Helsinki|M
+KOP|VTUW|Nakhon Phanom|TH|17.3838|104.6430|Asia/Bangkok|M
+KOU|FOGK|Koulamoutou|GA|-1.1846|12.4413|Africa/Libreville|M
+KOV|UACK|Kokshetau|KZ|53.3291|69.5946|Asia/Almaty|M
+KPO|RKTH|Pohang|KR|35.9879|129.4200|Asia/Seoul|M
+KPW|UHMK|Keperveem|RU|67.8450|166.1400|Asia/Anadyr|M
+KQH|VIKG|Kishangarh|IN|26.5912|74.8162|Asia/Kolkata|M
+KQT|UTDT|Kurgan-Tyube|TJ|37.8664|68.8647|Asia/Dushanbe|M
+KRF|ESNK|Kramfors / Solleftea|SE|63.0486|17.7689|Europe/Stockholm|M
+KRK|EPKK|Kraków|PL|50.0777|19.7848|Europe/Warsaw|L
+KRL|ZWKL|Korla|CN|41.6978|86.1289|Asia/Shanghai|M
+KRN|ESNQ|Kiruna|SE|67.8220|20.3368|Europe/Stockholm|M
+KRO|USUU|Kurgan|RU|55.4753|65.4156|Asia/Yekaterinburg|M
+KRP|EKKA|Karup|DK|56.2975|9.1246|Europe/Copenhagen|M
+KRR|URKK|Krasnodar|RU|45.0347|39.1705|Europe/Moscow|M
+KRS|ENCN|Kjevik|NO|58.2042|8.0854|Europe/Oslo|M
+KRT|HSSK|Khartoum|SD|15.5903|32.5530|Africa/Khartoum|L
+KRW|UTAK|Krasnovodsk|TM|40.0633|53.0072|Asia/Ashgabat|M
+KSA|PTSA|Kosrae|FM|5.3570|162.9584|Pacific/Kosrae|M
+KSC|LZKZ|Kosice|SK|48.6631|21.2411|Europe/Bratislava|M
+KSD|ESOK|Karlstad|SE|59.4447|13.3374|Europe/Stockholm|M
+KSF|EDVK|Kassel|DE|51.4083|9.3775|Europe/Berlin|M
+KSH|OICC|Kermanshah|IR|34.3459|47.1581|Asia/Tehran|M
+KSL|HSKA|Kassala|SD|15.3875|36.3288|Africa/Khartoum|M
+KSN|UAUU|Kostanay|KZ|53.2069|63.5503|Asia/Qostanay|M
+KSU|ENKB|Kvernberget|NO|63.1118|7.8245|Europe/Oslo|M
+KSY|LTCF|Kars|TR|40.5622|43.1150|Europe/Istanbul|M
+KSZ|ULKK|Kotlas|RU|61.2358|46.6975|Europe/Moscow|M
+KTA|YPKA|Karratha|AU|-20.7122|116.7730|Australia/Perth|M
+KTD|RORK|Kitadaitō|JP|25.9447|131.3270|Asia/Tokyo|M
+KTG|WIOK|Ketapang|ID|-1.8161|109.9619|Asia/Pontianak|M
+KTM|VNKT|Kathmandu|NP|27.6961|85.3606|Asia/Kathmandu|L
+KTN|PAKT|Ketchikan|US|55.3541|-131.7112|America/Sitka|M
+KTP|MKTP|Tinson Pen|JM|17.9886|-76.8238|America/Jamaica|M
+KTT|EFKT|Kittila|FI|67.7010|24.8468|Europe/Helsinki|M
+KTW|EPKT|Katowice|PL|50.4743|19.0800|Europe/Warsaw|M
+KUA|WMKD|Kuantan|MY|3.7754|103.2090|Asia/Kuala_Lumpur|M
+KUF|UWWW|Samara|RU|53.5049|50.1643|Europe/Samara|L
+KUH|RJCK|Kushiro|JP|43.0410|144.1930|Asia/Tokyo|M
+KUL|WMKK|Kuala Lumpur|MY|2.7456|101.7100|Asia/Kuala_Lumpur|L
+KUM|RJFC|Yakushima|JP|30.3856|130.6590|Asia/Tokyo|M
+KUN|EYKA|Kaunas|LT|54.9639|24.0848|Europe/Vilnius|M
+KUO|EFKU|Kuopio / Siilinjarvi|FI|63.0071|27.7978|Europe/Helsinki|M
+KUS|BGKK|Kulusuk|GL|65.5736|-37.1236|America/Nuuk|M
+KUT|UGKO|Kutaisi|GE|42.1767|42.4826|Asia/Tbilisi|M
+KUV|RKJK|Kunsan|KR|35.9038|126.6160|Asia/Seoul|M
+KVA|LGKV|Kavala|GR|40.9133|24.6192|Europe/Athens|M
+KVG|AYKV|Kavieng|PG|-2.5794|150.8080|Pacific/Port_Moresby|M
+KVX|USKK|Kirov|RU|58.5033|49.3483|Europe/Kirov|M
+KWA|PKWA|Kwajalein|MH|8.7201|167.7317|Pacific/Kwajalein|M
+KWE|ZUGY|Guiyang|CN|26.5385|106.8010|Asia/Shanghai|L
+KWG|UKDR|Kryvyi Rih|UA|48.0433|33.2100|Europe/Kyiv|M
+KWI|OKKK|Kuwait City|KW|29.2268|47.9800|Asia/Kuwait|L
+KWJ|RKJJ|Gwangju|KR|35.1264|126.8090|Asia/Seoul|M
+KWL|ZGKL|Guilin City|CN|25.2181|110.0390|Asia/Shanghai|L
+KWM|YKOW|Kowanyama|AU|-15.4856|141.7510|Australia/Brisbane|M
+KWZ|FZQM|Kolwezi|CD|-10.7659|25.5057|Africa/Lubumbashi|M
+KXB|WAWP|Kolaka|ID|-4.3450|121.5222|Asia/Makassar|M
+KXK|UHKK|Komsomolsk-on-Amur|RU|50.4090|136.9340|Asia/Vladivostok|M
+KYA|LTAN|Konya|TR|37.9790|32.5619|Europe/Istanbul|M
+KYD|RCLY|Orchid Island|TW|22.0270|121.5350|Asia/Taipei|M
+KYP|VYKP|Kyaukpyu|MM|19.4264|93.5348|Asia/Yangon|M
+KYS|GAKD|Kayes|ML|14.4817|-11.4019|Africa/Bamako|M
+KYZ|UNKY|Kyzyl|RU|51.6694|94.4006|Asia/Krasnoyarsk|M
+KZI|LGKZ|Kozani|GR|40.2861|21.8408|Europe/Athens|M
+KZN|UWKD|Kazan|RU|55.6062|49.2787|Europe/Moscow|L
+LAD|FNLU|Luanda|AO|-8.8584|13.2312|Africa/Luanda|L
+LAE|AYNZ|Nadzab|PG|-6.5698|146.7260|Pacific/Port_Moresby|M
+LAF|KLAF|Lafayette|US|40.4123|-86.9369|America/Indiana/Indianapolis|M
+LAJ|SBLJ|Lages|BR|-27.7821|-50.2815|America/Sao_Paulo|M
+LAK|CYKD|Aklavik|CA|68.2233|-135.0060|America/Inuvik|M
+LAL|KLAL|Lakeland|US|27.9876|-82.0190|America/New_York|M
+LAN|KLAN|Lansing|US|42.7786|-84.5862|America/Detroit|M
+LAO|RPLI|Laoag City|PH|18.1781|120.5320|Asia/Manila|M
+LAP|MMLP|La Paz|MX|24.0727|-110.3620|America/Mazatlan|M
+LAQ|HLLQ|Al Bayda'|LY|32.7887|21.9643|Africa/Tripoli|M
+LAR|KLAR|Laramie|US|41.3121|-105.6750|America/Denver|M
+LAS|KLAS|Las Vegas|US|36.0803|-115.1524|America/Los_Angeles|L
+LAU|HKLU|Lamu|KE|-2.2524|40.9131|Africa/Nairobi|M
+LAX|KLAX|Los Angeles|US|33.9425|-118.4080|America/Los_Angeles|L
+LBA|EGNM|Leeds|GB|53.8659|-1.6606|Europe/London|M
+LBB|KLBB|Lubbock|US|33.6637|-101.8206|America/Chicago|M
+LBC|EDHL|Lubeck|DE|53.8054|10.7192|Europe/Berlin|M
+LBD|UTDL|Khudzhand|TJ|40.2154|69.6947|Asia/Dushanbe|M
+LBE|KLBE|Latrobe|US|40.2731|-79.4103|America/New_York|M
+LBF|KLBF|North Platte|US|41.1262|-100.6837|America/Chicago|M
+LBL|KLBL|Liberal|US|37.0439|-100.9600|America/Chicago|M
+LBS|NFNL|Labasa|FJ|-16.4667|179.3400|Pacific/Fiji|M
+LBU|WBKL|Labuan|MY|5.3007|115.2500|Asia/Kuching|M
+LBV|FOOL|Libreville|GA|0.4586|9.4123|Africa/Libreville|M
+LCA|LCLK|Larnaca|CY|34.8751|33.6249|Asia/Nicosia|L
+LCE|MHLC|La Ceiba|HN|15.7425|-86.8530|America/Tegucigalpa|M
+LCG|LECO|Culleredo|ES|43.3021|-8.3773|Europe/Madrid|M
+LCH|KLCH|Lake Charles|US|30.1261|-93.2234|America/Chicago|M
+LCJ|EPLL|Łódź|PL|51.7219|19.3981|Europe/Warsaw|M
+LCK|KLCK|Columbus|US|39.8138|-82.9278|America/New_York|M
+LCX|ZSLD|Longyan|CN|25.6747|116.7470|Asia/Shanghai|M
+LCY|EGLC|London|GB|51.5053|0.0553|Europe/London|M
+LDB|SBLO|Londrina|BR|-23.3336|-51.1301|America/Sao_Paulo|M
+LDE|LFBT|Tarbes/Lourdes/Pyrenees|FR|43.1787|-0.0064|Europe/Paris|M
+LDS|ZYLD|Yichun|CN|47.7521|129.0191|Asia/Shanghai|M
+LDU|WBKD|Lahad Datu|MY|5.0323|118.3240|Asia/Kuching|M
+LDY|EGAE|Derry|GB|55.0428|-7.1611|Europe/London|M
+LEA|YPLM|Exmouth|AU|-22.2356|114.0890|Australia/Perth|M
+LEB|KLEB|Lebanon|US|43.6259|-72.3042|America/New_York|M
+LED|ULLI|St. Petersburg|RU|59.8003|30.2625|Europe/Moscow|L
+LEH|LFOH|Le Havre/Octeville|FR|49.5339|0.0881|Europe/Paris|M
+LEI|LEAM|Almeria|ES|36.8439|-2.3701|Europe/Madrid|M
+LEJ|EDDP|Leipzig|DE|51.4324|12.2416|Europe/Berlin|L
+LEN|LELN|Leon|ES|42.5890|-5.6556|Europe/Madrid|M
+LER|YLST|Leinster|AU|-27.8433|120.7030|Australia/Perth|M
+LET|SKLT|Leticia|CO|-4.1936|-69.9432|America/Bogota|M
+LEX|KLEX|Lexington|US|38.0367|-84.6086|America/New_York|M
+LEY|EHLE|Lelystad|NL|52.4603|5.5272|Europe/Amsterdam|M
+LFM|OISR|Lamerd|IR|27.3727|53.1888|Asia/Tehran|M
+LFQ|ZBLF|Linfen|CN|36.1326|111.6412|Asia/Shanghai|M
+LFT|KLFT|Lafayette|US|30.2050|-91.9878|America/Chicago|M
+LFW|DXXX|Lome|TG|6.1656|1.2545|Africa/Lome|M
+LGA|KLGA|New York|US|40.7772|-73.8726|America/New_York|L
+LGB|KLGB|Long Beach|US|33.8179|-118.1519|America/Los_Angeles|M
+LGG|EBLG|Liege|BE|50.3811|5.2634|Europe/Brussels|M
+LGI|MYLD|Deadman's Cay|BS|23.1790|-75.0936|America/Nassau|M
+LGK|WMKL|Langkawi|MY|6.3297|99.7287|Asia/Kuala_Lumpur|M
+LGW|EGKK|London|GB|51.1481|-0.1903|Europe/London|L
+LHE|OPLA|Lahore|PK|31.5216|74.4036|Asia/Karachi|L
+LHG|YLRD|Lightning Ridge|AU|-29.4567|147.9840|Australia/Sydney|M
+LHR|EGLL|London|GB|51.4706|-0.4619|Europe/London|L
+LHS|SAVH|Las Heras|AR|-46.5383|-68.9653|America/Argentina/Rio_Gallegos|M
+LHW|ZLLL|Lanzhou|CN|36.5152|103.6200|Asia/Shanghai|L
+LIF|NWWL|Lifou|NC|-20.7748|167.2400|Pacific/Noumea|M
+LIG|LFBL|Limoges/Bellegarde|FR|45.8628|1.1794|Europe/Paris|M
+LIH|PHLI|Lihue|US|21.9760|-159.3390|Pacific/Honolulu|M
+LIL|LFQQ|Lille/Lesquin|FR|50.5619|3.0894|Europe/Paris|M
+LIM|SPJC|Lima|PE|-12.0219|-77.1143|America/Lima|L
+LIN|LIML|Milan|IT|45.4451|9.2767|Europe/Rome|M
+LIO|MRLM|Puerto Limon|CR|9.9580|-83.0220|America/Costa_Rica|M
+LIR|MRLB|Liberia|CR|10.5933|-85.5444|America/Costa_Rica|L
+LIS|LPPT|Lisbon|PT|38.7813|-9.1359|Europe/Lisbon|L
+LIT|KLIT|Little Rock|US|34.7294|-92.2248|America/Chicago|M
+LIW|VYLK|Loikaw|MM|19.6915|97.2148|Asia/Yangon|M
+LJG|ZPLJ|Lijiang|CN|26.6800|100.2460|Asia/Shanghai|M
+LJU|LJLJ|Ljubljana|SI|46.2237|14.4576|Europe/Ljubljana|L
+LKG|HKLK|Lokichoggio|KE|4.2041|34.3482|Africa/Nairobi|M
+LKL|ENNA|Lakselv|NO|70.0688|24.9735|Europe/Oslo|M
+LKN|ENLK|Leknes|NO|68.1525|13.6094|Europe/Oslo|M
+LKO|VILK|Lucknow|IN|26.7606|80.8893|Asia/Kolkata|M
+LLA|ESPA|Lulea|SE|65.5438|22.1220|Europe/Stockholm|M
+LLC|RPLH|Lal-lo|PH|18.1822|121.7462|Asia/Manila|M
+LLF|ZGLG|Yongzhou|CN|26.3387|111.6100|Asia/Shanghai|M
+LLV|ZBLL|L?liang|CN|37.6833|111.1428|Asia/Shanghai|M
+LLW|FWKI|Lilongwe|MW|-13.7894|33.7810|Africa/Blantyre|M
+LMM|MMLM|Los Mochis|MX|25.6852|-109.0810|America/Mazatlan|M
+LMN|WBGJ|Limbang|MY|4.8083|115.0100|Asia/Kuching|M
+LMP|LICD|Lampedusa|IT|35.4979|12.6181|Europe/Rome|M
+LMT|KLMT|Klamath Falls|US|42.1561|-121.7334|America/Los_Angeles|M
+LNJ|ZPLC|Lincang|CN|23.7383|100.0250|Asia/Shanghai|M
+LNK|KLNK|Lincoln|US|40.8509|-96.7591|America/Chicago|M
+LNL|ZLLN|Longnan|CN|33.7880|105.7970|Asia/Shanghai|M
+LNO|YLEO|Leonora|AU|-28.8781|121.3150|Australia/Perth|M
+LNS|KLNS|Lancaster|US|40.1224|-76.2944|America/New_York|M
+LNY|PHNY|Lanai City|US|20.7856|-156.9514|Pacific/Honolulu|M
+LNZ|LOWL|Linz|AT|48.2332|14.1875|Europe/Vienna|M
+LOE|VTUL|Loei|TH|17.4391|101.7220|Asia/Bangkok|M
+LOP|WADL|Mataram|ID|-8.7572|116.2767|Asia/Makassar|M
+LOS|DNMM|Lagos|NG|6.5787|3.3225|Africa/Lagos|L
+LOV|MMMV|Monclova|MX|26.9557|-101.4700|America/Monterrey|M
+LPA|GCLP|Gran Canaria Island|ES|27.9319|-15.3866|Atlantic/Canary|L
+LPB|SLLP|La Paz / El Alto|BO|-16.5133|-68.1923|America/La_Paz|M
+LPF|ZUPS|Liupanshui|CN|26.6094|104.9790|Asia/Shanghai|M
+LPI|ESSL|Linkoping|SE|58.4062|15.6805|Europe/Stockholm|M
+LPK|UUOL|Lipetsk|RU|52.7028|39.5378|Europe/Moscow|M
+LPL|EGGP|Liverpool|GB|53.3336|-2.8497|Europe/London|M
+LPP|EFLP|Lappeenranta|FI|61.0446|28.1444|Europe/Helsinki|M
+LPQ|VLLB|Luang Phabang|LA|19.8973|102.1610|Asia/Vientiane|M
+LPT|VTCL|Lampang|TH|18.2709|99.5042|Asia/Bangkok|M
+LPX|EVLA|Liepaja|LV|56.5175|21.0969|Europe/Riga|M
+LPY|LFHP|Le Puy/Loudes|FR|45.0807|3.7629|Europe/Paris|M
+LRD|KLRD|Laredo|US|27.5442|-99.4616|America/Chicago|M
+LRE|YLRE|Longreach|AU|-23.4342|144.2800|Australia/Brisbane|M
+LRH|LFBH|La Rochelle/Ile de Re|FR|46.1792|-1.1953|Europe/Paris|M
+LRM|MDLR|La Romana|DO|18.4507|-68.9118|America/Santo_Domingo|M
+LRR|OISL|Lar|IR|27.6747|54.3833|Asia/Tehran|M
+LRT|LFRH|Lorient/Lann/Bihoue|FR|47.7606|-3.4400|Europe/Paris|M
+LSC|SCSE|La Serena-Coquimbo|CL|-29.9162|-71.1995|America/Santiago|M
+LSE|KLSE|La Crosse|US|43.8793|-91.2566|America/Chicago|M
+LSH|VYLS|Lashio|MM|22.9779|97.7522|Asia/Yangon|M
+LSI|EGPB|Lerwick|GB|59.8789|-1.2956|Europe/London|M
+LSP|SVJC|Paraguana|VE|11.7808|-70.1515|America/Caracas|M
+LSR|WIMU|Kutacane|ID|3.3922|97.8650|Asia/Jakarta|M
+LST|YMLT|Launceston|AU|-41.5453|147.2140|Australia/Hobart|M
+LSY|YLIS|Lismore|AU|-28.8303|153.2600|Australia/Sydney|M
+LTD|HLTD|Ghadames|LY|30.1517|9.7153|Africa/Tripoli|M
+LTI|ZMAT|Altai|MN|46.3764|96.2211|Asia/Ulaanbaatar|M
+LTK|OSLK|Latakia|SY|35.4011|35.9487|Asia/Damascus|M
+LTM|SYLT|Lethem|GY|3.3728|-59.7894|America/Guyana|M
+LTN|EGGW|London|GB|51.8747|-0.3683|Europe/London|L
+LTO|MMLT|Loreto|MX|25.9892|-111.3480|America/Mazatlan|M
+LTU|VALT|Latur|IN|18.4115|76.4647|Asia/Kolkata|M
+LTX|SELT|Latacunga|EC|-0.9068|-78.6158|America/Guayaquil|M
+LUD|FYLZ|Luderitz|NA|-26.6874|15.2429|Africa/Windhoek|M
+LUG|LSZA|Lugano|CH|46.0043|8.9106|Europe/Zurich|M
+LUM|ZPLX|Luxi|CN|24.4011|98.5317|Asia/Shanghai|M
+LUN|FLKK|Lusaka|ZM|-15.3308|28.4526|Africa/Lusaka|L
+LUQ|SAOU|San Luis|AR|-33.2732|-66.3564|America/Argentina/San_Luis|M
+LUV|WAPF|Langgur|ID|-5.7575|132.7614|Asia/Jayapura|M
+LUX|ELLX|Luxembourg|LU|49.6233|6.2044|Europe/Luxembourg|L
+LUZ|EPLB|Lublin|PL|51.2403|22.7136|Europe/Warsaw|M
+LVI|FLLI|Livingstone|ZM|-17.8218|25.8227|Africa/Lusaka|M
+LWN|UDSG|Gyumri|AM|40.7504|43.8593|Asia/Yerevan|M
+LWO|UKLL|Lviv|UA|49.8125|23.9561|Europe/Kyiv|L
+LWS|KLWS|Lewiston|US|46.3745|-117.0154|America/Los_Angeles|M
+LWT|KLWT|Lewistown|US|47.0493|-109.4667|America/Denver|M
+LXA|ZULS|Lhasa|CN|29.2978|90.9119|Asia/Shanghai|M
+LXR|HELX|Luxor|EG|25.6710|32.7066|Africa/Cairo|M
+LYA|ZHLY|Luoyang|CN|34.7411|112.3880|Asia/Shanghai|M
+LYC|ESNL|Lycksele|SE|64.5483|18.7162|Europe/Stockholm|M
+LYG|ZSLG|Lianyungang|CN|34.5717|118.8736|Asia/Shanghai|M
+LYH|KLYH|Lynchburg|US|37.3254|-79.2012|America/New_York|M
+LYP|OPFA|Faisalabad|PK|31.3650|72.9948|Asia/Karachi|M
+LYR|ENSB|Longyearbyen|NO|78.2461|15.4656|Arctic/Longyearbyen|M
+LYS|LFLL|Lyon|FR|45.7264|5.0908|Europe/Paris|L
+LZC|MMLC|Lazaro Cardenas|MX|18.0017|-102.2210|America/Mexico_City|M
+LZG|ZULA|Langzhong|CN|31.5037|106.0353|Asia/Shanghai|M
+LZH|ZGZH|Liuzhou|CN|24.2075|109.3910|Asia/Shanghai|M
+LZN|RCFG|Nangang Island|TW|26.1598|119.9580|Asia/Taipei|M
+LZO|ZULZ|Luzhou|CN|28.8522|105.3930|Asia/Shanghai|M
+LZY|ZUNZ|Nyingchi|CN|29.3033|94.3353|Asia/Shanghai|M
+MAA|VOMM|Chennai|IN|12.9900|80.1693|Asia/Kolkata|L
+MAB|SBMA|Maraba|BR|-5.3686|-49.1380|America/Belem|M
+MAD|LEMD|Madrid|ES|40.4936|-3.5668|Europe/Madrid|L
+MAF|KMAF|Midland|US|31.9425|-102.2019|America/Chicago|M
+MAG|AYMD|Madang|PG|-5.2071|145.7890|Pacific/Port_Moresby|M
+MAH|LEMH|Menorca Island|ES|39.8626|4.2187|Europe/Madrid|M
+MAJ|PKMJ|Majuro Atoll|MH|7.0650|171.2720|Pacific/Majuro|M
+MAK|HSSM|Malakal|SS|9.5590|31.6522|Africa/Juba|M
+MAM|MMMA|Matamoros|MX|25.7699|-97.5253|America/Matamoros|M
+MAN|EGCC|Manchester|GB|53.3537|-2.2750|Europe/London|L
+MAO|SBEG|Manaus|BR|-3.0386|-60.0497|America/Manaus|L
+MAQ|VTPM|Mae Sot|TH|16.6999|98.5451|Asia/Bangkok|M
+MAR|SVMC|Maracaibo|VE|10.5582|-71.7279|America/Caracas|M
+MAS|AYMO|Manus Island|PG|-2.0619|147.4240|Pacific/Port_Moresby|M
+MAU|NTTP|Maupiti|PF|-16.4265|-152.2440|Pacific/Tahiti|M
+MAX|GOSM|Matam|SN|15.5936|-13.3228|Africa/Dakar|M
+MAZ|TJMZ|Mayaguez|US|18.2557|-67.1485|America/Puerto_Rico|M
+MBA|HKMO|Mombasa|KE|-4.0348|39.5942|Africa/Nairobi|L
+MBD|FAMM|Mafeking|ZA|-25.7984|25.5480|Africa/Johannesburg|M
+MBE|RJEB|Monbetsu|JP|44.3039|143.4040|Asia/Tokyo|M
+MBI|HTGW|Mbeya|TZ|-8.9200|33.2742|Africa/Dar_es_Salaam|M
+MBJ|MKJS|Montego Bay|JM|18.5037|-77.9134|America/Jamaica|M
+MBS|KMBS|Saginaw|US|43.5329|-84.0796|America/Detroit|M
+MBT|RPVJ|Masbate|PH|12.3694|123.6290|Asia/Manila|M
+MBW|YMMB|Melbourne|AU|-37.9758|145.1020|Australia/Melbourne|M
+MCG|PAMC|Mc Grath|US|62.9528|-155.6071|America/Anchorage|M
+MCI|KMCI|Kansas City|US|39.2976|-94.7139|America/Chicago|L
+MCK|KMCK|Mc Cook|US|40.2063|-100.5921|America/Chicago|M
+MCN|KMCN|Macon|US|32.6925|-83.6498|America/New_York|M
+MCO|KMCO|Orlando|US|28.4294|-81.3090|America/New_York|L
+MCP|SBMQ|Macapa|BR|0.0507|-51.0722|America/Belem|M
+MCT|OOMS|Muscat|OM|23.5933|58.2844|Asia/Muscat|L
+MCX|URML|Makhachkala|RU|42.8168|47.6523|Europe/Moscow|M
+MCY|YBSU|Sunshine Coast|AU|-26.6033|153.0911|Australia/Brisbane|M
+MCZ|SBMO|Maceio|BR|-9.5108|-35.7917|America/Maceio|M
+MDC|WAMM|Manado|ID|1.5435|124.9223|Asia/Makassar|M
+MDE|SKRG|Rionegro|CO|6.1645|-75.4231|America/Bogota|M
+MDG|ZYMD|Mudanjiang|CN|44.5241|129.5690|Asia/Shanghai|M
+MDI|DNMK|Makurdi|NG|7.7038|8.6138|Africa/Lagos|M
+MDK|FZEA|Mbandaka|CD|0.0226|18.2887|Africa/Kinshasa|M
+MDL|VYMD|Mandalay|MM|21.7022|95.9779|Asia/Yangon|L
+MDQ|SAZM|Mar del Plata|AR|-37.9342|-57.5733|America/Argentina/Buenos_Aires|M
+MDT|KMDT|Harrisburg|US|40.1932|-76.7626|America/New_York|M
+MDU|AYMN|Mendi|PG|-6.1477|143.6570|Pacific/Port_Moresby|M
+MDW|KMDW|Chicago|US|41.7856|-87.7527|America/Chicago|L
+MDZ|SAME|Mendoza|AR|-32.8317|-68.7929|America/Argentina/Mendoza|M
+MEA|SBME|Macae|BR|-22.3430|-41.7660|America/Sao_Paulo|M
+MEB|YMEN|Melbourne|AU|-37.7281|144.9020|Australia/Melbourne|M
+MEC|SEMT|Manta|EC|-0.9461|-80.6788|America/Guayaquil|M
+MED|OEMA|Medina|SA|24.5534|39.7051|Asia/Riyadh|L
+MEE|NWWR|Mare|NC|-21.4817|168.0380|Pacific/Noumea|M
+MEG|FNMA|Malanje|AO|-9.5251|16.3124|Africa/Luanda|M
+MEH|ENMH|Mehamn|NO|71.0297|27.8267|Europe/Oslo|M
+MEI|KMEI|Meridian|US|32.3329|-88.7516|America/Chicago|M
+MEL|YMML|Melbourne|AU|-37.6733|144.8430|Australia/Melbourne|L
+MEM|KMEM|Memphis|US|35.0424|-89.9767|America/Chicago|L
+MEQ|WITC|Peureumeue|ID|4.0481|96.2500|Asia/Jakarta|M
+MEU|SBMD|Almeirim|BR|-0.8898|-52.6022|America/Santarem|M
+MEX|MMMX|Mexico City|MX|19.4363|-99.0721|America/Mexico_City|L
+MFE|KMFE|Mc Allen|US|26.1758|-98.2386|America/Chicago|M
+MFG|OPMF|Muzaffarabad|PK|34.3390|73.5086|Asia/Karachi|M
+MFK|RCMT|Beigan Island|TW|26.2242|120.0030|Asia/Taipei|M
+MFM|VMMC|Taipa|MO|22.1496|113.5920|Asia/Macau|L
+MFR|KMFR|Medford|US|42.3750|-122.8733|America/Los_Angeles|M
+MFU|FLMF|Mfuwe|ZM|-13.2589|31.9366|Africa/Lusaka|M
+MGA|MNMG|Managua|NI|12.1415|-86.1682|America/Managua|M
+MGB|YMTG|Mount Gambier|AU|-37.7456|140.7850|Australia/Adelaide|M
+MGF|SBMG|Maringa|BR|-23.4794|-52.0122|America/Sao_Paulo|M
+MGH|FAMG|Margate|ZA|-30.8574|30.3430|Africa/Johannesburg|M
+MGM|KMGM|Montgomery|US|32.3006|-86.3940|America/Chicago|M
+MGQ|HCMM|Mogadishu|SO|2.0144|45.3047|Africa/Mogadishu|M
+MGW|KMGW|Morgantown|US|39.6436|-79.9175|America/New_York|M
+MGZ|VYME|Mkeik|MM|12.4398|98.6215|Asia/Yangon|M
+MHD|OIMM|Mashhad|IR|36.2352|59.6410|Asia/Tehran|L
+MHG|EDFM|Mannheim|DE|49.4731|8.5142|Europe/Berlin|M
+MHH|MYAM|Marsh Harbour|BS|26.5114|-77.0835|America/Nassau|M
+MHK|KMHK|Manhattan|US|39.1414|-96.6716|America/Chicago|M
+MHQ|EFMA|Mariehamn|FI|60.1222|19.8982|Europe/Mariehamn|M
+MHR|KMHR|Sacramento|US|38.5553|-121.2972|America/Los_Angeles|M
+MHT|KMHT|Manchester|US|42.9328|-71.4357|America/New_York|M
+MHU|YHOT|Mount Hotham|AU|-37.0475|147.3340|Australia/Melbourne|M
+MIA|KMIA|Miami|US|25.7954|-80.2901|America/New_York|L
+MID|MMMD|Merida|MX|20.9370|-89.6577|America/Merida|L
+MIG|ZUMY|Mianyang|CN|31.4281|104.7410|Asia/Shanghai|M
+MII|SBML|Marilia|BR|-22.1969|-49.9264|America/Sao_Paulo|M
+MIM|YMER|Merimbula|AU|-36.9086|149.9010|Australia/Sydney|M
+MIR|DTMB|Monastir|TN|35.7581|10.7547|Africa/Tunis|M
+MIU|DNMA|Maiduguri|NG|11.8553|13.0813|Africa/Lagos|M
+MJD|OPMJ|Moenjodaro|PK|27.3352|68.1431|Asia/Karachi|M
+MJF|ENMS|Mosjøen|NO|65.7840|13.2149|Europe/Oslo|M
+MJI|HLLM|Tripoli|LY|32.8941|13.2760|Africa/Tripoli|L
+MJK|YSHK|Monkey Mia|AU|-25.8939|113.5770|Australia/Perth|M
+MJL|FOGM|Mouila|GA|-1.8451|11.0567|Africa/Libreville|M
+MJM|FZWA|Mbuji Mayi|CD|-6.1212|23.5690|Africa/Lubumbashi|M
+MJN|FMNM|Mahajanga|MG|-15.6668|46.3512|Indian/Antananarivo|M
+MJT|LGMT|Mytilene|GR|39.0567|26.5983|Europe/Athens|M
+MJZ|UERR|Mirny|RU|62.5347|114.0390|Asia/Yakutsk|M
+MKE|KMKE|Milwaukee|US|42.9469|-87.8971|America/Chicago|L
+MKG|KMKG|Muskegon|US|43.1677|-86.2354|America/Detroit|M
+MKK|PHMK|Kaunakakai|US|21.1529|-157.0963|Pacific/Honolulu|M
+MKL|KMKL|Jackson|US|35.5999|-88.9156|America/Chicago|M
+MKM|WBGK|Mukah|MY|2.8819|112.0433|Asia/Kuching|M
+MKP|NTGM|Makemo|PF|-16.5839|-143.6580|Pacific/Tahiti|M
+MKQ|WAKK|Merauke|ID|-8.5211|140.4169|Asia/Jayapura|M
+MKR|YMEK|Meekatharra|AU|-26.6117|118.5480|Australia/Perth|M
+MKU|FOOK|Makokou|GA|0.5792|12.8909|Africa/Libreville|M
+MKW|WAUU|Manokwari|ID|-0.8932|134.0499|Asia/Jayapura|M
+MKY|YBMK|Mackay|AU|-21.1717|149.1800|Australia/Brisbane|M
+MLA|LMML|Luqa|MT|35.8575|14.4775|Europe/Malta|L
+MLB|KMLB|Melbourne|US|28.1028|-80.6453|America/New_York|M
+MLE|VRMM|Malé|MV|4.1917|73.5292|Indian/Maldives|L
+MLG|WARA|Malang|ID|-7.9294|112.7119|Asia/Jakarta|M
+MLI|KMLI|Moline|US|41.4482|-90.5078|America/Chicago|M
+MLL|PADM|Marshall|US|61.8642|-162.0261|America/Nome|M
+MLM|MMMM|Morelia|MX|19.8499|-101.0250|America/Mexico_City|M
+MLN|GEML|Melilla Island|ES|35.2798|-2.9563|Africa/Ceuta|M
+MLS|KMLS|Miles City|US|46.4269|-105.8882|America/Denver|M
+MLU|KMLU|Monroe|US|32.5106|-92.0361|America/Chicago|M
+MLW|GLMR|Monrovia|LR|6.2891|-10.7587|Africa/Monrovia|M
+MLX|LTAT|Malatya|TR|38.4353|38.0910|Europe/Istanbul|M
+MMB|RJCM|Ōzora|JP|43.8806|144.1640|Asia/Tokyo|M
+MMD|ROMD|Minamidaitō|JP|25.8465|131.2630|Asia/Tokyo|M
+MME|EGNV|Durham|GB|54.5092|-1.4294|Europe/London|M
+MMG|YMOG|Mount Magnet|AU|-28.1161|117.8420|Australia/Perth|M
+MMJ|RJAF|Matsumoto|JP|36.1668|137.9230|Asia/Tokyo|M
+MMK|ULMM|Murmansk|RU|68.7817|32.7508|Europe/Moscow|M
+MMO|GVMA|Vila do Maio|CV|15.1559|-23.2137|Atlantic/Cape_Verde|M
+MMX|ESMS|Malmo|SE|55.5363|13.3762|Europe/Stockholm|M
+MMY|ROMY|Miyako City|JP|24.7828|125.2950|Asia/Tokyo|M
+MNG|YMGD|Maningrida|AU|-12.0561|134.2340|Australia/Darwin|M
+MNI|TRPG|Gerald's Park|MS|16.7914|-62.1933|America/Montserrat|M
+MNJ|FMSM|Mananjary|MG|-21.2018|48.3583|Indian/Antananarivo|M
+MNL|RPLL|Manila|PH|14.5086|121.0200|Asia/Manila|L
+MNX|SBMY|Manicore|BR|-5.8114|-61.2783|America/Manaus|M
+MOB|KMOB|Mobile|US|30.6914|-88.2428|America/Chicago|M
+MOC|SBMK|Montes Claros|BR|-16.7069|-43.8189|America/Sao_Paulo|M
+MOD|KMOD|Modesto|US|37.6258|-120.9544|America/Los_Angeles|M
+MOG|VYMS|Mong Hsat|MM|20.5168|99.2568|Asia/Yangon|M
+MOL|ENML|Aro|NO|62.7447|7.2625|Europe/Oslo|M
+MOQ|FMMV|Morondava|MG|-20.2847|44.3176|Indian/Antananarivo|M
+MOT|KMOT|Minot|US|48.2576|-101.2780|America/Chicago|M
+MOV|YMRB|Moranbah|AU|-22.0578|148.0770|Australia/Brisbane|M
+MOZ|NTTM|Afareaitu|PF|-17.4900|-149.7620|Pacific/Tahiti|M
+MPH|RPVE|Malay|PH|11.9245|121.9540|Asia/Manila|M
+MPL|LFMT|Montpellier/Mediterranee|FR|43.5762|3.9630|Europe/Paris|M
+MPM|FQMA|Maputo|MZ|-25.9208|32.5726|Africa/Maputo|L
+MPN|EGYP|Mount Pleasant|FK|-51.8228|-58.4472|Atlantic/Stanley|M
+MPW|UKCM|Mariupol|UA|47.0761|37.4496|Europe/Kyiv|M
+MQC|LFVM|Miquelon|PM|47.0955|-56.3803|America/Miquelon|M
+MQF|USCM|Magnitogorsk|RU|53.3931|58.7557|Asia/Yekaterinburg|M
+MQJ|UEMA|Honuu|RU|66.4509|143.2615|Asia/Srednekolymsk|M
+MQL|YMIA|Mildura|AU|-34.2292|142.0860|Australia/Melbourne|M
+MQM|LTCR|Mardin|TR|37.2233|40.6317|Europe/Istanbul|M
+MQN|ENRA|Mo i Rana|NO|66.3639|14.3014|Europe/Oslo|M
+MQP|FAKN|Mpumalanga|ZA|-25.3832|31.1056|Africa/Johannesburg|M
+MQQ|FTTD|Moundou|TD|8.6244|16.0714|Africa/Ndjamena|M
+MQS|TVSM|Mustique Island|VC|12.8879|-61.1802|America/St_Vincent|M
+MQT|KSAW|Marquette|US|46.3492|-87.3964|America/Detroit|M
+MQX|HAMK|Mekele|ET|13.4674|39.5335|Africa/Addis_Ababa|M
+MRD|SVMD|Merida|VE|8.5821|-71.1610|America/Caracas|M
+MRE|HKMS|Masai Mara|KE|-1.4061|35.0081|Africa/Nairobi|M
+MRS|LFML|Marseille|FR|43.4393|5.2214|Europe/Paris|L
+MRU|FIMP|Port Louis|MU|-20.4302|57.6836|Indian/Mauritius|L
+MRV|URMM|Mineralnyye Vody|RU|44.2251|43.0819|Europe/Moscow|M
+MRX|OIAM|Bandar Mahshahr|IR|30.5562|49.1519|Asia/Tehran|M
+MRY|KMRY|Monterey|US|36.5870|-121.8428|America/Los_Angeles|M
+MRZ|YMOR|Moree|AU|-29.4989|149.8450|Australia/Sydney|M
+MSA|CZMD|Muskrat Dam|CA|53.4414|-91.7628|America/Winnipeg|M
+MSJ|RJSM|Misawa|JP|40.7032|141.3680|Asia/Tokyo|M
+MSL|KMSL|Muscle Shoals|US|34.7453|-87.6102|America/Chicago|M
+MSN|KMSN|Madison|US|43.1399|-89.3375|America/Chicago|M
+MSO|KMSO|Missoula|US|46.9163|-114.0906|America/Denver|M
+MSP|KMSP|Minneapolis|US|44.8820|-93.2218|America/Chicago|L
+MSQ|UMMS|Minsk|BY|53.8825|28.0307|Europe/Minsk|L
+MSR|LTCK|Muş|TR|38.7478|41.6612|Europe/Istanbul|M
+MSS|KMSS|Massena|US|44.9362|-74.8451|America/New_York|M
+MST|EHBK|Maastricht|NL|50.9117|5.7701|Europe/Amsterdam|M
+MSU|FXMM|Maseru|LS|-29.4623|27.5525|Africa/Maseru|M
+MSW|HHMS|Massawa|ER|15.6700|39.3701|Africa/Asmara|M
+MSY|KMSY|New Orleans|US|29.9933|-90.2590|America/Chicago|L
+MSZ|FNMO|Namibe|AO|-15.2612|12.1468|Africa/Luanda|M
+MTJ|KMTJ|Montrose|US|38.5098|-107.8942|America/Denver|M
+MTR|SKMR|Monteria|CO|8.8237|-75.8258|America/Bogota|M
+MTT|MMMT|Minatitlan|MX|18.1034|-94.5807|America/Mexico_City|M
+MTY|MMMY|Monterrey|MX|25.7785|-100.1070|America/Monterrey|L
+MUA|AGGM|Munda|SB|-8.3280|157.2630|Pacific/Guadalcanal|M
+MUB|FBMN|Maun|BW|-19.9726|23.4311|Africa/Gaborone|M
+MUC|EDDM|Munich|DE|48.3538|11.7861|Europe/Berlin|L
+MUE|PHMU|Kamuela|US|20.0013|-155.6681|Pacific/Honolulu|M
+MUH|HEMM|Mersa Matruh|EG|31.3254|27.2217|Africa/Cairo|M
+MUN|SVMT|Maturin|VE|9.7545|-63.1474|America/Caracas|M
+MUR|WBGM|Marudi|MY|4.1790|114.3290|Asia/Kuching|M
+MUX|OPMT|Multan|PK|30.2032|71.4191|Asia/Karachi|M
+MVB|FOON|Franceville|GA|-1.6562|13.4380|Africa/Libreville|M
+MVD|SUMU|Montevideo|UY|-34.8384|-56.0308|America/Montevideo|L
+MVF|SBMS|Mossoro|BR|-5.2019|-37.3643|America/Fortaleza|M
+MVP|SKMU|Mitu|CO|1.2537|-70.2339|America/Bogota|M
+MVQ|UMOO|Mogilev|BY|53.9549|30.0951|Europe/Minsk|M
+MVR|FKKL|Maroua|CM|10.4514|14.2574|Africa/Douala|M
+MVT|NTGV|Pahua|PF|-14.8681|-148.7170|Pacific/Tahiti|M
+MWX|RKJB|Gwangju|KR|34.9914|126.3828|Asia/Seoul|L
+MWZ|HTMW|Mwanza|TZ|-2.4445|32.9327|Africa/Dar_es_Salaam|M
+MXL|MMML|Mexicali|MX|32.6306|-115.2420|America/Tijuana|M
+MXM|FMSR|Morombe|MG|-21.7539|43.3755|Indian/Antananarivo|M
+MXP|LIMC|Milan|IT|45.6300|8.7231|Europe/Rome|L
+MXV|ZMMN|Moron|MN|49.6633|100.0990|Asia/Ulaanbaatar|M
+MXX|ESKM|Mora|SE|60.9579|14.5114|Europe/Stockholm|M
+MYA|YMRY|Moruya|AU|-35.8978|150.1440|Australia/Sydney|M
+MYC|SVBS|Maracay|VE|10.2500|-67.6494|America/Caracas|M
+MYD|HKML|Malindi|KE|-3.2293|40.1017|Africa/Nairobi|M
+MYE|RJTQ|Miyakejima|JP|34.0736|139.5600|Asia/Tokyo|M
+MYG|MYMM|Mayaguana|BS|22.3795|-73.0135|America/Nassau|M
+MYJ|RJOM|Matsuyama|JP|33.8272|132.7000|Asia/Tokyo|M
+MYP|UTAM|Mary|TM|37.6194|61.8967|Asia/Ashgabat|M
+MYR|KMYR|Myrtle Beach|US|33.6797|-78.9283|America/New_York|M
+MYT|VYMK|Myitkyina|MM|25.3836|97.3519|Asia/Yangon|M
+MYW|HTMT|Mtwara|TZ|-10.3391|40.1818|Africa/Dar_es_Salaam|M
+MYY|WBGR|Miri|MY|4.3220|113.9870|Asia/Kuching|M
+MZG|RCQC|Makung City|TW|23.5687|119.6280|Asia/Taipei|M
+MZI|GAMB|Mopti|ML|14.5128|-4.0796|Africa/Bamako|M
+MZL|SKMZ|Manizales|CO|5.0296|-75.4647|America/Bogota|M
+MZO|MUMZ|Manzanillo|CU|20.2881|-77.0892|America/Havana|M
+MZR|OAMS|Mazar-e Sharif|AF|36.7069|67.2097|Asia/Kabul|M
+MZT|MMMZ|Mazatlan|MX|23.1614|-106.2660|America/Mazatlan|L
+MZV|WBMU|Mulu|MY|4.0483|114.8050|Asia/Kuching|M
+NAA|YNBR|Narrabri|AU|-30.3192|149.8270|Australia/Sydney|M
+NAG|VANP|Naqpur|IN|21.0922|79.0472|Asia/Kolkata|M
+NAH|WAMH|Tahuna|ID|3.6856|125.5292|Asia/Makassar|M
+NAJ|UBBN|Nakhchivan|AZ|39.1888|45.4584|Asia/Baku|M
+NAL|URMN|Nalchik|RU|43.5129|43.6366|Europe/Moscow|M
+NAN|NFFN|Nadi|FJ|-17.7554|177.4430|Pacific/Fiji|M
+NAP|LIRN|Napoli|IT|40.8860|14.2908|Europe/Rome|L
+NAS|MYNN|Nassau|BS|25.0390|-77.4662|America/Nassau|L
+NAT|SBSG|São Gonçalo do Amarante|BR|-5.7688|-35.3663|America/Fortaleza|M
+NAW|VTSC|Narathiwat|TH|6.5199|101.7430|Asia/Bangkok|M
+NBC|UWKE|Nizhnekamsk|RU|55.5647|52.0925|Europe/Moscow|M
+NBE|DTNH|Enfidha|TN|36.0758|10.4386|Africa/Tunis|M
+NBO|HKJK|Nairobi|KE|-1.3192|36.9278|Africa/Nairobi|L
+NBS|ZYBS|Baishan|CN|42.0664|127.6067|Asia/Shanghai|M
+NBX|WABI|Nabire|ID|-3.3981|135.3972|Asia/Jayapura|M
+NCA|MBNC|North Caicos|TC|21.9175|-71.9396|America/Grand_Turk|M
+NCE|LFMN|Nice|FR|43.6584|7.2159|Europe/Paris|L
+NCL|EGNT|Newcastle|GB|55.0375|-1.6917|Europe/London|M
+NCU|UZNN|Nukus|UZ|42.4884|59.6233|Asia/Samarkand|M
+NCY|LFLP|Annecy/Meythet|FR|45.9292|6.0988|Europe/Paris|M
+NDB|GQPP|Nouadhibou|MR|20.9331|-17.0300|Africa/Nouakchott|M
+NDC|VOND|Nanded|IN|19.1811|77.3225|Asia/Kolkata|M
+NDG|ZYQQ|Qiqihar|CN|47.2396|123.9180|Asia/Shanghai|M
+NDJ|FTTJ|N'Djamena|TD|12.1337|15.0340|Africa/Ndjamena|L
+NDR|GMMW|Nador|MA|34.9888|-3.0282|Africa/Casablanca|M
+NDU|FYRU|Rundu|NA|-17.9565|19.7194|Africa/Windhoek|M
+NEC|SAZO|Necochea|AR|-38.4831|-58.8172|America/Argentina/Buenos_Aires|M
+NER|UELL|Chulman|RU|56.9139|124.9140|Asia/Yakutsk|M
+NEV|TKPN|Charlestown|KN|17.2057|-62.5899|America/St_Kitts|M
+NFG|USRN|Nefteyugansk|RU|61.1083|72.6500|Asia/Yekaterinburg|M
+NGB|ZSNB|Ningbo|CN|29.8267|121.4620|Asia/Shanghai|L
+NGE|FKKN|N'Gaoundere|CM|7.3570|13.5592|Africa/Douala|M
+NGO|RJGG|Tokoname|JP|34.8584|136.8050|Asia/Tokyo|L
+NGQ|ZUAL|Shiquanhe|CN|32.1000|80.0531|Asia/Shanghai|M
+NGS|RJFU|Nagasaki|JP|32.9169|129.9140|Asia/Tokyo|M
+NHV|NTMD|Taiohae|PF|-8.7956|-140.2290|Pacific/Marquesas|M
+NIM|DRRN|Niamey|NE|13.4815|2.1836|Africa/Niamey|L
+NJC|USNN|Nizhnevartovsk|RU|60.9493|76.4836|Asia/Yekaterinburg|M
+NJF|ORNI|Najaf|IQ|31.9897|44.4042|Asia/Baghdad|M
+NKC|GQNO|Nouakchott|MR|18.3100|-15.9697|Africa/Nouakchott|L
+NKG|ZSNJ|Nanjing|CN|31.7420|118.8620|Asia/Shanghai|L
+NKM|RJNA|Nagoya|JP|35.2550|136.9240|Asia/Tokyo|M
+NKT|LTCV|Şırnak|TR|37.3639|42.0600|Europe/Istanbul|M
+NLA|FLSK|Ndola|ZM|-12.9617|28.5167|Africa/Lusaka|M
+NLD|MMNL|Nuevo Laredo|MX|27.4439|-99.5705|America/Matamoros|M
+NLI|UHNN|Nikolayevsk-na-Amure Airport|RU|53.1550|140.6500|Asia/Vladivostok|M
+NLK|YSNF|Burnt Pine|NF|-29.0416|167.9390|Pacific/Norfolk|M
+NLU|MMSM|Reyes Acozac|MX|19.7553|-99.0164|America/Mexico_City|L
+NMF|VRDA|Maafaru|MV|5.8178|73.4685|Indian/Maldives|M
+NNG|ZGNN|Nanning|CN|22.6083|108.1720|Asia/Shanghai|L
+NNM|ULAM|Naryan Mar|RU|67.6400|53.1219|Europe/Moscow|M
+NNT|VTCN|Nan|TH|18.8079|100.7830|Asia/Bangkok|M
+NOB|MRNS|Nicoya|CR|9.9765|-85.6530|America/Costa_Rica|M
+NOC|EIKN|Charleston|IE|53.9103|-8.8185|Europe/Dublin|M
+NOJ|USRO|Noyabrsk|RU|63.1833|75.2700|Asia/Yekaterinburg|M
+NOP|LTCM|Sinop|TR|42.0158|35.0664|Europe/Istanbul|M
+NOS|FMNN|Nosy Be|MG|-13.3121|48.3148|Indian/Antananarivo|M
+NOU|NWWW|Noumea|NC|-22.0146|166.2130|Pacific/Noumea|M
+NOV|FNHU|Huambo|AO|-12.8089|15.7605|Africa/Luanda|M
+NOZ|UNWW|Novokuznetsk|RU|53.8114|86.8772|Asia/Novokuznetsk|M
+NPE|NZNR|Napier|NZ|-39.4658|176.8700|Pacific/Auckland|M
+NPL|NZNP|New Plymouth|NZ|-39.0086|174.1790|Pacific/Auckland|M
+NPO|WIOG|Nanga Pinoh|ID|-0.3490|111.7486|Asia/Pontianak|M
+NQN|SAZN|Neuquen|AR|-38.9490|-68.1557|America/Argentina/Salta|M
+NQY|EGHQ|Newquay|GB|50.4406|-4.9954|Europe/London|M
+NQZ|UACC|Astana|KZ|51.0222|71.4669|Asia/Almaty|L
+NRA|YNAR|Narrandera|AU|-34.7022|146.5120|Australia/Sydney|M
+NRK|ESSP|Norrkoping|SE|58.5863|16.2506|Europe/Stockholm|M
+NRN|EDLV|Weeze|DE|51.6024|6.1422|Europe/Berlin|M
+NRT|RJAA|Tokyo|JP|35.7647|140.3860|Asia/Tokyo|L
+NSH|OINN|Noshahr|IR|36.6633|51.4647|Asia/Tehran|M
+NSI|FKYS|Yaounde|CM|3.7226|11.5533|Africa/Douala|M
+NSK|UOOO|Norilsk|RU|69.3111|87.3322|Asia/Krasnoyarsk|M
+NSN|NZNS|Nelson|NZ|-41.2983|173.2210|Pacific/Auckland|M
+NST|VTSF|Nakhon Si Thammarat|TH|8.5396|99.9447|Asia/Bangkok|M
+NTB|ENNO|Notodden|NO|59.5657|9.2122|Europe/Oslo|M
+NTE|LFRS|Nantes|FR|47.1532|-1.6107|Europe/Paris|M
+NTG|ZSNT|Nantong|CN|32.0708|120.9760|Asia/Shanghai|M
+NTL|YWLM|Williamtown|AU|-32.7950|151.8340|Australia/Sydney|M
+NTN|YNTN|Normanton|AU|-17.6836|141.0700|Australia/Brisbane|M
+NTQ|RJNW|Wajima|JP|37.2931|136.9620|Asia/Tokyo|M
+NTX|WIDO|Ranai|ID|3.9200|108.3856|Asia/Jakarta|M
+NUE|EDDN|Nuremberg|DE|49.4987|11.0669|Europe/Berlin|L
+NUM|OENN|Neom Bay|SA|27.9238|35.2938|Asia/Riyadh|M
+NUX|USMU|Novy Urengoy|RU|66.0694|76.5203|Asia/Yekaterinburg|M
+NVA|SKNV|Neiva|CO|2.9501|-75.2940|America/Bogota|M
+NVI|UZSA|Navoi|UZ|40.1172|65.1708|Asia/Samarkand|M
+NVT|SBNF|Navegantes|BR|-26.8800|-48.6514|America/Sao_Paulo|M
+NWA|FMCI|Fomboni|KM|-12.2981|43.7664|Indian/Comoro|M
+NWI|EGSH|Norwich|GB|52.6758|1.2828|Europe/London|M
+NYA|USHN|Nyagan|RU|62.1100|65.6150|Asia/Yekaterinburg|M
+NYI|DGSN|Sunyani|GH|7.3618|-2.3288|Africa/Accra|M
+NYK|HKNY|Nanyuki|KE|-0.0624|37.0410|Africa/Nairobi|M
+NYM|USMM|Nadym|RU|65.4809|72.6989|Asia/Yekaterinburg|M
+NYO|ESKN|Stockholm / Nykoping|SE|58.7886|16.9122|Europe/Stockholm|M
+NYT|VYEL|Pyinmana|MM|19.6235|96.2010|Asia/Yangon|M
+NZC|SPZA|Nazca|PE|-14.8540|-74.9615|America/Lima|M
+NZH|ZBMZ|Manzhouli|CN|49.5667|117.3300|Asia/Shanghai|M
+NZL|ZBZL|Zalantun|CN|47.8658|122.7675|Asia/Shanghai|M
+OAJ|KOAJ|Jacksonville|US|34.8292|-77.6121|America/New_York|M
+OAK|KOAK|Oakland|US|37.7213|-122.2212|America/Los_Angeles|L
+OAX|MMOX|Oaxaca|MX|16.9999|-96.7266|America/Mexico_City|M
+OBO|RJCB|Obihiro|JP|42.7333|143.2170|Asia/Tokyo|M
+OCC|SECO|Coca|EC|-0.4629|-76.9868|America/Guayaquil|M
+OCJ|MKBS|Ocho Rios|JM|18.4042|-76.9690|America/Jamaica|M
+ODE|EKOD|Odense|DK|55.4767|10.3309|Europe/Copenhagen|M
+ODS|UKOO|Odesa|UA|46.4268|30.6765|Europe/Kyiv|M
+OER|ESNO|Ornskoldsvik|SE|63.4083|18.9900|Europe/Stockholm|M
+OGD|KOGD|Ogden|US|41.1951|-112.0122|America/Denver|M
+OGG|PHOG|Kahului|US|20.8986|-156.4305|Pacific/Honolulu|M
+OGL|SYGO|Ogle|GY|6.8063|-58.1059|America/Guyana|M
+OGN|ROYN|Yonaguni|JP|24.4669|122.9780|Asia/Tokyo|M
+OGS|KOGS|Ogdensburg|US|44.6823|-75.4633|America/New_York|M
+OGU|LTCB|Ordu|TR|40.9667|38.0800|Europe/Istanbul|M
+OGX|DAUU|Ouargla|DZ|31.9172|5.4128|Africa/Algiers|M
+OGZ|URMO|Beslan|RU|43.2051|44.6066|Europe/Moscow|M
+OHD|LWOH|Ohrid|MK|41.1800|20.7423|Europe/Skopje|M
+OHE|ZYMH|Mohe|CN|52.9128|122.4300|Asia/Shanghai|M
+OHO|UHOO|Okhotsk|RU|59.4101|143.0565|Asia/Vladivostok|M
+OIM|RJTO|Izu Ōshima|JP|34.7820|139.3600|Asia/Tokyo|M
+OIR|RJEO|Okushiri|JP|42.0717|139.4330|Asia/Tokyo|M
+OIT|RJFO|Ōita|JP|33.4794|131.7370|Asia/Tokyo|M
+OKA|ROAH|Naha|JP|26.1958|127.6460|Asia/Tokyo|L
+OKC|KOKC|Oklahoma City|US|35.3931|-97.6008|America/Chicago|M
+OKD|RJCO|Sapporo|JP|43.1161|141.3800|Asia/Tokyo|M
+OKE|RJKB|Wadomari|JP|27.4255|128.7010|Asia/Tokyo|M
+OKI|RJNO|Okinoshima|JP|36.1811|133.3250|Asia/Tokyo|M
+OKJ|RJOB|Okayama City|JP|34.7569|133.8550|Asia/Tokyo|M
+OKL|WAJO|Oksibil|ID|-4.9078|140.6281|Asia/Jayapura|M
+OKY|YBOK|Oakey|AU|-27.4114|151.7350|Australia/Brisbane|M
+OLA|ENOL|Ørland|NO|63.6989|9.6040|Europe/Oslo|M
+OLB|LIEO|Olbia|IT|40.8987|9.5176|Europe/Rome|M
+OLZ|UEMO|Olyokminsk|RU|60.3975|120.4710|Asia/Yakutsk|M
+OMA|KOMA|Omaha|US|41.3032|-95.8941|America/Chicago|M
+OMD|FYOG|Oranjemund|NA|-28.5847|16.4467|Africa/Windhoek|M
+OME|PAOM|Nome|US|64.5126|-165.4444|America/Nome|M
+OMH|OITR|Urmia|IR|37.6681|45.0687|Asia/Tehran|M
+OMO|LQMO|Mostar|BA|43.2829|17.8459|Europe/Sarajevo|M
+OMR|LROD|Oradea|RO|47.0253|21.9025|Europe/Bucharest|M
+OMS|UNOO|Omsk|RU|54.9670|73.3105|Asia/Omsk|M
+OND|FYOA|Ondangwa|NA|-17.8782|15.9526|Africa/Windhoek|M
+ONJ|RJSR|Ōdate|JP|40.1919|140.3710|Asia/Tokyo|M
+ONQ|LTAS|Zonguldak|TR|41.5064|32.0886|Europe/Istanbul|M
+ONT|KONT|Ontario|US|34.0560|-117.6012|America/Los_Angeles|L
+ONX|MPEJ|Colon|PA|9.3566|-79.8674|America/Panama|M
+OOL|YBCG|Gold Coast|AU|-28.1644|153.5050|Australia/Brisbane|M
+OOM|YCOM|Cooma|AU|-36.3006|148.9740|Australia/Sydney|M
+OPO|LPPR|Porto|PT|41.2481|-8.6814|Europe/Lisbon|L
+OPU|AYBM|Balimo|PG|-8.0500|142.9330|Pacific/Port_Moresby|M
+ORB|ESOE|Orebro|SE|59.2237|15.0380|Europe/Stockholm|M
+ORD|KORD|Chicago|US|41.9769|-87.9082|America/Chicago|L
+ORF|KORF|Norfolk|US|36.8956|-76.1989|America/New_York|M
+ORH|KORH|Worcester|US|42.2671|-71.8756|America/New_York|M
+ORK|EICK|Cork|IE|51.8413|-8.4911|Europe/Dublin|M
+ORN|DAOO|Oran|DZ|35.6239|-0.6212|Africa/Algiers|M
+ORY|LFPO|Paris|FR|48.7253|2.3594|Europe/Paris|L
+OSD|ESNZ|Ostersund|SE|63.1944|14.5003|Europe/Stockholm|M
+OSI|LDOS|Osijek|HR|45.4627|18.8102|Europe/Zagreb|M
+OSL|ENGM|Oslo|NO|60.1939|11.1004|Europe/Oslo|L
+OSR|LKMT|Ostrava|CZ|49.6963|18.1111|Europe/Prague|M
+OSS|UCFO|Osh|KG|40.6090|72.7933|Asia/Bishkek|M
+OST|EBOS|Ostend|BE|51.1156|2.5144|Europe/Brussels|M
+OSW|UWOR|Orsk|RU|51.0725|58.5956|Asia/Yekaterinburg|M
+OTH|KOTH|North Bend|US|43.4169|-124.2470|America/Los_Angeles|M
+OTP|LROP|Bucharest|RO|44.5722|26.1022|Europe/Bucharest|L
+OTR|MRCC|Corredores|CR|8.6016|-82.9686|America/Costa_Rica|M
+OTZ|PAOT|Kotzebue|US|66.8848|-162.5981|America/Nome|M
+OUA|DFFD|Ouagadougou|BF|12.3532|-1.5124|Africa/Ouagadougou|M
+OUD|GMFO|Oujda|MA|34.7872|-1.9240|Africa/Casablanca|M
+OUL|EFOU|Oulu / Oulunsalo|FI|64.9301|25.3546|Europe/Helsinki|M
+OVB|UNNT|Novosibirsk|RU|55.0126|82.6507|Asia/Novosibirsk|L
+OVD|LEAS|Ranon|ES|43.5636|-6.0346|Europe/Madrid|M
+OVS|USHS|Sovetskiy|RU|61.3266|63.6019|Asia/Yekaterinburg|M
+OWB|KOWB|Owensboro|US|37.7388|-87.1668|America/Chicago|M
+OXB|GGOV|Bissau|GW|11.8948|-15.6537|Africa/Bissau|M
+OYE|FOGO|Oyem|GA|1.5431|11.5814|Africa/Libreville|M
+OZC|RPMO|Ozamiz City|PH|8.1785|123.8420|Asia/Manila|M
+OZG|GMAZ|Zagora|MA|30.3203|-5.8667|Africa/Casablanca|M
+OZH|UKDE|Zaporizhzhia|UA|47.8670|35.3157|Europe/Kyiv|M
+OZZ|GMMZ|Ouarzazate|MA|30.9391|-6.9094|Africa/Casablanca|M
+PAB|VEBU|Bilaspur|IN|21.9942|82.1153|Asia/Kolkata|M
+PAC|MPMG|Albrook|PA|8.9733|-79.5556|America/Panama|M
+PAD|EDLP|Paderborn|DE|51.6141|8.6163|Europe/Berlin|M
+PAE|KPAE|Everett|US|47.9073|-122.2821|America/Los_Angeles|M
+PAG|RPMP|Pagadian City|PH|7.8307|123.4612|Asia/Manila|M
+PAH|KPAH|Paducah|US|37.0603|-88.7730|America/Chicago|M
+PAP|MTPP|Port-au-Prince|HT|18.5800|-72.2925|America/Port-au-Prince|L
+PAT|VEPT|Patna|IN|25.5913|85.0880|Asia/Kolkata|M
+PAV|SBUF|Paulo Afonso|BR|-9.4009|-38.2506|America/Bahia|M
+PAZ|MMPA|Poza Rica|MX|20.6027|-97.4608|America/Mexico_City|M
+PBC|MMPB|Puebla|MX|19.1581|-98.3714|America/Mexico_City|M
+PBD|VAPR|Porbandar|IN|21.6487|69.6572|Asia/Kolkata|M
+PBG|KPBG|Plattsburgh|US|44.6509|-73.4681|America/New_York|M
+PBH|VQPR|Paro|BT|27.4032|89.4246|Asia/Thimphu|M
+PBI|KPBI|West Palm Beach|US|26.6832|-80.0956|America/New_York|M
+PBM|SMJP|Zandery|SR|5.4528|-55.1878|America/Paramaribo|L
+PBO|YPBO|Paraburdoo|AU|-23.1711|117.7450|Australia/Perth|M
+PBR|MGPB|Puerto Barrios|GT|15.7309|-88.5838|America/Guatemala|M
+PBU|VYPT|Putao|MM|27.3299|97.4263|Asia/Yangon|M
+PCL|SPCL|Pucallpa|PE|-8.3779|-74.5743|America/Lima|M
+PCP|FPPR|Santo Antonio|ST|1.6629|7.4117|Africa/Sao_Tome|M
+PCR|SKPC|Puerto Carreno|CO|6.1847|-67.4932|America/Bogota|M
+PDA|SKPD|Puerto Inirida|CO|3.8535|-67.9062|America/Bogota|M
+PDG|WIEE|Ketaping/Padang|ID|-0.7883|100.2863|Asia/Jakarta|M
+PDL|LPPD|Ponta Delgada|PT|37.7412|-25.6979|Atlantic/Azores|L
+PDO|WIPQ|Talang Gudang|ID|-3.2861|103.8800|Asia/Jakarta|M
+PDS|MMPG|Piedras Negras|MX|28.6274|-100.5350|America/Matamoros|M
+PDT|KPDT|Pendleton|US|45.6951|-118.8434|America/Los_Angeles|M
+PDV|LBPD|Plovdiv|BG|42.0678|24.8508|Europe/Sofia|M
+PDX|KPDX|Portland|US|45.5887|-122.5969|America/Los_Angeles|L
+PED|LKPD|Pardubice|CZ|50.0134|15.7386|Europe/Prague|M
+PEE|USPP|Perm|RU|57.9145|56.0212|Asia/Yekaterinburg|M
+PEG|LIRZ|Perugia|IT|43.0959|12.5132|Europe/Rome|M
+PEI|SKPE|Pereira|CO|4.8127|-75.7395|America/Bogota|M
+PEK|ZBAA|Beijing|CN|40.0801|116.5850|Asia/Shanghai|L
+PEM|SPTU|Puerto Maldonado|PE|-12.6136|-69.2286|America/Lima|M
+PEN|WMKP|Penang|MY|5.2971|100.2770|Asia/Kuala_Lumpur|M
+PER|YPPH|Perth|AU|-31.9403|115.9670|Australia/Perth|L
+PES|ULPB|Petrozavodsk|RU|61.8852|34.1547|Europe/Moscow|M
+PET|SBPK|Pelotas|BR|-31.7184|-52.3277|America/Sao_Paulo|M
+PEW|OPPS|Peshawar|PK|33.9939|71.5146|Asia/Karachi|M
+PEX|UUYP|Pechora|RU|65.1211|57.1308|Europe/Moscow|M
+PEZ|UWPP|Penza|RU|53.1106|45.0211|Europe/Moscow|M
+PFB|SBPF|Passo Fundo|BR|-28.2440|-52.3266|America/Sao_Paulo|M
+PFO|LCPH|Paphos|CY|34.7180|32.4857|Asia/Nicosia|M
+PGD|KPGD|Punta Gorda|US|26.9186|-81.9909|America/New_York|M
+PGF|LFMP|Perpignan/Rivesaltes|FR|42.7404|2.8707|Europe/Paris|M
+PGH|VIPT|Pantnagar|IN|29.0334|79.4737|Asia/Kolkata|M
+PGU|OIBP|Asaluyeh|IR|27.3794|52.7375|Asia/Tehran|M
+PGZ|SSZW|Ponta Grossa|BR|-25.1847|-50.1441|America/Sao_Paulo|M
+PHB|SBPB|Parnaiba|BR|-2.8937|-41.7320|America/Fortaleza|M
+PHC|DNPO|Port Harcourt|NG|5.0155|6.9495|Africa/Lagos|M
+PHE|YPPD|Port Hedland|AU|-20.3778|118.6260|Australia/Perth|M
+PHF|KPHF|Newport News|US|37.1319|-76.4930|America/New_York|M
+PHL|KPHL|Philadelphia|US|39.8721|-75.2407|America/New_York|L
+PHS|VTPP|Phitsanulok|TH|16.7829|100.2790|Asia/Bangkok|M
+PHW|FAPH|Phalaborwa|ZA|-23.9372|31.1554|Africa/Johannesburg|M
+PHX|KPHX|Phoenix|US|33.4343|-112.0116|America/Phoenix|L
+PHY|VTPB|Phetchabun|TH|16.6760|101.1950|Asia/Bangkok|M
+PIA|KPIA|Peoria|US|40.6642|-89.6933|America/Chicago|M
+PIB|KPIB|Hattiesburg-Laurel|US|31.4671|-89.3371|America/Chicago|M
+PIE|KPIE|St Petersburg-Clearwater|US|27.9086|-82.6865|America/New_York|M
+PIF|RCSQ|Pingtung|TW|22.7002|120.4820|Asia/Taipei|M
+PIH|KPIH|Pocatello|US|42.9098|-112.5959|America/Boise|M
+PIK|EGPK|Glasgow|GB|55.5094|-4.5867|Europe/London|M
+PIR|KPIR|Pierre|US|44.3827|-100.2860|America/Chicago|M
+PIS|LFBI|Poitiers/Biard|FR|46.5877|0.3067|Europe/Paris|M
+PIT|KPIT|Pittsburgh|US|40.4914|-80.2327|America/New_York|L
+PIU|SPUR|Piura|PE|-5.2058|-80.6164|America/Lima|M
+PIX|LPPI|Pico Island|PT|38.5543|-28.4413|Atlantic/Azores|M
+PJG|OPPG|Panjgur|PK|26.9545|64.1325|Asia/Karachi|M
+PJM|MRPJ|Puerto Jimenez|CR|8.5333|-83.3000|America/Costa_Rica|M
+PKB|KPKB|Parkersburg|US|39.3450|-81.4393|America/New_York|M
+PKC|UHPP|Petropavlovsk-Kamchatsky|RU|53.1679|158.4540|Asia/Kamchatka|M
+PKE|YPKS|Parkes|AU|-33.1314|148.2390|Australia/Sydney|M
+PKR|VNPK|Pokhara|NP|28.1991|83.9786|Asia/Kathmandu|M
+PKU|WIBB|Pekanbaru|ID|0.4622|101.4453|Asia/Jakarta|M
+PKV|ULOO|Pskov|RU|57.7839|28.3956|Europe/Moscow|M
+PKW|FBSP|Selebi Phikwe|BW|-22.0583|27.8288|Africa/Gaborone|M
+PKX|ZBAD|Beijing|CN|39.5000|116.4000|Asia/Shanghai|L
+PKY|WAGG|Palangkaraya|ID|-2.2334|113.9454|Asia/Pontianak|M
+PKZ|VLPS|Pakse|LA|15.1321|105.7810|Asia/Vientiane|M
+PLJ|MZPL|Placencia|BZ|16.5372|-88.3611|America/Belize|M
+PLM|WIPP|Palembang|ID|-2.9003|104.7000|Asia/Jakarta|M
+PLN|KPLN|Pellston|US|45.5709|-84.7967|America/Detroit|M
+PLO|YPLC|Port Lincoln|AU|-34.6053|135.8800|Australia/Adelaide|M
+PLQ|EYPA|Palanga|LT|55.9732|21.0939|Europe/Vilnius|M
+PLS|MBPV|Providenciales Island|TC|21.7736|-72.2659|America/Grand_Turk|L
+PLW|WAFF|Palu|ID|-0.9186|119.9064|Asia/Makassar|M
+PLX|UASS|Semey|KZ|50.3513|80.2344|Asia/Almaty|M
+PLZ|FAPE|Port Elizabeth|ZA|-33.9849|25.6173|Africa/Johannesburg|M
+PMC|SCTE|Puerto Montt|CL|-41.4389|-73.0940|America/Santiago|M
+PMF|LIMP|Parma|IT|44.8245|10.2964|Europe/Rome|M
+PMG|SBPP|Ponta Pora|BR|-22.5496|-55.7026|America/Campo_Grande|M
+PMI|LEPA|Palma De Mallorca|ES|39.5517|2.7388|Europe/Madrid|L
+PMO|LICJ|Palermo|IT|38.1760|13.0910|Europe/Rome|L
+PMQ|SAWP|Perito Moreno|AR|-46.5379|-70.9787|America/Argentina/Rio_Gallegos|M
+PMR|NZPM|Palmerston North|NZ|-40.3206|175.6170|Pacific/Auckland|M
+PMV|SVMG|Isla Margarita|VE|10.9126|-63.9666|America/Caracas|M
+PMW|SBPJ|Palmas|BR|-10.2915|-48.3570|America/Araguaina|M
+PMY|SAVY|Puerto Madryn|AR|-42.7592|-65.1027|America/Argentina/Catamarca|M
+PMZ|MRPM|Palmar Sur|CR|8.9510|-83.4686|America/Costa_Rica|M
+PNA|LEPP|Pamplona|ES|42.7700|-1.6463|Europe/Madrid|M
+PNE|KPNE|Philadelphia|US|40.0819|-75.0106|America/New_York|M
+PNI|PTPN|Pohnpei Island|FM|6.9851|158.2098|Pacific/Pohnpei|M
+PNK|WIOO|Pontianak|ID|-0.1491|109.4032|Asia/Pontianak|M
+PNL|LICG|Pantelleria|IT|36.8165|11.9689|Europe/Rome|M
+PNP|AYGR|Popondetta|PG|-8.8045|148.3090|Pacific/Port_Moresby|M
+PNQ|VAPO|Pune|IN|18.5821|73.9197|Asia/Kolkata|M
+PNR|FCPP|Pointe Noire|CG|-4.8160|11.8866|Africa/Brazzaville|M
+PNS|KPNS|Pensacola|US|30.4734|-87.1866|America/Chicago|M
+PNT|SCNT|Puerto Natales|CL|-51.6715|-72.5284|America/Punta_Arenas|M
+PNY|VOPC|Puducherry|IN|11.9687|79.8101|Asia/Kolkata|M
+PNZ|SBPL|Petrolina|BR|-9.3624|-40.5691|America/Recife|M
+POA|SBPA|Porto Alegre|BR|-29.9944|-51.1714|America/Sao_Paulo|M
+POG|FOOG|Port Gentil|GA|-0.7117|8.7544|Africa/Libreville|M
+POL|FQPB|Pemba / Porto Amelia|MZ|-12.9918|40.5240|Africa/Maputo|M
+POM|AYPY|Port Moresby|PG|-9.4434|147.2200|Pacific/Port_Moresby|L
+POP|MDPP|Puerto Plata|DO|19.7579|-70.5700|America/Santo_Domingo|M
+POR|EFPO|Pori|FI|61.4617|21.8000|Europe/Helsinki|M
+POS|TTPP|Port of Spain|TT|10.5954|-61.3372|America/Port_of_Spain|M
+POZ|EPPO|Poznań|PL|52.4210|16.8263|Europe/Warsaw|M
+PPB|SBDN|Presidente Prudente|BR|-22.1751|-51.4246|America/Sao_Paulo|M
+PPG|NSTU|Pago Pago|AS|-14.3317|-170.7115|Pacific/Pago_Pago|M
+PPK|UACP|Petropavlosk|KZ|54.7747|69.1839|Asia/Almaty|M
+PPN|SKPP|Popayan|CO|2.4544|-76.6093|America/Bogota|M
+PPP|YBPN|Proserpine|AU|-20.4950|148.5520|Australia/Brisbane|M
+PPS|RPVP|Puerto Princesa City|PH|9.7421|118.7590|Asia/Manila|M
+PPT|NTAA|Papeete|PF|-17.5537|-149.6070|Pacific/Tahiti|L
+PQC|VVPQ|Dương Đông|VN|10.1697|103.9931|Asia/Ho_Chi_Minh|M
+PQI|KPQI|Presque Isle|US|46.6890|-68.0448|America/New_York|M
+PQQ|YPMQ|Port Macquarie|AU|-31.4358|152.8630|Australia/Sydney|M
+PRA|SAAP|Paraná|AR|-31.7948|-60.4804|America/Argentina/Cordoba|M
+PRC|KPRC|Prescott|US|34.6548|-112.4192|America/Phoenix|M
+PRG|LKPR|Prague|CZ|50.1008|14.2600|Europe/Prague|L
+PRI|FSPP|Praslin Island|SC|-4.3193|55.6914|Indian/Mahe|M
+PRM|LPPM|Portimão|PT|37.1493|-8.5840|Europe/Lisbon|M
+PRN|BKPR|Lipjan|XK|42.5728|21.0358|Europe/Belgrade|M
+PSA|LIRP|Pisa|IT|43.6839|10.3927|Europe/Rome|L
+PSC|KPSC|Pasco|US|46.2649|-119.1194|America/Los_Angeles|M
+PSE|TJPS|Ponce|US|18.0088|-66.5645|America/Puerto_Rico|M
+PSG|PAPG|Petersburg|US|56.8015|-132.9462|America/Sitka|M
+PSI|OPPI|Pasni|PK|25.2905|63.3451|Asia/Karachi|M
+PSM|KPSM|Portsmouth|US|43.0779|-70.8233|America/New_York|M
+PSO|SKPS|Pasto|CO|1.3962|-77.2915|America/Bogota|M
+PSP|KPSP|Palm Springs|US|33.8297|-116.5067|America/Los_Angeles|M
+PSR|LIBP|Pescara|IT|42.4317|14.1811|Europe/Rome|M
+PSS|SARP|Posadas|AR|-27.3858|-55.9707|America/Argentina/Cordoba|M
+PSU|WIOP|Putussibau|ID|0.8383|112.9356|Asia/Pontianak|M
+PSY|SFAL|Stanley|FK|-51.6857|-57.7776|Atlantic/Stanley|M
+PSZ|SLPS|Puerto Suarez|BO|-18.9753|-57.8206|America/La_Paz|M
+PTG|FAPP|Potgietersrus|ZA|-23.8453|29.4586|Africa/Johannesburg|M
+PTJ|YPOD|Portland|AU|-38.3181|141.4710|Australia/Melbourne|M
+PTP|TFFR|Pointe-a-Pitre Le Raizet|GP|16.2653|-61.5318|America/Guadeloupe|L
+PTY|MPTO|Tocumen|PA|9.0714|-79.3835|America/Panama|L
+PUB|KPUB|Pueblo|US|38.2899|-104.4980|America/Denver|M
+PUD|SAWD|Puerto Deseado|AR|-47.7353|-65.9041|America/Argentina/Rio_Gallegos|M
+PUF|LFBP|Pau/Pyrenees (Uzein)|FR|43.3800|-0.4186|Europe/Paris|M
+PUG|YPAG|Port Augusta|AU|-32.5069|137.7170|Australia/Adelaide|M
+PUJ|MDPC|Punta Cana|DO|18.5674|-68.3634|America/Santo_Domingo|L
+PUQ|SCCI|Punta Arenas|CL|-53.0026|-70.8546|America/Punta_Arenas|M
+PUS|RKPK|Busan|KR|35.1795|128.9380|Asia/Seoul|L
+PUU|SKAS|Puerto Asis|CO|0.5052|-76.5008|America/Bogota|M
+PUW|KPUW|Pullman/Moscow|US|46.7417|-117.1116|America/Los_Angeles|M
+PUY|LDPL|Pula|HR|44.8935|13.9222|Europe/Zagreb|M
+PUZ|MNPC|Puerto Cabezas|NI|14.0472|-83.3867|America/Managua|M
+PVA|SKPV|Providencia|CO|13.3569|-81.3583|America/Bogota|M
+PVD|KPVD|Providence|US|41.7223|-71.4277|America/New_York|L
+PVG|ZSPD|Shanghai|CN|31.1434|121.8050|Asia/Shanghai|L
+PVH|SBPV|Porto Velho|BR|-8.7093|-63.9023|America/Porto_Velho|M
+PVK|LGPZ|Preveza/Lefkada|GR|38.9255|20.7653|Europe/Athens|M
+PVR|MMPR|Puerto Vallarta|MX|20.6801|-105.2540|America/Mexico_City|L
+PVU|KPVU|Provo|US|40.2192|-111.7234|America/Denver|M
+PWM|KPWM|Portland|US|43.6456|-70.3086|America/New_York|L
+PWQ|UASP|Pavlodar|KZ|52.1950|77.0739|Asia/Almaty|M
+PXM|MMPS|Puerto Escondido|MX|15.8769|-97.0891|America/Mexico_City|M
+PXO|LPPS|Porto Santo|PT|33.0734|-16.3500|Atlantic/Madeira|M
+PXR|VTUJ|Surin|TH|14.8683|103.4980|Asia/Bangkok|M
+PXU|VVPK|Pleiku|VN|14.0044|108.0197|Asia/Ho_Chi_Minh|M
+PYH|SVPA|Puerto Ayacucho|VE|5.6200|-67.6061|America/Caracas|M
+PYJ|UERP|Yakutia|RU|66.4004|112.0300|Asia/Yakutsk|M
+PYK|OIIP|Karaj|IR|35.7761|50.8267|Asia/Tehran|M
+PZB|FAPM|Pietermaritzburg|ZA|-29.6490|30.3987|Africa/Johannesburg|M
+PZH|OPZB|Fort Sandeman|PK|31.3584|69.4636|Asia/Karachi|M
+PZI|ZUZH|Panzhihua|CN|26.5391|101.7981|Asia/Shanghai|M
+PZO|SVPR|Puerto Ordaz-Ciudad Guayana|VE|8.2885|-62.7604|America/Caracas|M
+PZU|HSPN|Port Sudan|SD|19.4336|37.2341|Africa/Khartoum|M
+QBC|CYBD|Bella Coola|CA|52.3875|-126.5960|America/Vancouver|M
+QOW|DNIM|Owerri|NG|5.4272|7.2062|Africa/Lagos|M
+QRO|MMQT|Queretaro|MX|20.6173|-100.1860|America/Mexico_City|M
+QRW|DNSU|Warri|NG|5.5980|5.8188|Africa/Lagos|M
+QSF|DAAS|Setif|DZ|36.1781|5.3245|Africa/Algiers|M
+QSZ|ZWSC|Shache|CN|38.2454|77.0561|Asia/Shanghai|M
+QUO|DNAI|Uyo|NG|4.8722|8.0937|Africa/Lagos|M
+RAB|AYTK|Tokua|PG|-4.3405|152.3800|Pacific/Port_Moresby|M
+RAE|OERR|Arar|SA|30.9066|41.1382|Asia/Riyadh|M
+RAH|OERF|Rafha|SA|29.6264|43.4906|Asia/Riyadh|M
+RAI|GVNP|Praia|CV|14.9245|-23.4935|Atlantic/Cape_Verde|M
+RAK|GMMX|Marrakech|MA|31.6069|-8.0363|Africa/Casablanca|M
+RAO|SBRP|Ribeirao Preto|BR|-21.1364|-47.7767|America/Sao_Paulo|M
+RAP|KRAP|Rapid City|US|44.0453|-103.0574|America/Denver|M
+RAR|NCRG|Avarua|CK|-21.2027|-159.8060|Pacific/Rarotonga|M
+RAS|OIGG|Rasht|IR|37.3233|49.6178|Asia/Tehran|M
+RAZ|OPRT|Rawalakot|PK|33.8497|73.7981|Asia/Karachi|M
+RBA|GMME|Rabat|MA|34.0515|-6.7515|Africa/Casablanca|M
+RBR|SBRB|Rio Branco|BR|-9.8689|-67.8981|America/Rio_Branco|M
+RCB|FARB|Richards Bay|ZA|-28.7410|32.0921|Africa/Johannesburg|M
+RCH|SKRH|Riohacha|CO|11.5262|-72.9260|America/Bogota|M
+RDD|KRDD|Redding|US|40.5090|-122.2934|America/Los_Angeles|M
+RDG|KRDG|Reading|US|40.3785|-75.9652|America/New_York|M
+RDM|KRDM|Redmond|US|44.2541|-121.1500|America/Los_Angeles|M
+RDO|EPRA|Radom|PL|51.3888|21.2117|Europe/Warsaw|M
+RDP|VEDG|Durgapur|IN|23.6244|87.2425|Asia/Kolkata|M
+RDU|KRDU|Raleigh/Durham|US|35.8776|-78.7875|America/New_York|L
+RDZ|LFCR|Rodez/Marcillac|FR|44.4079|2.4827|Europe/Paris|M
+REC|SBRF|Recife|BR|-8.1265|-34.9236|America/Recife|M
+REG|LICR|Reggio Calabria|IT|38.0712|15.6516|Europe/Rome|M
+REL|SAVT|Rawson|AR|-43.2105|-65.2703|America/Argentina/Catamarca|M
+REN|UWOO|Orenburg|RU|51.7958|55.4567|Asia/Yekaterinburg|M
+RES|SARE|Resistencia|AR|-27.4500|-59.0561|America/Argentina/Cordoba|M
+REU|LERS|Reus|ES|41.1474|1.1672|Europe/Madrid|M
+REX|MMRX|Reynosa|MX|26.0089|-98.2285|America/Matamoros|M
+RFD|KRFD|Chicago/Rockford|US|42.1954|-89.0972|America/Chicago|M
+RFP|NTTR|Uturoa|PF|-16.7229|-151.4660|Pacific/Tahiti|M
+RGA|SAWE|Rio Grande|AR|-53.7777|-67.7494|America/Argentina/Ushuaia|M
+RGI|NTTG|Avatoru|PF|-14.9543|-147.6610|Pacific/Tahiti|M
+RGL|SAWG|Rio Gallegos|AR|-51.6089|-69.3126|America/Argentina/Rio_Gallegos|M
+RGN|VYYY|Yangon|MM|16.9073|96.1332|Asia/Yangon|L
+RGO|ZKHM|Chongjin|KP|41.4281|129.6470|Asia/Pyongyang|M
+RGS|LEBG|Burgos|ES|42.3576|-3.6208|Europe/Madrid|M
+RHD|SANH|Rio Hondo|AR|-27.4737|-64.9055|America/Argentina/Cordoba|M
+RHI|KRHI|Rhinelander|US|45.6309|-89.4666|America/Chicago|M
+RHO|LGRP|Rodes Island|GR|36.4054|28.0862|Europe/Athens|M
+RIA|SBSM|Santa Maria|BR|-29.7114|-53.6882|America/Sao_Paulo|M
+RIC|KRIC|Richmond|US|37.5052|-77.3197|America/New_York|L
+RIS|RJER|Rishiri|JP|45.2420|141.1860|Asia/Tokyo|M
+RIW|KRIW|Riverton|US|43.0642|-108.4598|America/Denver|M
+RIX|EVRA|Riga|LV|56.9236|23.9711|Europe/Riga|L
+RIY|OYRN|Riyan|YE|14.6626|49.3750|Asia/Aden|M
+RJA|VORY|Rajahmundry|IN|17.1104|81.8182|Asia/Kolkata|M
+RJH|VGRJ|Rajshahi|BD|24.4372|88.6165|Asia/Dhaka|M
+RJK|LDRI|Rijeka|HR|45.2169|14.5703|Europe/Zagreb|M
+RJN|OIKR|Rafsanjan|IR|30.2977|56.0511|Asia/Tehran|M
+RKS|KRKS|Rock Springs|US|41.5942|-109.0652|America/Denver|M
+RKT|OMRK|Ras Al Khaimah|AE|25.6135|55.9388|Asia/Dubai|M
+RKV|BIRK|Reykjavik|IS|64.1300|-21.9406|Atlantic/Reykjavik|M
+RLG|ETNL|Rostock|DE|53.9182|12.2783|Europe/Berlin|M
+RLK|ZBYZ|Bayannur|CN|40.9264|107.7389|Asia/Shanghai|M
+RMA|YROM|Roma|AU|-26.5450|148.7750|Australia/Brisbane|M
+RMF|HEMA|Marsa Alam|EG|25.5571|34.5837|Africa/Cairo|M
+RMI|LIPR|Rimini|IT|44.0203|12.6117|Europe/Rome|M
+RML|VCCC|Colombo|LK|6.8220|79.8862|Asia/Colombo|M
+RMQ|RCMQ|Taichung City|TW|24.2647|120.6210|Asia/Taipei|M
+RMU|LEMI|Corvera|ES|37.8030|-1.1250|Europe/Madrid|M
+RNB|ESDF|Ronneby|SE|56.2667|15.2650|Europe/Stockholm|M
+RNJ|RORY|Yoron|JP|27.0440|128.4020|Asia/Tokyo|M
+RNN|EKRN|Ronne|DK|55.0633|14.7596|Europe/Copenhagen|M
+RNO|KRNO|Reno|US|39.4991|-119.7681|America/Los_Angeles|L
+RNS|LFRN|Rennes/Saint-Jacques|FR|48.0695|-1.7348|Europe/Paris|M
+ROA|KROA|Roanoke|US|37.3255|-79.9754|America/New_York|M
+ROB|GLRB|Monrovia|LR|6.2338|-10.3623|Africa/Monrovia|L
+ROC|KROC|Rochester|US|43.1191|-77.6719|America/New_York|M
+ROI|VTUV|Roi Et|TH|16.1168|103.7740|Asia/Bangkok|M
+ROK|YBRK|Rockhampton|AU|-23.3819|150.4750|Australia/Brisbane|M
+ROO|SWRD|Rondonopolis|BR|-16.5860|-54.7248|America/Cuiaba|M
+ROP|PGRO|Rota Island|MP|14.1743|145.2411|Pacific/Saipan|M
+ROR|PTRO|Babelthuap Island|PW|7.3673|134.5443|Pacific/Palau|M
+ROS|SAAR|Rosario|AR|-32.9036|-60.7850|America/Argentina/Cordoba|M
+ROT|NZRO|Rotorua|NZ|-38.1092|176.3170|Pacific/Auckland|M
+ROV|URRP|Rostov-on-Don|RU|47.5008|39.9336|Europe/Moscow|L
+ROW|KROW|Roswell|US|33.2999|-104.5294|America/Denver|M
+RQA|ZWRQ|Ruoqiang|CN|38.9747|88.0083|Asia/Shanghai|M
+RRG|FIMR|Port Mathurin|MU|-19.7577|63.3610|Indian/Mauritius|M
+RRS|ENRO|Røros|NO|62.5784|11.3423|Europe/Oslo|M
+RSA|SAZR|Santa Rosa|AR|-36.5883|-64.2757|America/Argentina/Salta|M
+RST|KRST|Rochester|US|43.9083|-92.5000|America/Chicago|M
+RSU|RKJY|Yeosu|KR|34.8423|127.6170|Asia/Seoul|M
+RSW|KRSW|Fort Myers|US|26.5362|-81.7552|America/New_York|L
+RTB|MHRO|Roatan Island|HN|16.3168|-86.5230|America/Tegucigalpa|M
+RTM|EHRD|Rotterdam|NL|51.9569|4.4372|Europe/Amsterdam|M
+RUA|HUAR|Arua|UG|3.0500|30.9170|Africa/Kampala|M
+RUH|OERK|Riyadh|SA|24.9576|46.6988|Asia/Riyadh|L
+RUN|FMEE|St Denis|RE|-20.8871|55.5103|Indian/Reunion|L
+RUR|NTAR|Moerai|PF|-22.4341|-151.3610|Pacific/Tahiti|M
+RUT|KRUT|Rutland|US|43.5297|-72.9496|America/New_York|M
+RVK|ENRM|Rørvik|NO|64.8383|11.1461|Europe/Oslo|M
+RVN|EFRO|Rovaniemi|FI|66.5648|25.8304|Europe/Helsinki|M
+RWN|UKLR|Rivne|UA|50.6071|26.1416|Europe/Kyiv|M
+RXS|RPVR|Roxas City|PH|11.5977|122.7520|Asia/Manila|M
+RYB|UUBK|Rybinsk|RU|58.1042|38.9294|Europe/Moscow|M
+RYK|OPRK|Rahim Yar Khan|PK|28.3839|70.2796|Asia/Karachi|M
+RZA|SAWU|Santa Cruz|AR|-50.0165|-68.5792|America/Argentina/Rio_Gallegos|M
+RZE|EPRZ|Rzeszow|PL|50.1100|22.0190|Europe/Warsaw|M
+RZR|OINR|Ramsar|IR|36.9099|50.6796|Asia/Tehran|M
+RZV|LTFO|Rize|TR|41.1692|40.8289|Europe/Istanbul|M
+SAF|KSAF|Santa Fe|US|35.6171|-106.0894|America/Denver|M
+SAG|VASD|Shirdi|IN|19.6908|74.3717|Asia/Kolkata|M
+SAH|OYSN|Sana'a|YE|15.4763|44.2197|Asia/Aden|M
+SAL|MSLP|Santa Clara|SV|13.4409|-89.0557|America/El_Salvador|L
+SAN|KSAN|San Diego|US|32.7336|-117.1897|America/Los_Angeles|L
+SAP|MHLM|La Mesa|HN|15.4526|-87.9236|America/Tegucigalpa|M
+SAQ|MYAN|Andros Island|BS|25.0538|-78.0490|America/Nassau|M
+SAT|KSAT|San Antonio|US|29.5340|-98.4691|America/Chicago|L
+SAV|KSAV|Savannah|US|32.1276|-81.2021|America/New_York|L
+SAW|LTFJ|Istanbul|TR|40.8986|29.3092|Europe/Istanbul|L
+SBA|KSBA|Santa Barbara|US|34.4262|-119.8415|America/Los_Angeles|M
+SBD|KSBD|San Bernardino|US|34.0954|-117.2349|America/Los_Angeles|M
+SBH|TFFJ|Gustavia|BL|17.9044|-62.8436|America/St_Barthelemy|M
+SBN|KSBN|South Bend|US|41.7082|-86.3173|America/Indiana/Indianapolis|M
+SBP|KSBP|San Luis Obispo|US|35.2373|-120.6426|America/Los_Angeles|M
+SBT|USDA|Sabetta|RU|71.2150|72.0380|Asia/Yekaterinburg|M
+SBW|WBGS|Sibu|MY|2.2616|111.9850|Asia/Kuching|M
+SBY|KSBY|Salisbury|US|38.3396|-75.5081|America/New_York|M
+SBZ|LRSB|Sibiu|RO|45.7856|24.0913|Europe/Bucharest|M
+SCC|PASC|Deadhorse|US|70.1948|-148.4652|America/Anchorage|M
+SCE|KUNV|State College|US|40.8500|-77.8476|America/New_York|M
+SCK|KSCK|Stockton|US|37.8944|-121.2387|America/Los_Angeles|M
+SCL|SCEL|Santiago|CL|-33.3930|-70.7858|America/Santiago|L
+SCN|EDDR|Saarbrucken|DE|49.2146|7.1095|Europe/Berlin|M
+SCO|UATE|Aktau|KZ|43.8601|51.0920|Asia/Aqtau|M
+SCQ|LEST|Santiago de Compostela|ES|42.8963|-8.4151|Europe/Madrid|L
+SCR|ESKS|Rörbäcksnäs|SE|61.1647|12.8338|Europe/Stockholm|M
+SCT|OYSQ|Socotra Islands|YE|12.6307|53.9058|Asia/Aden|M
+SCU|MUCU|Santiago|CU|19.9698|-75.8354|America/Havana|M
+SCV|LRSV|Suceava|RO|47.6875|26.3541|Europe/Bucharest|M
+SCW|UUYY|Syktyvkar|RU|61.6470|50.8451|Europe/Moscow|M
+SDD|FNUB|Lubango|AO|-14.9247|13.5750|Africa/Luanda|M
+SDE|SANE|Santiago del Estero|AR|-27.7656|-64.3100|America/Argentina/Cordoba|M
+SDF|KSDF|Louisville|US|38.1741|-85.7365|America/Kentucky/Louisville|L
+SDG|OICS|Sanandaj|IR|35.2459|47.0092|Asia/Tehran|M
+SDJ|RJSS|Sendai|JP|38.1397|140.9170|Asia/Tokyo|L
+SDK|WBKS|Sandakan|MY|5.9009|118.0590|Asia/Kuching|M
+SDL|ESNN|Sundsvall/ Harnosand|SE|62.5281|17.4439|Europe/Stockholm|M
+SDQ|MDSD|Santo Domingo|DO|18.4297|-69.6689|America/Santo_Domingo|L
+SDR|LEXJ|Santander|ES|43.4271|-3.8200|Europe/Madrid|M
+SDS|RJSD|Sado|JP|38.0602|138.4140|Asia/Tokyo|M
+SDT|OPSS|Saidu Sharif|PK|34.8136|72.3528|Asia/Karachi|M
+SDU|SBRJ|Rio De Janeiro|BR|-22.9105|-43.1631|America/Sao_Paulo|M
+SEA|KSEA|Seattle|US|47.4499|-122.3118|America/Los_Angeles|L
+SEB|HLLS|Sabha|LY|26.9870|14.4725|Africa/Tripoli|M
+SEN|EGMC|Southend|GB|51.5714|0.6956|Europe/London|M
+SEZ|FSIA|Mahe Island|SC|-4.6743|55.5218|Indian/Mahe|L
+SFA|DTTX|Sfax|TN|34.7180|10.6910|Africa/Tunis|M
+SFB|KSFB|Orlando|US|28.7772|-81.2349|America/New_York|L
+SFE|RPUS|San Fernando|PH|16.5956|120.3030|Asia/Manila|M
+SFG|TFFG|Grand Case|MF|18.0999|-63.0472|America/Marigot|M
+SFJ|BGSF|Kangerlussuaq|GL|67.0122|-50.7116|America/Nuuk|M
+SFN|SAAV|Santa Fe|AR|-31.7117|-60.8117|America/Argentina/Cordoba|M
+SFO|KSFO|San Francisco|US|37.6188|-122.3754|America/Los_Angeles|L
+SFS|RPLB|Olongapo City|PH|14.7944|120.2710|Asia/Manila|M
+SFT|ESNS|Skelleftea|SE|64.6248|21.0769|Europe/Stockholm|M
+SGC|USRR|Surgut|RU|61.3437|73.4018|Asia/Yekaterinburg|M
+SGD|EKSB|Sonderborg|DK|54.9644|9.7917|Europe/Copenhagen|M
+SGF|KSGF|Springfield|US|37.2457|-93.3886|America/Chicago|M
+SGN|VVTS|Hồ Chí Minh City|VN|10.8206|106.6608|Asia/Ho_Chi_Minh|L
+SGU|KSGU|St George|US|37.0364|-113.5103|America/Denver|M
+SHA|ZSSS|Shanghai|CN|31.1979|121.3360|Asia/Shanghai|L
+SHB|RJCN|Nakashibetsu|JP|43.5775|144.9600|Asia/Tokyo|M
+SHD|KSHD|Staunton/Waynesboro/Harrisonburg|US|38.2638|-78.8964|America/New_York|M
+SHE|ZYTX|Shenyang|CN|41.6398|123.4830|Asia/Shanghai|L
+SHJ|OMSJ|Sharjah|AE|25.3286|55.5172|Asia/Dubai|L
+SHL|VEBI|Shillong|IN|25.7036|91.9787|Asia/Kolkata|M
+SHM|RJBD|Shirahama|JP|33.6622|135.3640|Asia/Tokyo|M
+SHO|FDSK|Manzini|SZ|-26.3569|31.7172|Africa/Mbabane|L
+SHR|KSHR|Sheridan|US|44.7692|-106.9803|America/Denver|M
+SHS|ZHSS|Shashi|CN|30.3244|112.2810|Asia/Shanghai|M
+SHV|KSHV|Shreveport|US|32.4465|-93.8260|America/Chicago|M
+SHW|OESH|Sharurah|SA|17.4669|47.1214|Asia/Riyadh|M
+SID|GVAC|Espargos|CV|16.7414|-22.9494|Atlantic/Cape_Verde|L
+SIG|TJIG|San Juan|US|18.4568|-66.0985|America/Puerto_Rico|M
+SIN|WSSS|Singapore|SG|1.3502|103.9940|Asia/Singapore|L
+SIP|UKFF|Simferopol|UA|45.0522|33.9751|Europe/Simferopol|M
+SIT|PASI|Sitka|US|57.0468|-135.3611|America/Sitka|M
+SJC|KSJC|San Jose|US|37.3630|-121.9286|America/Los_Angeles|L
+SJD|MMSD|San Jose del Cabo|MX|23.1518|-109.7210|America/Mazatlan|L
+SJE|SKSJ|San Jose Del Guaviare|CO|2.5797|-72.6394|America/Bogota|M
+SJI|RPUH|San Jose|PH|12.3615|121.0470|Asia/Manila|M
+SJJ|LQSA|Sarajevo|BA|43.8246|18.3315|Europe/Sarajevo|M
+SJK|SBSJ|Sao Jose Dos Campos|BR|-23.2292|-45.8615|America/Sao_Paulo|M
+SJL|SBUA|Sao Gabriel Da Cachoeira|BR|-0.1484|-66.9855|America/Manaus|M
+SJO|MROC|San Jose|CR|9.9939|-84.2088|America/Costa_Rica|M
+SJP|SBSR|Sao Jose Do Rio Preto|BR|-20.8166|-49.4065|America/Sao_Paulo|M
+SJT|KSJT|San Angelo|US|31.3577|-100.4963|America/Chicago|M
+SJU|TJSJ|San Juan|US|18.4394|-66.0021|America/Puerto_Rico|L
+SJW|ZBSJ|Shijiazhuang|CN|38.2807|114.6970|Asia/Shanghai|M
+SJY|EFSI|Seinajoki / Ilmajoki|FI|62.6921|22.8323|Europe/Helsinki|M
+SJZ|LPSJ|Velas|PT|38.6655|-28.1758|Atlantic/Azores|M
+SKB|TKPK|Basseterre|KN|17.3112|-62.7187|America/St_Kitts|M
+SKD|UZSS|Samarkand|UZ|39.7005|66.9838|Asia/Samarkand|M
+SKG|LGTS|Thessaloniki|GR|40.5197|22.9709|Europe/Athens|L
+SKN|ENSK|Hadsel|NO|68.5788|15.0334|Europe/Oslo|M
+SKO|DNSO|Sokoto|NG|12.9158|5.2070|Africa/Lagos|M
+SKP|LWSK|Skopje|MK|41.9616|21.6214|Europe/Skopje|L
+SKT|OPST|Sialkot|PK|32.5356|74.3639|Asia/Karachi|M
+SKX|UWPS|Saransk|RU|54.1251|45.2123|Europe/Moscow|M
+SKZ|OPSK|Mirpur Khas|PK|27.7220|68.7917|Asia/Karachi|M
+SLA|SASA|Salta|AR|-24.8560|-65.4862|America/Argentina/Salta|M
+SLC|KSLC|Salt Lake City|US|40.7884|-111.9778|America/Denver|L
+SLD|LZSL|Sliac|SK|48.6378|19.1341|Europe/Bratislava|M
+SLK|KSLK|Saranac Lake|US|44.3853|-74.2062|America/New_York|M
+SLL|OOSA|Salalah|OM|17.0387|54.0913|Asia/Muscat|M
+SLM|LESA|Salamanca|ES|40.9521|-5.5020|Europe/Madrid|M
+SLN|KSLN|Salina|US|38.7906|-97.6522|America/Chicago|M
+SLP|MMSP|San Luis Potosi|MX|22.2543|-100.9310|America/Mexico_City|M
+SLU|TLPC|Castries|LC|14.0202|-60.9929|America/St_Lucia|M
+SLW|MMIO|Saltillo|MX|25.5495|-100.9290|America/Monterrey|M
+SLY|USDD|Salekhard|RU|66.5908|66.6110|Asia/Yekaterinburg|M
+SLZ|SBSL|Sao Luis|BR|-2.5854|-44.2341|America/Fortaleza|M
+SMA|LPAZ|Vila do Porto|PT|36.9714|-25.1706|Atlantic/Azores|M
+SMF|KSMF|Sacramento|US|38.6954|-121.5908|America/Los_Angeles|L
+SMI|LGSM|Samos Island|GR|37.6900|26.9117|Europe/Athens|M
+SML|MYLS|Stella Maris|BS|23.5823|-75.2686|America/Nassau|M
+SMR|SKSM|Santa Marta|CO|11.1196|-74.2306|America/Bogota|M
+SMS|FMMS|Ambodifototra|MG|-17.0939|49.8158|Indian/Antananarivo|M
+SMW|GMMA|Smara|EH|26.7318|-11.6847|Africa/El_Aaiun|M
+SMX|KSMX|Santa Maria|US|34.8999|-120.4581|America/Los_Angeles|M
+SNA|KSNA|Santa Ana|US|33.6757|-117.8682|America/Los_Angeles|L
+SNB|YSNB|Milikapiti|AU|-11.4228|130.6540|Australia/Darwin|M
+SNE|GVSN|Preguica|CV|16.5884|-24.2847|Atlantic/Cape_Verde|M
+SNN|EINN|Shannon|IE|52.7020|-8.9248|Europe/Dublin|L
+SNO|VTUI|Sakon Nakhon|TH|17.1951|104.1190|Asia/Bangkok|M
+SNP|PASN|St Paul Island|US|57.1663|-170.2226|America/Nome|M
+SNW|VYTD|Thandwe|MM|18.4607|94.3001|Asia/Yangon|M
+SOB|LHSM|Sarmellek|HU|46.6864|17.1591|Europe/Budapest|M
+SOC|WAHQ|Surakarta|ID|-7.5158|110.7582|Asia/Jakarta|M
+SOF|LBSF|Sofia|BG|42.6967|23.4114|Europe/Sofia|L
+SOJ|ENSR|Sørkjosen|NO|69.7868|20.9594|Europe/Oslo|M
+SOM|SVST|San Tome|VE|8.9451|-64.1511|America/Caracas|M
+SON|NVSS|Luganville|VU|-15.5050|167.2200|Pacific/Efate|M
+SOQ|WASS|Sorong|ID|-0.8914|131.2869|Asia/Jayapura|M
+SOU|EGHI|Southampton|GB|50.9503|-1.3568|Europe/London|M
+SPC|GCLA|Sta Cruz de la Palma|ES|28.6265|-17.7556|Atlantic/Canary|M
+SPD|VGSD|Saidpur|BD|25.7592|88.9089|Asia/Dhaka|M
+SPI|KSPI|Springfield|US|39.8446|-89.6776|America/Chicago|M
+SPN|PGSN|Saipan Island|MP|15.1202|145.7300|Pacific/Saipan|M
+SPP|FNME|Menongue|AO|-14.6576|17.7198|Africa/Luanda|M
+SPS|KSPS|Wichita Falls|US|33.9888|-98.4919|America/Chicago|M
+SPU|LDSP|Split|HR|43.5389|16.2980|Europe/Zagreb|M
+SPX|HESX|Giza|EG|30.1147|30.8933|Africa/Cairo|M
+SQD|ZSSR|Shangrao|CN|28.3797|117.9642|Asia/Shanghai|M
+SQJ|ZSSM|Sanming|CN|26.4281|117.8450|Asia/Shanghai|M
+SQO|ESUD|Storuman|SE|64.9609|17.6966|Europe/Stockholm|M
+SRE|SLAL|Yamparáez (Sucre)|BO|-19.2387|-65.1480|America/La_Paz|M
+SRG|WAHS|Semarang|ID|-6.9710|110.3735|Asia/Jakarta|M
+SRP|ENSO|Leirvik|NO|59.7919|5.3408|Europe/Oslo|M
+SRQ|KSRQ|Sarasota/Bradenton|US|27.3954|-82.5544|America/New_York|M
+SRT|HUSO|Soroti|UG|1.7277|33.6228|Africa/Kampala|M
+SRX|HLGD|Sirt|LY|31.0635|16.5950|Africa/Tripoli|M
+SRY|OINZ|Sari|IR|36.6358|53.1936|Asia/Tehran|M
+SRZ|SLET|Santa Cruz|BO|-17.8116|-63.1715|America/La_Paz|M
+SSA|SBSV|Salvador|BR|-12.9086|-38.3229|America/Bahia|L
+SSG|FGSL|Malabo|GQ|3.7553|8.7087|Africa/Malabo|M
+SSH|HESH|Sharm el-Sheikh|EG|27.9773|34.3950|Africa/Cairo|L
+SSJ|ENST|Alstahaug|NO|65.9568|12.4689|Europe/Oslo|M
+SST|SAZL|Santa Teresita|AR|-36.5423|-56.7218|America/Argentina/Buenos_Aires|M
+SSY|FNBC|Mbanza Congo|AO|-6.2699|14.2470|Africa/Luanda|M
+STC|KSTC|St Cloud|US|45.5462|-94.0594|America/Chicago|M
+STD|SVSO|Santo Domingo|VE|7.5654|-72.0351|America/Caracas|M
+STG|PAPB|St George|US|56.5774|-169.6637|America/Nome|M
+STI|MDST|Santiago|DO|19.4061|-70.6047|America/Santo_Domingo|M
+STL|KSTL|St Louis|US|38.7487|-90.3700|America/Chicago|L
+STM|SBSN|Santarem|BR|-2.4247|-54.7858|America/Santarem|M
+STN|EGSS|London|GB|51.8850|0.2350|Europe/London|L
+STR|EDDS|Stuttgart|DE|48.6899|9.2220|Europe/Berlin|L
+STS|KSTS|Santa Rosa|US|38.5097|-122.8129|America/Los_Angeles|M
+STT|TIST|Charlotte Amalie|US|18.3373|-64.9733|America/St_Thomas|M
+STV|VASU|Surat|IN|21.1141|72.7418|Asia/Kolkata|M
+STW|URMT|Stavropol|RU|45.1092|42.1128|Europe/Moscow|M
+STX|TISX|Christiansted|US|17.7015|-64.8020|America/St_Thomas|M
+SUB|WARR|Surabaya|ID|-7.3775|112.7943|Asia/Jakarta|L
+SUF|LICA|Lamezia Terme|IT|38.9054|16.2423|Europe/Rome|M
+SUG|RPMS|Surigao City|PH|9.7558|125.4810|Asia/Manila|M
+SUI|UGSS|Sukhumi|GE|42.8582|41.1281|Asia/Tbilisi|M
+SUJ|LRSM|Satu Mare|RO|47.7033|22.8857|Europe/Bucharest|M
+SUN|KSUN|Hailey|US|43.5038|-114.2956|America/Boise|M
+SUV|NFNA|Nausori|FJ|-18.0433|178.5590|Pacific/Fiji|M
+SUX|KSUX|Sioux City|US|42.4013|-96.3844|America/Chicago|M
+SVB|FMNS|Sambava|MG|-14.2786|50.1747|Indian/Antananarivo|M
+SVD|TVSA|Argyle|VC|13.1600|-61.1487|America/St_Vincent|M
+SVG|ENZV|Stavanger|NO|58.8767|5.6378|Europe/Oslo|L
+SVI|SKSV|San Vicente Del Caguan|CO|2.1522|-74.7663|America/Bogota|M
+SVJ|ENSH|Svolvær|NO|68.2433|14.6692|Europe/Oslo|M
+SVL|EFSA|Savonlinna|FI|61.9431|28.9451|Europe/Helsinki|M
+SVO|UUEE|Moscow|RU|55.9726|37.4146|Europe/Moscow|L
+SVQ|LEZL|Sevilla|ES|37.4180|-5.8931|Europe/Madrid|M
+SVX|USSS|Yekaterinburg|RU|56.7431|60.8027|Asia/Yekaterinburg|L
+SVZ|SVSA|San Antonio del Táchira|VE|7.8408|-72.4397|America/Caracas|M
+SWA|ZGOW|Jieyang|CN|23.5533|116.5017|Asia/Shanghai|M
+SWF|KSWF|New York|US|41.5041|-74.1048|America/New_York|M
+SXB|LFST|Strasbourg|FR|48.5383|7.6282|Europe/Paris|M
+SXM|TNCM|Saint Martin|SX|18.0410|-63.1089|America/Lower_Princes|L
+SXR|VISR|Srinagar|IN|33.9871|74.7742|Asia/Kolkata|M
+SYD|YSSY|Sydney|AU|-33.9461|151.1770|Australia/Sydney|L
+SYO|RJSY|Shōnai|JP|38.8122|139.7870|Asia/Tokyo|M
+SYQ|MRPV|San Jose|CR|9.9571|-84.1398|America/Costa_Rica|M
+SYR|KSYR|Syracuse|US|43.1112|-76.1063|America/New_York|L
+SYS|UERS|Saskylakh|RU|71.9279|114.0800|Asia/Yakutsk|M
+SYW|OPSN|Sehwan Sharif|PK|26.4731|67.7172|Asia/Karachi|M
+SYX|ZJSY|Sanya|CN|18.3029|109.4120|Asia/Shanghai|L
+SYY|EGPO|Stornoway|GB|58.2156|-6.3311|Europe/London|M
+SYZ|OISS|Shiraz|IR|29.5392|52.5898|Asia/Tehran|L
+SZA|FNSO|Soyo|AO|-6.1411|12.3718|Africa/Luanda|M
+SZB|WMSA|Subang|MY|3.1306|101.5490|Asia/Kuala_Lumpur|M
+SZF|LTFH|Samsun|TR|41.2545|36.5671|Europe/Istanbul|M
+SZG|LOWS|Salzburg|AT|47.7933|13.0043|Europe/Vienna|M
+SZX|ZGSZ|Shenzhen|CN|22.6393|113.8110|Asia/Shanghai|L
+SZY|EPSY|Szymany|PL|53.4819|20.9378|Europe/Warsaw|M
+SZZ|EPSC|Goleniow|PL|53.5847|14.9022|Europe/Warsaw|M
+TAB|TTCP|Scarborough|TT|11.1497|-60.8322|America/Port_of_Spain|M
+TAC|RPVA|Tacloban City|PH|11.2276|125.0280|Asia/Manila|M
+TAE|RKTN|Daegu|KR|35.8941|128.6590|Asia/Seoul|M
+TAG|RPSP|Panglao|PH|9.5719|123.7695|Asia/Manila|M
+TAH|NVVW|Tanna|VU|-19.4551|169.2240|Pacific/Efate|M
+TAI|OYTZ|Ta'izz|YE|13.6860|44.1391|Asia/Aden|M
+TAK|RJOT|Takamatsu|JP|34.2142|134.0160|Asia/Tokyo|M
+TAM|MMTM|Tampico|MX|22.2964|-97.8659|America/Monterrey|M
+TAO|ZSQD|Qingdao|CN|36.3650|120.0983|Asia/Shanghai|L
+TAP|MMTP|Tapachula|MX|14.7943|-92.3700|America/Mexico_City|M
+TAS|UZTT|Tashkent|UZ|41.2579|69.2812|Asia/Tashkent|L
+TAT|LZTT|Poprad|SK|49.0736|20.2411|Europe/Bratislava|M
+TAY|EETU|Tartu|EE|58.3075|26.6904|Europe/Tallinn|M
+TAZ|UTAT|Dashoguz|TM|41.7611|59.8267|Asia/Ashgabat|M
+TBB|VVTH|Tuy Hòa|VN|13.0422|109.3303|Asia/Ho_Chi_Minh|M
+TBH|RPVU|Romblon|PH|12.3110|122.0850|Asia/Manila|M
+TBI|MYCB|Cat Island|BS|24.3153|-75.4523|America/Nassau|M
+TBJ|DTKA|Tabarka|TN|36.9800|8.8769|Africa/Tunis|M
+TBN|KTBN|Fort Leonard Wood|US|37.7416|-92.1407|America/Chicago|M
+TBP|SPME|Tumbes|PE|-3.5525|-80.3814|America/Lima|M
+TBS|UGTB|Tbilisi|GE|41.6692|44.9547|Asia/Tbilisi|L
+TBT|SBTT|Tabatinga|BR|-4.2557|-69.9358|America/Manaus|M
+TBU|NFTF|Nuku'alofa|TO|-21.2412|-175.1500|Pacific/Tongatapu|M
+TBZ|OITT|Tabriz|IR|38.1339|46.2350|Asia/Tehran|M
+TCA|YTNK|Tennant Creek|AU|-19.6344|134.1830|Australia/Darwin|M
+TCB|MYAT|Treasure Cay|BS|26.7453|-77.3913|America/Nassau|M
+TCO|SKCO|Tumaco|CO|1.8144|-78.7492|America/Bogota|M
+TCP|HETB|Taba|EG|29.5878|34.7781|Africa/Cairo|M
+TCQ|SPTN|Tacna|PE|-18.0533|-70.2758|America/Lima|M
+TCZ|ZUTC|Tengchong|CN|24.9381|98.4858|Asia/Shanghai|M
+TDG|RPMW|Tandag|PH|9.0721|126.1710|Asia/Manila|M
+TDX|VTBO|Trat|TH|12.2746|102.3190|Asia/Bangkok|M
+TEE|DABS|Tebessi|DZ|35.4316|8.1207|Africa/Algiers|M
+TEN|ZUTR|Tongren|CN|27.8833|109.3089|Asia/Shanghai|M
+TEQ|LTBU|Corlu|TR|41.1382|27.9191|Europe/Istanbul|M
+TER|LPLA|Lajes|PT|38.7618|-27.0908|Atlantic/Azores|M
+TET|FQTT|Tete|MZ|-16.1048|33.6402|Africa/Maputo|M
+TEZ|VETZ|Tezpur|IN|26.7091|92.7847|Asia/Kolkata|M
+TFF|SBTF|Tefe|BR|-3.3829|-64.7241|America/Manaus|M
+TFN|GCXO|Tenerife Island|ES|28.4827|-16.3415|Atlantic/Canary|M
+TFS|GCTS|Tenerife Island|ES|28.0445|-16.5725|Atlantic/Canary|L
+TFU|ZUTF|Tianfu|CN|30.2900|104.4433|Asia/Shanghai|L
+TGD|LYPG|Podgorica|ME|42.3594|19.2519|Europe/Podgorica|L
+TGG|WMKN|Kuala Terengganu|MY|5.3826|103.1030|Asia/Kuala_Lumpur|M
+TGJ|NWWA|Tiga|NC|-21.0961|167.8040|Pacific/Noumea|M
+TGK|URRT|Taganrog|RU|47.2000|38.8500|Europe/Moscow|M
+TGM|LRTM|Targu Mures|RO|46.4677|24.4125|Europe/Bucharest|M
+TGO|ZBTL|Tongliao|CN|43.5567|122.2000|Asia/Shanghai|M
+TGR|DAUK|Touggourt|DZ|33.0678|6.0887|Africa/Algiers|M
+TGT|HTTG|Tanga|TZ|-5.0924|39.0712|Africa/Dar_es_Salaam|M
+TGU|MHTG|Tegucigalpa|HN|14.0609|-87.2172|America/Tegucigalpa|M
+TGZ|MMTG|Tuxtla Gutierrez|MX|16.5636|-93.0225|America/Mexico_City|M
+THE|SBTE|Teresina|BR|-5.0599|-42.8235|America/Fortaleza|M
+THL|VYTL|Tachileik|MM|20.4838|99.9354|Asia/Yangon|M
+THN|ESGT|Trollhattan|SE|58.3181|12.3450|Europe/Stockholm|M
+THQ|ZLTS|Tianshui|CN|34.5594|105.8600|Asia/Shanghai|M
+THR|OIII|Tehran|IR|35.6892|51.3134|Asia/Tehran|L
+THS|VTPO|Sukhothai|TH|17.2380|99.8182|Asia/Bangkok|M
+THU|BGTL|Thule|GL|76.5312|-68.7032|America/Thule|M
+TIA|LATI|Tirana|AL|41.4147|19.7206|Europe/Tirane|L
+TIF|OETF|Taif|SA|21.4834|40.5443|Asia/Riyadh|M
+TIH|NTGC|Tikehau Airport|PF|-15.1196|-148.2310|Pacific/Tahiti|M
+TIJ|MMTJ|Tijuana|MX|32.5411|-116.9700|America/Tijuana|L
+TIM|WAYY|Timika|ID|-4.5275|136.8900|Asia/Jayapura|M
+TIN|DAOF|Tindouf|DZ|27.7004|-8.1671|Africa/Algiers|M
+TIU|NZTU|Timaru|NZ|-44.3028|171.2250|Pacific/Auckland|M
+TIV|LYTV|Tivat|ME|42.4047|18.7233|Europe/Podgorica|M
+TJA|SLTJ|Tarija|BO|-21.5557|-64.7013|America/La_Paz|M
+TJG|WAON|Tanta-Tabalong|ID|-2.2128|115.4425|Asia/Makassar|M
+TJK|LTAW|Tokat|TR|40.3074|36.3674|Europe/Istanbul|M
+TJM|USTR|Tyumen|RU|57.1896|65.3243|Asia/Yekaterinburg|M
+TJU|UTDK|Kulyab|TJ|37.9881|69.8050|Asia/Dushanbe|M
+TKD|DGTK|Sekondi-Takoradi|GH|4.8961|-1.7748|Africa/Accra|M
+TKG|WILL|Bandar Lampung|ID|-5.2406|105.1756|Asia/Jakarta|M
+TKK|PTKK|Weno Island|FM|7.4619|151.8430|Pacific/Chuuk|M
+TKN|RJKN|Tokunoshima|JP|27.8364|128.8810|Asia/Tokyo|M
+TKP|NTGT|Takapoto Airport|PF|-14.7095|-145.2460|Pacific/Tahiti|M
+TKS|RJOS|Tokushima|JP|34.1328|134.6070|Asia/Tokyo|M
+TKU|EFTU|Turku|FI|60.5141|22.2628|Europe/Helsinki|M
+TKX|NTKR|Takaroa|PF|-14.4558|-145.0250|Pacific/Tahiti|M
+TLC|MMTO|Toluca|MX|19.3371|-99.5660|America/Mexico_City|L
+TLE|FMST|Toliary|MG|-23.3834|43.7285|Indian/Antananarivo|M
+TLH|KTLH|Tallahassee|US|30.3968|-84.3509|America/New_York|M
+TLL|EETN|Tallinn|EE|59.4133|24.8328|Europe/Tallinn|L
+TLM|DAON|Tlemcen|DZ|35.0167|-1.4500|Africa/Algiers|M
+TLN|LFTH|Toulon/Hyeres/Le Palyvestre|FR|43.0973|6.1460|Europe/Paris|M
+TLQ|ZWTP|Turpan|CN|43.0306|89.1006|Asia/Shanghai|M
+TLS|LFBO|Toulouse/Blagnac|FR|43.6291|1.3638|Europe/Paris|L
+TLV|LLBG|Tel Aviv|IL|32.0114|34.8867|Asia/Jerusalem|L
+TME|SKTM|Tame|CO|6.4511|-71.7603|America/Bogota|M
+TMH|WAKT|Tanah Merah|ID|-6.0961|140.3000|Asia/Jayapura|M
+TMJ|UZST|Termez|UZ|37.2867|67.3100|Asia/Samarkand|M
+TML|DGLE|Tamale|GH|9.5572|-0.8632|Africa/Accra|M
+TMM|FMMT|Toamasina|MG|-18.1095|49.3925|Indian/Antananarivo|M
+TMP|EFTP|Tampere / Pirkkala|FI|61.4141|23.6044|Europe/Helsinki|M
+TMR|DAAT|Tamanrasset|DZ|22.8115|5.4511|Africa/Algiers|M
+TMS|FPST|Sao Tome|ST|0.3782|6.7122|Africa/Sao_Tome|M
+TMT|SBTB|Oriximina|BR|-1.4896|-56.3968|America/Santarem|M
+TMW|YSTW|Tamworth|AU|-31.0839|150.8470|Australia/Sydney|M
+TMX|DAUT|Timimoun|DZ|29.2371|0.2760|Africa/Algiers|M
+TNA|ZSJN|Jinan|CN|36.8572|117.2160|Asia/Shanghai|L
+TND|MUTD|Trinidad|CU|21.7883|-79.9972|America/Havana|M
+TNE|RJFG|Nakatane|JP|30.6051|130.9910|Asia/Tokyo|M
+TNG|GMTT|Tangier|MA|35.7269|-5.9169|Africa/Casablanca|M
+TNH|ZYTN|Tonghua|CN|42.2539|125.7033|Asia/Shanghai|M
+TNN|RCNN|Tainan City|TW|22.9504|120.2060|Asia/Taipei|M
+TNR|FMMI|Antananarivo|MG|-18.7969|47.4788|Indian/Antananarivo|L
+TOD|WMBT|Pulau Tioman|MY|2.8182|104.1600|Asia/Kuala_Lumpur|M
+TOE|DTTZ|Tozeur|TN|33.9397|8.1106|Africa/Tunis|M
+TOF|UNTT|Tomsk|RU|56.3803|85.2083|Asia/Tomsk|M
+TOL|KTOL|Toledo|US|41.5868|-83.8078|America/New_York|M
+TOM|GATB|Timbuktu|ML|16.7305|-3.0076|Africa/Bamako|M
+TOS|ENTC|Tromsø|NO|69.6833|18.9189|Europe/Oslo|L
+TOU|NWWU|Touho|NC|-20.7900|165.2590|Pacific/Noumea|M
+TOY|RJNT|Toyama|JP|36.6483|137.1880|Asia/Tokyo|M
+TPA|KTPA|Tampa|US|27.9755|-82.5332|America/New_York|L
+TPE|RCTP|Taipei|TW|25.0777|121.2330|Asia/Taipei|L
+TPJ|VNTJ|Taplejung|NP|27.3508|87.6958|Asia/Kathmandu|M
+TPP|SPST|Tarapoto|PE|-6.5087|-76.3732|America/Lima|M
+TPQ|MMEP|Tepic|MX|21.4195|-104.8430|America/Mazatlan|M
+TPS|LICT|Trapani|IT|37.9114|12.4880|Europe/Rome|M
+TRA|RORT|Tarama|JP|24.6539|124.6750|Asia/Tokyo|M
+TRC|MMTC|Torreon|MX|25.5683|-103.4110|America/Monterrey|M
+TRD|ENVA|Trondheim|NO|63.4578|10.9240|Europe/Oslo|L
+TRE|EGPU|Balemartine|GB|56.4992|-6.8692|Europe/London|M
+TRF|ENTO|Torp|NO|59.1867|10.2586|Europe/Oslo|M
+TRG|NZTG|Tauranga|NZ|-37.6719|176.1960|Pacific/Auckland|M
+TRI|KTRI|Bristol/Johnson/Kingsport|US|36.4752|-82.4074|America/New_York|M
+TRK|WAQQ|Tarakan|ID|3.3269|117.5672|Asia/Makassar|M
+TRN|LIMF|Torino|IT|45.2008|7.6496|Europe/Rome|L
+TRO|YTRE|Taree|AU|-31.8886|152.5140|Australia/Sydney|M
+TRR|VCCT|Trincomalee|LK|8.5385|81.1819|Asia/Colombo|M
+TRS|LIPQ|Trieste|IT|45.8275|13.4722|Europe/Rome|M
+TRT|WAFB|Tanah Toraja|ID|-3.1856|119.9172|Asia/Makassar|M
+TRU|SPRU|Trujillo|PE|-8.0814|-79.1088|America/Lima|M
+TRV|VOTV|Trivandrum|IN|8.4821|76.9201|Asia/Kolkata|L
+TRW|NGTA|Tarawa|KI|1.3816|173.1470|Pacific/Tarawa|M
+TRZ|VOTR|Tiruchirappally|IN|10.7654|78.7097|Asia/Kolkata|M
+TSA|RCSS|Taipei City|TW|25.0694|121.5520|Asia/Taipei|M
+TSF|LIPH|Treviso|IT|45.6484|12.1944|Europe/Rome|M
+TSJ|RJDT|Tsushima|JP|34.2849|129.3310|Asia/Tokyo|M
+TSN|ZBTJ|Tianjin|CN|39.1244|117.3460|Asia/Shanghai|L
+TSR|LRTR|Timisoara|RO|45.8099|21.3379|Europe/Bucharest|M
+TST|VTST|Trang|TH|7.5087|99.6166|Asia/Bangkok|M
+TSV|YBTL|Townsville|AU|-19.2525|146.7650|Australia/Brisbane|M
+TTA|GMAT|Tan Tan|MA|28.4482|-11.1613|Africa/Casablanca|M
+TTE|WAEE|Sango|ID|0.8311|127.3803|Asia/Jayapura|M
+TTJ|RJOR|Tottori|JP|35.5301|134.1670|Asia/Tokyo|M
+TTN|KTTN|Trenton|US|40.2767|-74.8135|America/New_York|M
+TTQ|MRAO|Roxana|CR|10.5690|-83.5148|America/Costa_Rica|M
+TTT|RCFN|Taitung City|TW|22.7550|121.1020|Asia/Taipei|M
+TTU|GMTN|Tetouan|MA|35.5943|-5.3200|Africa/Casablanca|M
+TUA|SETU|Tulcan|EC|0.8095|-77.7081|America/Guayaquil|M
+TUB|NTAT|Tubuai Airport|PF|-23.3654|-149.5240|Pacific/Tahiti|M
+TUC|SANT|San Miguel de Tucuman|AR|-26.8409|-65.1049|America/Argentina/Tucuman|M
+TUD|GOTT|Tambacounda|SN|13.7368|-13.6531|Africa/Dakar|M
+TUF|LFOT|Tours/Val de Loire (Loire Valley)|FR|47.4322|0.7276|Europe/Paris|M
+TUG|RPUT|Tuguegarao City|PH|17.6434|121.7331|Asia/Manila|M
+TUI|OETR|Turaif|SA|31.6927|38.7312|Asia/Riyadh|M
+TUK|OPTU|Turbat|PK|25.9864|63.0302|Asia/Karachi|M
+TUL|KTUL|Tulsa|US|36.1984|-95.8881|America/Chicago|L
+TUN|DTTA|Tunis|TN|36.8510|10.2272|Africa/Tunis|L
+TUO|NZAP|Taupo|NZ|-38.7397|176.0840|Pacific/Auckland|M
+TUP|KTUP|Tupelo|US|34.2690|-88.7699|America/Chicago|M
+TUR|SBTU|Tucurui|BR|-3.7860|-49.7203|America/Belem|M
+TUS|KTUS|Tucson|US|32.1171|-110.9415|America/Phoenix|M
+TUU|OETB|Tabuk|SA|28.3654|36.6189|Asia/Riyadh|M
+TVC|KTVC|Traverse City|US|44.7416|-85.5819|America/Detroit|M
+TVF|KTVF|Thief River Falls|US|48.0657|-96.1850|America/Chicago|M
+TVY|VYDW|Dawei|MM|14.1039|98.2036|Asia/Yangon|M
+TWF|KTWF|Twin Falls|US|42.4818|-114.4877|America/Boise|M
+TWT|RPMN|Bongao|PH|5.0470|119.7430|Asia/Manila|M
+TWU|WBKW|Tawau|MY|4.3202|118.1280|Asia/Kuching|M
+TXE|WITK|Takengon|ID|4.7233|96.8481|Asia/Jakarta|M
+TXK|KTXK|Texarkana|US|33.4537|-93.9910|America/Chicago|M
+TXN|ZSTX|Huangshan|CN|29.7333|118.2560|Asia/Shanghai|M
+TYF|ESST|Torsby|SE|60.1576|12.9913|Europe/Stockholm|M
+TYL|SPYL|Talara|PE|-4.5766|-81.2541|America/Lima|M
+TYN|ZBYN|Taiyuan|CN|37.7469|112.6280|Asia/Shanghai|L
+TYR|KTYR|Tyler|US|32.3535|-95.4030|America/Chicago|M
+TYS|KTYS|Knoxville|US|35.8111|-83.9941|America/New_York|M
+TZL|LQTZ|Tuzla|BA|44.4587|18.7248|Europe/Sarajevo|M
+TZX|LTCG|Trabzon|TR|40.9951|39.7897|Europe/Istanbul|M
+UAK|BGBW|Narsarsuaq|GL|61.1605|-45.4260|America/Nuuk|M
+UAQ|SANU|San Juan|AR|-31.5715|-68.4182|America/Argentina/San_Juan|M
+UBA|SBUR|Uberaba|BR|-19.7647|-47.9661|America/Sao_Paulo|M
+UBJ|RJDC|Ube|JP|33.9300|131.2790|Asia/Tokyo|M
+UBN|ZMCK|Ulaanbaatar|MN|47.6467|106.8200|Asia/Ulaanbaatar|L
+UBP|VTUU|Ubon Ratchathani|TH|15.2513|104.8700|Asia/Bangkok|M
+UCB|ZBUC|Ulanqab|CN|41.1297|113.1081|Asia/Shanghai|M
+UCT|UUYH|Ukhta|RU|63.5669|53.8047|Europe/Moscow|M
+UDI|SBUL|Uberlandia|BR|-18.8836|-48.2253|America/Sao_Paulo|M
+UDJ|UKLU|Uzhhorod|UA|48.6343|22.2634|Europe/Kyiv|M
+UDR|VAUD|Udaipur|IN|24.6177|73.8961|Asia/Kolkata|M
+UEL|FQQL|Quelimane|MZ|-17.8555|36.8691|Africa/Maputo|M
+UEO|ROKJ|Kumejima|JP|26.3635|126.7140|Asia/Tokyo|M
+UET|OPQT|Quetta|PK|30.2514|66.9378|Asia/Karachi|M
+UFA|UWUU|Ufa|RU|54.5575|55.8744|Asia/Yekaterinburg|L
+UGA|ZMBN|Bulgan|MN|48.8550|103.4760|Asia/Ulaanbaatar|M
+UGC|UZNU|Urgench|UZ|41.5843|60.6417|Asia/Samarkand|M
+UGU|WAYB|Bilogai|ID|-3.7397|137.0308|Asia/Jayapura|M
+UIB|SKUI|Quibdo|CO|5.6908|-76.6412|America/Bogota|M
+UIH|VVPC|Quy Nhơn|VN|13.9492|109.0461|Asia/Ho_Chi_Minh|M
+UIN|KUIN|Quincy|US|39.9423|-91.1924|America/Chicago|M
+UIO|SEQM|Quito|EC|-0.1292|-78.3575|America/Guayaquil|L
+UIP|LFRQ|Quimper/Pluguffan|FR|47.9750|-4.1678|Europe/Paris|M
+UKB|RJBE|Kobe|JP|34.6328|135.2240|Asia/Tokyo|M
+UKK|UASK|Ust Kamenogorsk|KZ|50.0366|82.4942|Asia/Almaty|M
+UKX|UITT|Ust-Kut|RU|56.8567|105.7300|Asia/Irkutsk|M
+ULA|SAWJ|San Julian|AR|-49.3068|-67.8026|America/Argentina/Rio_Gallegos|M
+ULH|OEAO|AlUla|SA|26.4831|38.1186|Asia/Riyadh|M
+ULK|UERL|Lensk|RU|60.7206|114.8260|Asia/Yakutsk|M
+ULN|ZMUB|Ulan Bator|MN|47.8431|106.7670|Asia/Ulaanbaatar|M
+ULP|YQLP|Quilpie|AU|-26.6122|144.2530|Australia/Brisbane|M
+ULU|HUGU|Gulu|UG|2.8056|32.2718|Africa/Kampala|M
+ULV|UWLL|Ulyanovsk|RU|54.2683|48.2267|Europe/Ulyanovsk|M
+ULY|UWLW|Ulyanovsk|RU|54.4010|48.8027|Europe/Ulyanovsk|M
+UME|ESNU|Umea|SE|63.7918|20.2828|Europe/Stockholm|M
+UNI|TVSU|Union Island|VC|12.6001|-61.4119|America/St_Vincent|M
+UNN|VTSR|Ranong|TH|9.7776|98.5855|Asia/Bangkok|M
+UPB|MUPB|Havana|CU|23.0328|-82.5794|America/Havana|M
+UPG|WAAA|Ujung Pandang|ID|-5.0608|119.5544|Asia/Makassar|L
+UPN|MMPN|Uruapan|MX|19.3967|-102.0390|America/Mexico_City|M
+URA|UARR|Uralsk|KZ|51.1508|51.5431|Asia/Oral|M
+URC|ZWWW|Urumqi|CN|43.9071|87.4742|Asia/Shanghai|L
+URE|EEKE|Kuressaare|EE|58.2299|22.5095|Europe/Tallinn|M
+URG|SBUG|Uruguaiana|BR|-29.7822|-57.0382|America/Sao_Paulo|M
+URJ|USHU|Uray|RU|60.1033|64.8267|Asia/Yekaterinburg|M
+URO|LFOP|Rouen/Vallee de Seine|FR|49.3842|1.1748|Europe/Paris|M
+URS|UUOK|Kursk|RU|51.7506|36.2956|Europe/Moscow|M
+URT|VTSB|Surat Thani|TH|9.1326|99.1356|Asia/Bangkok|M
+URY|OEGT|Gurayat|SA|31.4119|37.2795|Asia/Riyadh|M
+USA|KJQF|Concord|US|35.3878|-80.7091|America/New_York|M
+USH|SAWH|Ushuahia|AR|-54.8433|-68.2958|America/Argentina/Ushuaia|M
+USK|UUYS|Usinsk|RU|66.0047|57.3672|Europe/Moscow|M
+USM|VTSM|Na Thon (Ko Samui Island)|TH|9.5478|100.0620|Asia/Bangkok|M
+USN|RKPU|Ulsan|KR|35.5935|129.3520|Asia/Seoul|M
+USR|UEMT|Ust-Nera|RU|64.5500|143.1150|Asia/Ust-Nera|M
+UST|KSGJ|St Augustine|US|29.9593|-81.3397|America/New_York|M
+USU|RPVV|Coron|PH|12.1215|120.1000|Asia/Manila|M
+UTH|VTUD|Udon Thani|TH|17.3864|102.7880|Asia/Bangkok|M
+UTN|FAUP|Upington|ZA|-28.3991|21.2602|Africa/Johannesburg|M
+UTP|VTBU|Rayong|TH|12.6799|101.0050|Asia/Bangkok|M
+UTT|FAUT|Mthatha|ZA|-31.5479|28.6743|Africa/Johannesburg|M
+UUA|UWKB|Bugulma|RU|54.6400|52.8017|Europe/Moscow|M
+UUD|UIUU|Ulan Ude|RU|51.8078|107.4380|Asia/Irkutsk|M
+UUS|UHSS|Yuzhno-Sakhalinsk|RU|46.8887|142.7180|Asia/Sakhalin|M
+UVE|NWWV|Ouvea|NC|-20.6406|166.5730|Pacific/Noumea|M
+UVF|TLPL|Vieux Fort|LC|13.7332|-60.9526|America/St_Lucia|L
+UYL|HSNN|Nyala|SD|12.0535|24.9562|Africa/Khartoum|M
+VAA|EFVA|Vaasa|FI|63.0507|21.7622|Europe/Helsinki|M
+VAI|AYVN|Vanimo|PG|-2.6972|141.3020|Pacific/Port_Moresby|M
+VAM|VRMV|Maamigili|MV|3.4706|72.8344|Indian/Maldives|M
+VAN|LTCI|Van|TR|38.4682|43.3323|Europe/Istanbul|M
+VAR|LBWN|Varna|BG|43.2321|27.8251|Europe/Sofia|L
+VAV|NFTV|Vava'u Island|TO|-18.5853|-173.9620|Pacific/Tongatapu|M
+VAW|ENSS|Vardø|NO|70.3554|31.0449|Europe/Oslo|M
+VBS|LIPO|Brescia|IT|45.4289|10.3306|Europe/Rome|M
+VBY|ESSV|Visby|SE|57.6628|18.3462|Europe/Stockholm|M
+VCA|VVCT|Cần Thơ|VN|10.0839|105.7100|Asia/Ho_Chi_Minh|M
+VCE|LIPZ|Venezia|IT|45.5053|12.3519|Europe/Rome|L
+VCP|SBKP|Campinas|BR|-23.0074|-47.1345|America/Sao_Paulo|M
+VCS|VVCS|Côn Đảo|VN|8.7331|106.6297|Asia/Ho_Chi_Minh|M
+VCT|KVCT|Victoria|US|28.8542|-96.9187|America/Chicago|M
+VDC|SBVC|Vitória da Conquista|BR|-14.9078|-40.9147|America/Bahia|M
+VDE|GCHI|El Hierro Island|ES|27.8148|-17.8871|Atlantic/Canary|M
+VDH|VVDH|Đồng Hới|VN|17.5153|106.5908|Asia/Ho_Chi_Minh|M
+VDM|SAVV|Viedma / Carmen de Patagones|AR|-40.8692|-63.0004|America/Argentina/Salta|M
+VDO|VVVD|Hạ Long|VN|21.1181|107.4142|Asia/Ho_Chi_Minh|M
+VDS|ENVD|Vadsø|NO|70.0653|29.8447|Europe/Oslo|M
+VEL|KVEL|Vernal|US|40.4361|-109.5114|America/Denver|M
+VER|MMVR|Veracruz|MX|19.1459|-96.1873|America/Mexico_City|M
+VFA|FVFA|Victoria Falls|ZW|-18.0959|25.8390|Africa/Harare|M
+VGA|VOBZ|Vijayawada|IN|16.5304|80.7968|Asia/Kolkata|M
+VGO|LEVX|Vigo|ES|42.2318|-8.6268|Europe/Madrid|M
+VHM|ESNV|Vilhelmina|SE|64.5791|16.8336|Europe/Stockholm|M
+VIE|LOWW|Vienna|AT|48.1103|16.5697|Europe/Vienna|L
+VIG|SVVG|El Vigia|VE|8.6241|-71.6727|America/Caracas|M
+VII|VVVH|Vinh|VN|18.7300|105.6717|Asia/Ho_Chi_Minh|M
+VIL|GMMH|Dakhla|EH|23.7183|-15.9320|Africa/El_Aaiun|M
+VIT|LEVT|Alava|ES|42.8828|-2.7245|Europe/Madrid|M
+VIX|SBVT|Vitoria|BR|-20.2581|-40.2864|America/Sao_Paulo|M
+VKG|VVRG|Rạch Giá|VN|9.9586|105.1342|Asia/Ho_Chi_Minh|M
+VKO|UUWW|Moscow|RU|55.5915|37.2615|Europe/Moscow|L
+VKT|UUYW|Vorkuta|RU|67.4886|63.9931|Europe/Moscow|M
+VLC|LEVC|Valencia|ES|39.4893|-0.4816|Europe/Madrid|M
+VLD|KVLD|Valdosta|US|30.7815|-83.2760|America/New_York|M
+VLI|NVVV|Port Vila|VU|-17.6993|168.3200|Pacific/Efate|L
+VLL|LEVD|Valladolid|ES|41.7061|-4.8519|Europe/Madrid|M
+VLN|SVVA|Valencia|VE|10.1497|-67.9284|America/Caracas|M
+VLV|SVVL|Valera|VE|9.3405|-70.5841|America/Caracas|M
+VMU|AYBA|Baimuru|PG|-7.4969|144.8199|Pacific/Port_Moresby|M
+VNO|EYVI|Vilnius|LT|54.6341|25.2858|Europe/Vilnius|L
+VNS|VEBN|Varanasi|IN|25.4512|82.8587|Asia/Kolkata|M
+VNT|EVVA|Ventspils|LV|57.3578|21.5442|Europe/Riga|M
+VNX|FQVL|Vilanculo|MZ|-22.0184|35.3133|Africa/Maputo|M
+VOG|URWW|Volgograd|RU|48.7825|44.3455|Europe/Volgograd|M
+VOH|FMNV|Vohimarina|MG|-13.3758|50.0028|Indian/Antananarivo|M
+VOL|LGBL|Nea Anchialos|GR|39.2196|22.7943|Europe/Athens|M
+VOZ|UUOO|Voronezh|RU|51.8142|39.2296|Europe/Moscow|M
+VPE|FNGI|Ngiva|AO|-17.0435|15.6838|Africa/Luanda|M
+VPS|KVPS|Valparaiso/Destin-Ft Walton Beach|US|30.4832|-86.5260|America/Chicago|M
+VPY|FQCH|Chimoio|MZ|-19.1513|33.4290|Africa/Maputo|M
+VRA|MUVR|Varadero|CU|23.0344|-81.4353|America/Havana|L
+VRC|RPUV|Virac|PH|13.5764|124.2060|Asia/Manila|M
+VRK|EFVR|Varkaus / Joroinen|FI|62.1711|27.8686|Europe/Helsinki|M
+VRL|LPVR|Vila Real|PT|41.2743|-7.7205|Europe/Lisbon|M
+VRN|LIPX|Verona|IT|45.3957|10.8885|Europe/Rome|L
+VSA|MMVA|Villahermosa|MX|17.9970|-92.8174|America/Mexico_City|M
+VSE|LPVZ|Viseu|PT|40.7255|-7.8890|Europe/Lisbon|M
+VST|ESOW|Stockholm / Vasteras|SE|59.5894|16.6336|Europe/Stockholm|M
+VTE|VLVT|Vientiane|LA|17.9883|102.5630|Asia/Vientiane|M
+VTU|MUVT|Las Tunas|CU|20.9876|-76.9358|America/Havana|M
+VTZ|VOVI|Vizianagaram|IN|17.9739|83.5056|Asia/Kolkata|M
+VUP|SKVP|Valledupar|CO|10.4350|-73.2495|America/Bogota|M
+VVC|SKVV|Villavicencio|CO|4.1679|-73.6138|America/Bogota|M
+VVI|SLVR|Santa Cruz|BO|-17.6448|-63.1354|America/La_Paz|L
+VVO|UHWW|Vladivostok|RU|43.3990|132.1480|Asia/Vladivostok|L
+VVZ|DAAP|Illizi|DZ|26.7235|8.6227|Africa/Algiers|M
+VXC|FQLC|Lichinga|MZ|-13.2740|35.2663|Africa/Maputo|M
+VXE|GVSV|Sao Pedro|CV|16.8332|-25.0553|Atlantic/Cape_Verde|M
+VXO|ESMX|Vaxjo|SE|56.9291|14.7280|Europe/Stockholm|M
+VYI|UENW|Vilyuisk|RU|63.7567|121.6933|Asia/Yakutsk|M
+WAE|OEWD|Wadi al-Dawasir|SA|20.5043|45.1996|Asia/Riyadh|M
+WAG|NZWU|Wanganui|NZ|-39.9622|175.0250|Pacific/Auckland|M
+WAI|FMNW|Antsohihy|MG|-14.8988|47.9939|Indian/Antananarivo|M
+WAT|EIWF|Waterford|IE|52.1872|-7.0870|Europe/Dublin|M
+WAW|EPWA|Warsaw|PL|52.1657|20.9671|Europe/Warsaw|L
+WBM|AYWD|Wapenamanda|PG|-5.6433|143.8950|Pacific/Port_Moresby|M
+WDH|FYWH|Windhoek|NA|-22.4799|17.4709|Africa/Windhoek|L
+WDS|ZHSY|Shiyan|CN|32.5917|110.9078|Asia/Shanghai|M
+WEF|ZSWF|Weifang|CN|36.6467|119.1190|Asia/Shanghai|M
+WEH|ZSWH|Weihai|CN|37.1871|122.2290|Asia/Shanghai|M
+WEI|YBWP|Weipa|AU|-12.6786|141.9250|Australia/Brisbane|M
+WFI|FMSF|Fianarantsoa|MG|-21.4416|47.1117|Indian/Antananarivo|M
+WGA|YSWG|Wagga Wagga|AU|-35.1653|147.4660|Australia/Sydney|M
+WHK|NZWK|Whakatane|NZ|-37.9206|176.9140|Pacific/Auckland|M
+WIC|EGPC|Wick|GB|58.4589|-3.0931|Europe/London|M
+WIL|HKNW|Nairobi|KE|-1.3217|36.8148|Africa/Nairobi|M
+WIN|YWTN|Winton|AU|-22.3636|143.0860|Australia/Brisbane|M
+WJR|HKWJ|Wajir|KE|1.7332|40.0916|Africa/Nairobi|M
+WJU|RKNW|Wonju|KR|37.4381|127.9600|Asia/Seoul|M
+WKA|NZWF|Luggate|NZ|-44.7222|169.2460|Pacific/Auckland|M
+WKJ|RJCW|Wakkanai|JP|45.4042|141.8010|Asia/Tokyo|M
+WKK|K5A8|Aleknagik|US|59.2826|-158.6179|America/Anchorage|M
+WLG|NZWN|Wellington|NZ|-41.3272|174.8050|Pacific/Auckland|L
+WLS|NLWW|Wallis Island|WF|-13.2383|-176.1990|Pacific/Wallis|M
+WMI|EPMO|Warsaw|PL|52.4511|20.6518|Europe/Warsaw|M
+WMN|FMNR|Maroantsetra|MG|-15.4367|49.6883|Indian/Antananarivo|M
+WMR|FMNC|Mananara Nord|MG|-16.1639|49.7738|Indian/Antananarivo|M
+WMT|ZUMT|Zunyi|CN|27.9681|106.4389|Asia/Shanghai|M
+WMX|WAVV|Wamena|ID|-4.0976|138.9527|Asia/Jayapura|M
+WNI|WAWD|Wangiwangi|ID|-5.2907|123.6362|Asia/Makassar|M
+WNP|RPUN|Naga|PH|13.5849|123.2700|Asia/Manila|M
+WNR|YWDH|Windorah|AU|-25.4131|142.6670|Australia/Brisbane|M
+WNS|OPNH|Nawabash|PK|26.2194|68.3901|Asia/Karachi|M
+WNZ|ZSWZ|Wenzhou|CN|27.9122|120.8520|Asia/Shanghai|L
+WOL|YWOL|Albion Park Rail|AU|-34.5611|150.7890|Australia/Sydney|M
+WRE|NZWR|Whangarei|NZ|-35.7683|174.3650|Pacific/Auckland|M
+WRG|PAWG|Wrangell|US|56.4843|-132.3698|America/Sitka|M
+WRO|EPWR|Wrocław|PL|51.1027|16.8858|Europe/Warsaw|M
+WSZ|NZWS|Westport|NZ|-41.7381|171.5810|Pacific/Auckland|M
+WTB|YBWW|Wellcamp|AU|-27.5583|151.7933|Australia/Brisbane|M
+WUH|ZHHH|Wuhan|CN|30.7838|114.2080|Asia/Shanghai|L
+WUN|YWLU|Wiluna|AU|-26.6292|120.2210|Australia/Perth|M
+WUS|ZSWY|Wuyishan|CN|27.7019|118.0010|Asia/Shanghai|M
+WUU|HSWW|Wau|SS|7.7258|27.9750|Africa/Juba|M
+WUX|ZSWX|Wuxi|CN|31.4944|120.4290|Asia/Shanghai|M
+WUZ|ZGWZ|Wuzhou|CN|23.4014|111.0986|Asia/Shanghai|M
+WVB|FYWB|Walvis Bay|NA|-22.9799|14.6453|Africa/Windhoek|M
+WVK|FMSK|Manakara|MG|-22.1197|48.0217|Indian/Antananarivo|M
+WWK|AYWK|Wewak|PG|-3.5838|143.6690|Pacific/Port_Moresby|M
+WYA|YWHA|Whyalla|AU|-33.0589|137.5140|Australia/Adelaide|M
+WYE|GFYE|Yengema|SL|8.6105|-11.0454|Africa/Freetown|M
+XAI|ZHXY|Xinyang|CN|32.5414|114.0778|Asia/Shanghai|M
+XAP|SBCH|Chapeco|BR|-27.1342|-52.6566|America/Sao_Paulo|M
+XBJ|OIMB|Birjand|IR|32.8981|59.2661|Asia/Tehran|M
+XCH|YPXM|Christmas Island|CX|-10.4506|105.6900|Indian/Christmas|M
+XCR|LFOK|Chalons/Vatry|FR|48.7761|4.1845|Europe/Paris|M
+XFN|ZHXF|Xiangfan|CN|32.1506|112.2910|Asia/Shanghai|M
+XGR|CYLU|Kangiqsualujjuaq|CA|58.7114|-65.9928|America/Toronto|M
+XIC|ZUXC|Xichang|CN|27.9891|102.1840|Asia/Shanghai|M
+XIL|ZBXH|Xilinhot|CN|43.9156|115.9640|Asia/Shanghai|M
+XIY|ZLXY|Xianyang|CN|34.4471|108.7520|Asia/Shanghai|L
+XKS|CYAQ|Kasabonika|CA|53.5247|-88.6428|America/Winnipeg|M
+XLS|GOSS|Saint Louis|SN|16.0508|-16.4632|Africa/Dakar|M
+XMH|NTGI|Manihi Airport|PF|-14.4368|-146.0700|Pacific/Tahiti|M
+XMN|ZSAM|Xiamen|CN|24.5440|118.1280|Asia/Shanghai|L
+XMS|SEMC|Macas|EC|-2.2992|-78.1208|America/Guayaquil|M
+XNA|KXNA|Fayetteville/Springdale/Rogers|US|36.2816|-94.3078|America/Chicago|M
+XNN|ZLXN|Xining|CN|36.5275|102.0430|Asia/Shanghai|M
+XPL|MHPR|Comayagua|HN|14.3823|-87.6212|America/Tegucigalpa|M
+XQP|MRQP|Quepos|CR|9.4432|-84.1298|America/Costa_Rica|M
+XRY|LEJR|Jerez de la Forntera|ES|36.7446|-6.0601|Europe/Madrid|M
+XSC|MBSC|South Caicos|TC|21.5157|-71.5285|America/Grand_Turk|M
+XSP|WSSL|Seletar|SG|1.4169|103.8680|Asia/Singapore|M
+XTG|YTGM|Thargomindah|AU|-27.9864|143.8110|Australia/Brisbane|M
+XTL|CYBQ|Tadoule Lake|CA|58.7061|-98.5122|America/Winnipeg|M
+XUZ|ZSXZ|Xuzhou|CN|34.0591|117.5553|Asia/Shanghai|M
+XWA|KXWA|Williston|US|48.2598|-103.7506|America/Chicago|M
+YAA|CAJ4|Anahim Lake|CA|52.4525|-125.3030|America/Vancouver|M
+YAC|CYAC|Cat Lake|CA|51.7272|-91.8244|America/Winnipeg|M
+YAG|CYAG|Fort Frances|CA|48.6542|-93.4397|America/Winnipeg|M
+YAK|PAYA|Yakutat|US|59.5033|-139.6603|America/Yakutat|M
+YAL|CYAL|Alert Bay|CA|50.5822|-126.9160|America/Vancouver|M
+YAM|CYAM|Sault Sainte Marie|CA|46.4850|-84.5094|America/Toronto|M
+YAO|FKKY|Yaounde|CM|3.8360|11.5235|Africa/Douala|M
+YAP|PTYA|Yap Island|FM|9.4989|138.0825|Pacific/Chuuk|M
+YAT|CYAT|Attawapiskat|CA|52.9275|-82.4319|America/Toronto|M
+YAY|CYAY|St. Anthony|CA|51.3919|-56.0831|America/St_Johns|M
+YAZ|CYAZ|Tofino|CA|49.0798|-125.7756|America/Vancouver|M
+YBB|CYBB|Kugaaruk|CA|68.5344|-89.8081|America/Cambridge_Bay|M
+YBC|CYBC|Baie-Comeau|CA|49.1325|-68.2044|America/Toronto|M
+YBE|CYBE|Uranium City|CA|59.5614|-108.4810|America/Regina|M
+YBG|CYBG|Bagotville|CA|48.3306|-70.9964|America/Toronto|M
+YBK|CYBK|Baker Lake|CA|64.2989|-96.0778|America/Rankin_Inlet|M
+YBL|CYBL|Campbell River|CA|49.9508|-125.2710|America/Vancouver|M
+YBP|ZUYB|Yibin|CN|28.8580|104.5250|Asia/Shanghai|M
+YBR|CYBR|Brandon|CA|49.9100|-99.9519|America/Winnipeg|M
+YBT|CYBT|Brochet|CA|57.8894|-101.6790|America/Winnipeg|M
+YBV|CYBV|Berens River|CA|52.3589|-97.0183|America/Winnipeg|M
+YBX|CYBX|Lourdes-De-Blanc-Sablon|CA|51.4436|-57.1853|America/Blanc-Sablon|M
+YBY|CYBF|Bonnyville|CA|54.3042|-110.7440|America/Edmonton|M
+YCB|CYCB|Cambridge Bay|CA|69.1081|-105.1380|America/Cambridge_Bay|M
+YCD|CYCD|Nanaimo|CA|49.0523|-123.8700|America/Vancouver|M
+YCG|CYCG|Castlegar|CA|49.2964|-117.6320|America/Vancouver|M
+YCH|CYCH|Miramichi|CA|47.0078|-65.4492|America/Moncton|M
+YCL|CYCL|Charlo|CA|47.9908|-66.3303|America/Moncton|M
+YCO|CYCO|Kugluktuk|CA|67.8167|-115.1440|America/Cambridge_Bay|M
+YCS|CYCS|Chesterfield Inlet|CA|63.3469|-90.7311|America/Rankin_Inlet|M
+YCY|CYCY|Clyde River|CA|70.4861|-68.5167|America/Iqaluit|M
+YDA|CYDA|Dawson City|CA|64.0431|-139.1280|America/Dawson|M
+YDF|CYDF|Deer Lake|CA|49.2108|-57.3914|America/St_Johns|M
+YDN|CYDN|Dauphin|CA|51.1008|-100.0520|America/Winnipeg|M
+YDP|CYDP|Nain|CA|56.5492|-61.6803|America/Goose_Bay|M
+YDQ|CYDQ|Dawson Creek|CA|55.7423|-120.1830|America/Dawson_Creek|M
+YEG|CYEG|Edmonton|CA|53.3097|-113.5800|America/Edmonton|L
+YEI|LTBR|Bursa|TR|40.2552|29.5626|Europe/Istanbul|M
+YEK|CYEK|Arviat|CA|61.0942|-94.0708|America/Rankin_Inlet|M
+YER|CYER|Fort Severn|CA|56.0189|-87.6761|America/Toronto|M
+YEV|CYEV|Inuvik|CA|68.3042|-133.4830|America/Inuvik|M
+YFA|CYFA|Fort Albany|CA|52.2014|-81.6969|America/Toronto|M
+YFB|CYFB|Iqaluit|CA|63.7564|-68.5558|America/Iqaluit|M
+YFC|CYFC|Fredericton|CA|45.8689|-66.5372|America/Moncton|M
+YFH|CYFH|Fort Hope|CA|51.5619|-87.9078|America/Toronto|M
+YFO|CYFO|Flin Flon|CA|54.6781|-101.6820|America/Winnipeg|M
+YFS|CYFS|Fort Simpson|CA|61.7602|-121.2370|America/Inuvik|M
+YGB|CYGB|Texada|CA|49.6942|-124.5180|America/Vancouver|M
+YGH|CYGH|Fort Good Hope|CA|66.2408|-128.6510|America/Inuvik|M
+YGJ|RJOH|Yonago|JP|35.4922|133.2360|Asia/Tokyo|M
+YGK|CYGK|Kingston|CA|44.2253|-76.5969|America/Toronto|M
+YGL|CYGL|Radisson|CA|53.6253|-77.7042|America/Toronto|M
+YGO|CYGO|Gods Lake Narrows|CA|54.5589|-94.4914|America/Winnipeg|M
+YGP|CYGP|Gaspe|CA|48.7753|-64.4786|America/Toronto|M
+YGR|CYGR|Iles-de-la-Madeleine|CA|47.4247|-61.7781|America/Halifax|M
+YGT|CYGT|Igloolik|CA|69.3647|-81.8161|America/Iqaluit|M
+YGW|CYGW|Kuujjuarapik|CA|55.2819|-77.7653|America/Toronto|M
+YGX|CYGX|Gillam|CA|56.3575|-94.7106|America/Winnipeg|M
+YGZ|CYGZ|Grise Fiord|CA|76.4261|-82.9092|America/Iqaluit|M
+YHD|CYHD|Dryden|CA|49.8317|-92.7442|America/Winnipeg|M
+YHI|CYHI|Ulukhaktok|CA|70.7628|-117.8060|America/Edmonton|M
+YHK|CYHK|Gjoa Haven|CA|68.6356|-95.8497|America/Cambridge_Bay|M
+YHM|CYHM|Hamilton|CA|43.1736|-79.9350|America/Toronto|M
+YHO|CYHO|Hopedale|CA|55.4483|-60.2286|America/Goose_Bay|M
+YHR|CYHR|Chevery|CA|50.4689|-59.6367|America/Blanc-Sablon|M
+YHU|CYHU|Longueuil|CA|45.5175|-73.4169|America/Toronto|M
+YHY|CYHY|Hay River|CA|60.8397|-115.7830|America/Edmonton|M
+YHZ|CYHZ|Halifax|CA|44.8808|-63.5086|America/Halifax|L
+YIA|WAHI|Yogyakarta|ID|-7.9042|110.0575|Asia/Jakarta|M
+YIE|ZBES|Arxan|CN|47.3106|119.9119|Asia/Shanghai|M
+YIH|ZHYC|Yichang|CN|30.5566|111.4800|Asia/Shanghai|M
+YIK|CYIK|Ivujivik|CA|62.4173|-77.9253|America/Toronto|M
+YIO|CYIO|Pond Inlet|CA|72.6833|-77.9667|America/Iqaluit|M
+YIV|CYIV|Island Lake|CA|53.8572|-94.6536|America/Winnipeg|M
+YIW|ZSYW|Yiwu|CN|29.3447|120.0320|Asia/Shanghai|M
+YJT|CYJT|Stephenville|CA|48.5442|-58.5500|America/St_Johns|M
+YKA|CYKA|Kamloops|CA|50.7022|-120.4440|America/Vancouver|M
+YKF|CYKF|Waterloo|CA|43.4608|-80.3786|America/Toronto|M
+YKG|CYAS|Kangirsuk|CA|60.0272|-69.9992|America/Toronto|M
+YKH|ZYYK|Yingkou|CN|40.5425|122.3586|Asia/Shanghai|M
+YKL|CYKL|Schefferville|CA|54.8053|-66.8053|America/Toronto|M
+YKM|KYKM|Yakima|US|46.5682|-120.5441|America/Los_Angeles|M
+YKO|LTCW|Yüksekova|TR|37.5497|44.2375|Europe/Istanbul|M
+YKQ|CYKQ|Waskaganish|CA|51.4733|-78.7583|America/Toronto|M
+YKS|UEEE|Yakutsk|RU|62.0933|129.7710|Asia/Yakutsk|M
+YLC|CYLC|Kimmirut|CA|62.8500|-69.8833|America/Iqaluit|M
+YLH|CYLH|Lansdowne House|CA|52.1956|-87.9342|America/Toronto|M
+YLL|CYLL|Lloydminster|CA|53.3092|-110.0730|America/Edmonton|M
+YLW|CYLW|Kelowna|CA|49.9561|-119.3780|America/Vancouver|M
+YLX|ZGYL|Yulin|CN|22.4381|110.1208|Asia/Shanghai|M
+YMH|CYMH|Mary's Harbour|CA|52.3028|-55.8472|America/St_Johns|M
+YMM|CYMM|Fort McMurray|CA|56.6533|-111.2220|America/Edmonton|M
+YMN|CYFT|Makkovik|CA|55.0769|-59.1864|America/Goose_Bay|M
+YMO|CYMO|Moosonee|CA|51.2911|-80.6078|America/Toronto|M
+YMS|SPMS|Yurimaguas|PE|-5.8938|-76.1182|America/Lima|M
+YMT|CYMT|Chibougamau|CA|49.7719|-74.5281|America/Toronto|M
+YNA|CYNA|Natashquan|CA|50.1900|-61.7892|America/Toronto|M
+YNB|OEYN|Yanbu|SA|24.1442|38.0634|Asia/Riyadh|M
+YNC|CYNC|Wemindji|CA|53.0106|-78.8311|America/Toronto|M
+YND|CYND|Gatineau|CA|45.5217|-75.5636|America/Toronto|M
+YNE|CYNE|Norway House|CA|53.9583|-97.8442|America/Winnipeg|M
+YNJ|ZYYJ|Yanji|CN|42.8828|129.4510|Asia/Shanghai|M
+YNL|CYNL|Points North Landing|CA|58.2767|-104.0820|America/Regina|M
+YNS|CYHH|Nemiscau|CA|51.6911|-76.1356|America/Toronto|M
+YNT|ZSYT|Yantai|CN|37.6572|120.9872|Asia/Shanghai|L
+YNY|RKNY|Sokcho / Gangneung|KR|38.0613|128.6690|Asia/Seoul|M
+YNZ|ZSYN|Yancheng|CN|33.4258|120.2031|Asia/Shanghai|M
+YOC|CYOC|Old Crow|CA|67.5706|-139.8390|America/Dawson|M
+YOH|CYOH|Oxford House|CA|54.9333|-95.2789|America/Winnipeg|M
+YOJ|CYOJ|High Level|CA|58.6214|-117.1650|America/Edmonton|M
+YOL|DNYO|Yola|NG|9.2578|12.4303|Africa/Lagos|M
+YOP|CYOP|Rainbow Lake|CA|58.4914|-119.4080|America/Edmonton|M
+YOW|CYOW|Ottawa|CA|45.3225|-75.6692|America/Toronto|L
+YPA|CYPA|Prince Albert|CA|53.2142|-105.6730|America/Regina|M
+YPC|CYPC|Paulatuk|CA|69.3608|-124.0755|America/Inuvik|M
+YPE|CYPE|Peace River|CA|56.2269|-117.4470|America/Edmonton|M
+YPH|CYPH|Inukjuak|CA|58.4719|-78.0769|America/Toronto|M
+YPJ|CYLA|Aupaluk|CA|59.2967|-69.5997|America/Toronto|M
+YPL|CYPL|Pickle Lake|CA|51.4464|-90.2142|America/Atikokan|M
+YPM|CYPM|Pikangikum|CA|51.8197|-93.9733|America/Winnipeg|M
+YPO|CYPO|Peawanuck|CA|54.9881|-85.4433|America/Toronto|M
+YPR|CYPR|Prince Rupert|CA|54.2861|-130.4450|America/Vancouver|M
+YPW|CYPW|Powell River|CA|49.8342|-124.5000|America/Vancouver|M
+YPY|CYPY|Fort Chipewyan|CA|58.7672|-111.1170|America/Edmonton|M
+YPZ|CYPZ|Burns Lake|CA|54.3764|-125.9510|America/Vancouver|M
+YQB|CYQB|Québec City|CA|46.7911|-71.3933|America/Toronto|L
+YQC|CYHA|Quaqtaq|CA|61.0464|-69.6178|America/Toronto|M
+YQD|CYQD|The Pas|CA|53.9714|-101.0910|America/Winnipeg|M
+YQG|CYQG|Windsor|CA|42.2756|-82.9556|America/Toronto|M
+YQK|CYQK|Kenora|CA|49.7883|-94.3631|America/Winnipeg|M
+YQL|CYQL|Lethbridge|CA|49.6303|-112.8000|America/Edmonton|M
+YQM|CYQM|Moncton|CA|46.1122|-64.6786|America/Moncton|M
+YQN|CYQN|Nakina|CA|50.1828|-86.6964|America/Toronto|M
+YQQ|CYQQ|Comox|CA|49.7108|-124.8870|America/Vancouver|M
+YQR|CYQR|Regina|CA|50.4319|-104.6660|America/Regina|M
+YQT|CYQT|Thunder Bay|CA|48.3719|-89.3239|America/Toronto|M
+YQU|CYQU|Grande Prairie|CA|55.1797|-118.8850|America/Edmonton|M
+YQX|CYQX|Gander|CA|48.9369|-54.5681|America/St_Johns|M
+YQY|CYQY|Sydney|CA|46.1614|-60.0478|America/Glace_Bay|M
+YQZ|CYQZ|Quesnel|CA|53.0261|-122.5100|America/Vancouver|M
+YRA|CYRA|Gameti|CA|64.1161|-117.3100|America/Edmonton|M
+YRB|CYRB|Resolute Bay|CA|74.7169|-94.9694|America/Resolute|M
+YRF|CYCA|Cartwright|CA|53.6828|-57.0419|America/Goose_Bay|M
+YRJ|CYRJ|Roberval|CA|48.5200|-72.2656|America/Toronto|M
+YRL|CYRL|Red Lake|CA|51.0669|-93.7931|America/Winnipeg|M
+YRT|CYRT|Rankin Inlet|CA|62.8114|-92.1158|America/Rankin_Inlet|M
+YSB|CYSB|Falconbridge|CA|46.6250|-80.7989|America/Toronto|M
+YSF|CYSF|Stony Rapids|CA|59.2503|-105.8410|America/Regina|M
+YSG|CYLK|Lutselk'e|CA|62.4183|-110.6820|America/Edmonton|M
+YSJ|CYSJ|Saint John|CA|45.3161|-65.8903|America/Moncton|M
+YSK|CYSK|Sanikiluaq|CA|56.5378|-79.2467|America/Iqaluit|M
+YSM|CYSM|Fort Smith|CA|60.0203|-111.9620|America/Edmonton|M
+YSQ|ZYSQ|Songyuan|CN|44.9381|124.5502|Asia/Shanghai|M
+YST|CYST|St. Theresa Point|CA|53.8456|-94.8519|America/Winnipeg|M
+YSY|CYSY|Sachs Harbour|CA|71.9939|-125.2430|America/Inuvik|M
+YTE|CYTE|Cape Dorset|CA|64.2300|-76.5267|America/Iqaluit|M
+YTF|CYTF|Alma|CA|48.5089|-71.6419|America/Toronto|M
+YTH|CYTH|Thompson|CA|55.8011|-97.8642|America/Winnipeg|M
+YTL|CYTL|Big Trout Lake|CA|53.8178|-89.8969|America/Winnipeg|M
+YTM|CYFJ|Riviere Rouge|CA|46.4094|-74.7800|America/Toronto|M
+YTS|CYTS|Timmins|CA|48.5697|-81.3767|America/Toronto|M
+YTY|ZSYA|Yangzhou|CN|32.5634|119.7198|Asia/Shanghai|M
+YTZ|CYTZ|Toronto|CA|43.6275|-79.3962|America/Toronto|M
+YUB|CYUB|Tuktoyaktuk|CA|69.4333|-133.0260|America/Inuvik|M
+YUD|CYMU|Umiujaq|CA|56.5361|-76.5183|America/Toronto|M
+YUL|CYUL|Dorval|CA|45.4706|-73.7408|America/Toronto|L
+YUM|KNYL|Yuma|US|32.6559|-114.6064|America/Phoenix|M
+YUS|ZYLS|Yushu|CN|32.8364|97.0364|Asia/Shanghai|M
+YUT|CYUT|Repulse Bay|CA|66.5214|-86.2247|America/Rankin_Inlet|M
+YUX|CYUX|Hall Beach|CA|68.7761|-81.2436|America/Iqaluit|M
+YUY|CYUY|McWatters|CA|48.2061|-78.8356|America/Toronto|M
+YVC|CYVC|La Ronge|CA|55.1514|-105.2620|America/Regina|M
+YVM|CYVM|Qikiqtarjuaq|CA|67.5458|-64.0314|America/Iqaluit|M
+YVO|CYVO|Bourlamaque|CA|48.0533|-77.7828|America/Toronto|M
+YVP|CYVP|Kuujjuaq|CA|58.0961|-68.4269|America/Toronto|M
+YVQ|CYVQ|Norman Wells|CA|65.2816|-126.7980|America/Inuvik|M
+YVR|CYVR|Richmond|CA|49.1939|-123.1840|America/Vancouver|L
+YVZ|CYVZ|Deer Lake|CA|52.6558|-94.0614|America/Winnipeg|M
+YWB|CYKG|Kangiqsujuaq|CA|61.5886|-71.9294|America/Toronto|M
+YWG|CYWG|Winnipeg|CA|49.9100|-97.2399|America/Winnipeg|L
+YWJ|CYWJ|Deline|CA|65.2111|-123.4360|America/Inuvik|M
+YWK|CYWK|Wabush|CA|52.9219|-66.8644|America/Goose_Bay|M
+YWL|CYWL|Williams Lake|CA|52.1831|-122.0540|America/Vancouver|M
+YWP|CYWP|Webequie|CA|52.9594|-87.3749|America/Toronto|M
+YXC|CYXC|Cranbrook|CA|49.6108|-115.7820|America/Edmonton|M
+YXE|CYXE|Saskatoon|CA|52.1708|-106.7000|America/Regina|M
+YXH|CYXH|Medicine Hat|CA|50.0189|-110.7210|America/Edmonton|M
+YXJ|CYXJ|Fort Saint John|CA|56.2381|-120.7400|America/Dawson_Creek|M
+YXL|CYXL|Sioux Lookout|CA|50.1139|-91.9053|America/Winnipeg|M
+YXN|CYXN|Whale Cove|CA|62.2400|-92.5981|America/Rankin_Inlet|M
+YXP|CYXP|Pangnirtung|CA|66.1450|-65.7136|America/Iqaluit|M
+YXS|CYXS|Prince George|CA|53.8894|-122.6790|America/Vancouver|L
+YXT|CYXT|Terrace|CA|54.4685|-128.5760|America/Vancouver|M
+YXU|CYXU|London|CA|43.0356|-81.1539|America/Toronto|M
+YXX|CYXX|Abbotsford|CA|49.0253|-122.3610|America/Vancouver|L
+YXY|CYXY|Whitehorse|CA|60.7096|-135.0670|America/Whitehorse|M
+YYA|ZGYY|Yueyang|CN|29.3140|113.2780|Asia/Shanghai|M
+YYB|CYYB|North Bay|CA|46.3636|-79.4228|America/Toronto|M
+YYC|CYYC|Calgary|CA|51.1139|-114.0200|America/Edmonton|L
+YYD|CYYD|Smithers|CA|54.8247|-127.1830|America/Vancouver|M
+YYE|CYYE|Fort Nelson|CA|58.8364|-122.5970|America/Fort_Nelson|M
+YYF|CYYF|Penticton|CA|49.4631|-119.6020|America/Vancouver|M
+YYG|CYYG|Charlottetown|CA|46.2900|-63.1211|America/Halifax|M
+YYH|CYYH|Taloyoak|CA|69.5467|-93.5767|America/Cambridge_Bay|M
+YYJ|CYYJ|Victoria|CA|48.6469|-123.4260|America/Vancouver|L
+YYL|CYYL|Lynn Lake|CA|56.8639|-101.0760|America/Winnipeg|M
+YYQ|CYYQ|Churchill|CA|58.7392|-94.0650|America/Winnipeg|M
+YYR|CYYR|Goose Bay|CA|53.3192|-60.4258|America/Goose_Bay|M
+YYT|CYYT|Saint John|CA|47.6186|-52.7519|America/St_Johns|L
+YYU|CYYU|Kapuskasing|CA|49.4139|-82.4675|America/Toronto|M
+YYY|CYYY|Mont Jolie|CA|48.6086|-68.2081|America/Toronto|M
+YYZ|CYYZ|Mississauga|CA|43.6772|-79.6306|America/Toronto|L
+YZF|CYZF|Yellowknife|CA|62.4628|-114.4400|America/Edmonton|M
+YZG|CYZG|Salluit|CA|62.1794|-75.6672|America/Toronto|M
+YZP|CYZP|Sandspit|CA|53.2543|-131.8140|America/Vancouver|M
+YZR|CYZR|Sarnia|CA|42.9994|-82.3089|America/Toronto|M
+YZS|CYZS|Coral Harbour|CA|64.1933|-83.3594|America/Atikokan|M
+YZT|CYZT|Port Hardy|CA|50.6806|-127.3670|America/Vancouver|M
+YZV|CYZV|Sept-Iles|CA|50.2233|-66.2656|America/Toronto|M
+ZAC|CZAC|York Landing|CA|56.0894|-96.0892|America/Winnipeg|M
+ZAD|LDZD|Zadar|HR|44.1083|15.3467|Europe/Zagreb|M
+ZAG|LDZA|Zagreb|HR|45.7429|16.0688|Europe/Zagreb|L
+ZAH|OIZH|Zahedan|IR|29.4757|60.9062|Asia/Tehran|M
+ZAL|SCVD|Valdivia|CL|-39.6500|-73.0861|America/Santiago|M
+ZAM|RPMZ|Zamboanga City|PH|6.9224|122.0600|Asia/Manila|M
+ZAZ|LEZG|Zaragoza|ES|41.6662|-1.0415|Europe/Madrid|M
+ZBF|CZBF|Bathurst|CA|47.6297|-65.7389|America/Moncton|M
+ZBR|OIZC|Chabahar|IR|25.4433|60.3821|Asia/Tehran|M
+ZCL|MMZC|Zacatecas|MX|22.8971|-102.6870|America/Mexico_City|M
+ZCO|SCQP|Freire|CL|-38.9258|-72.6517|America/Santiago|M
+ZEL|CBBC|Bella Bella|CA|52.1850|-128.1570|America/Vancouver|M
+ZEM|CZEM|Eastmain River|CA|52.2264|-78.5225|America/Toronto|M
+ZFD|CZFD|Fond-Du-Lac|CA|59.3344|-107.1820|America/Regina|M
+ZFM|CZFM|Fort Mcpherson|CA|67.4075|-134.8610|America/Inuvik|M
+ZFN|CZFN|Tulita|CA|64.9097|-125.5730|America/Inuvik|M
+ZGI|CZGI|Gods River|CA|54.8397|-94.0786|America/Winnipeg|M
+ZGU|NVSQ|Gaua Island|VU|-14.2181|167.5870|Pacific/Efate|M
+ZHA|ZGZJ|Zhanjiang|CN|21.2144|110.3580|Asia/Shanghai|M
+ZHY|ZLZW|Zhongwei|CN|37.5728|105.1544|Asia/Shanghai|M
+ZIA|UUBW|Zhukovsky|RU|55.5533|38.1500|Europe/Moscow|L
+ZIG|GOGG|Ziguinchor|SN|12.5556|-16.2818|Africa/Dakar|M
+ZIH|MMZH|Ixtapa|MX|17.6016|-101.4610|America/Mexico_City|M
+ZIX|UEVV|Zhigansk|RU|66.7965|123.3610|Asia/Yakutsk|M
+ZKE|CZKE|Kashechewan|CA|52.2825|-81.6778|America/Toronto|M
+ZKP|UESU|Zyryanka|RU|65.7367|150.7050|Asia/Srednekolymsk|M
+ZLO|MMZO|Manzanillo|MX|19.1448|-104.5590|America/Mexico_City|M
+ZMT|CZMT|Masset|CA|54.0275|-132.1250|America/Vancouver|M
+ZND|DRZR|Zinder|NE|13.7790|8.9838|Africa/Niamey|M
+ZNE|YNWN|Newman|AU|-23.4178|119.8030|Australia/Perth|M
+ZNZ|HTZA|Kiembi Samaki|TZ|-6.2220|39.2249|Africa/Dar_es_Salaam|L
+ZOS|SCJO|Osorno|CL|-40.6112|-73.0610|America/Santiago|M
+ZPB|CZPB|Sachigo Lake|CA|53.8911|-92.1964|America/Winnipeg|M
+ZQN|NZQN|Queenstown|NZ|-45.0211|168.7390|Pacific/Auckland|M
+ZRH|LSZH|Zurich|CH|47.4647|8.5492|Europe/Zurich|L
+ZRJ|CZRJ|Round Lake|CA|52.9436|-91.3128|America/Winnipeg|M
+ZSA|MYSM|San Salvador|BS|24.0633|-74.5240|America/Nassau|M
+ZSE|FMEP|St Pierre|RE|-21.3209|55.4250|Indian/Reunion|M
+ZSJ|CZSJ|Sandy Lake|CA|53.0642|-93.3444|America/Winnipeg|M
+ZTH|LGZA|Zakynthos Island|GR|37.7509|20.8843|Europe/Athens|M
+ZTM|CZTM|Shamattawa|CA|55.8656|-92.0814|America/Winnipeg|M
+ZUH|ZGSD|Zhuhai|CN|22.0064|113.3760|Asia/Shanghai|M
+ZVA|FMMN|Miandrivazo|MG|-19.5628|45.4508|Indian/Antananarivo|M
+ZWL|CZWL|Wollaston Lake|CA|58.1069|-103.1720|America/Regina|M
+ZYI|ZUZY|Zunyi|CN|27.5895|107.0007|Asia/Shanghai|M
+ZYL|VGSY|Sylhet|BD|24.9632|91.8668|Asia/Dhaka|M
