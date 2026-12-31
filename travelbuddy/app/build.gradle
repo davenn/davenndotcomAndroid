@@ -7,8 +7,9 @@ android {
         applicationId 'com.davenn.travelbuddy'
         minSdk 31
         targetSdk 36
-        versionCode 2
-        versionName '0.2'
+        // GitHub passes buildNumber, so every release is newer than the last: 0.2.7 and so on.
+        versionCode((findProperty('buildNumber') ?: '0').toInteger() + 2)
+        versionName '0.2' + (findProperty('buildNumber') ? '.' + findProperty('buildNumber') : '')
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17

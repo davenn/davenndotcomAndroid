@@ -6,8 +6,9 @@ android {
         applicationId 'com.davenn.lanbuddy'
         minSdk 29
         targetSdk 36   // 37 would also need the ACCESS_LOCAL_NETWORK runtime permission
-        versionCode 2
-        versionName '0.2'
+        // GitHub passes buildNumber, so every release is newer than the last: 0.2.7 and so on.
+        versionCode((findProperty('buildNumber') ?: '0').toInteger() + 2)
+        versionName '0.2' + (findProperty('buildNumber') ? '.' + findProperty('buildNumber') : '')
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17

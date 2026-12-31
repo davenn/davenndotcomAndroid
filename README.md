@@ -45,16 +45,18 @@ repo**. Commit the generated project, including `twa-manifest.json`.
 
 ## Release a native app
 
-For `travelbuddy/` and `lanbuddy/`, which are not on Play. GitHub builds, signs
-and publishes the APK.
+For `travelbuddy/` and `lanbuddy/`, which are not on Play. **Merging to `main`
+is the release.** GitHub builds, signs and publishes whichever app changed, and
+numbers it (0.2.7, 0.2.8). Changing only a `.md` file releases nothing. A push to
+any other branch builds the app as a check.
 
-1. Raise `versionCode` and `versionName` in the app's `app/build.gradle`, and
-   push to `main`.
-2. In **Actions > Android apps**, choose **Run workflow** and pick the app.
+To release without a change, use **Actions > Android apps > Run workflow**. For
+a bigger step, such as 0.3, edit `versionName` in the app's `app/build.gradle`.
 
 Once only: in **Settings > Secrets and variables > Actions**, add a repository
-secret named `SIGNING_KEY` holding the keystore file as base64. Both apps must
-always be signed with this key, or phones refuse the update.
+secret named `SIGNING_KEY` holding the keystore file as base64. Until then apps
+are built but not released. Both apps must always be signed with this key, or
+phones refuse the update.
 
 To get updates on a phone, add this repo to
 [Obtainium](https://github.com/ImranR98/Obtainium) once per app, filter release
