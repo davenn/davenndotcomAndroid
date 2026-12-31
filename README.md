@@ -1,7 +1,7 @@
 # davenn.com Android apps
 
 Android versions of the apps on [davenn.com](https://davenn.com), one folder per
-app. Each is a Trusted Web Activity made with
+app. Except where noted, each is a Trusted Web Activity made with
 [Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap): a small Android
 app that opens the live page full screen. The apps themselves live in
 [davenndotcom](https://github.com/davenn/davenndotcom).
@@ -9,6 +9,7 @@ app that opens the live page full screen. The apps themselves live in
 | Folder | Page | Package ID | Status |
 |---|---|---|---|
 | `cribbage/` | `/cribbage.html` | `com.davenn.cribbage` | Generated, not on Play yet |
+| `travelbuddy/` | `/travelbuddy.html` | `com.davenn.travelbuddy` | Native app, not a Trusted Web Activity; see [its README](travelbuddy/README.md) |
 
 A package ID can never change once the app is on Google Play.
 
