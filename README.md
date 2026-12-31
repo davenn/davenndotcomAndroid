@@ -1,16 +1,39 @@
 # davenn.com Android apps
 
 Android versions of the apps on [davenn.com](https://davenn.com), one folder per
-app. Each is a Trusted Web Activity made with
-[Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap): a small Android
+app. All but Wi-Fi Chat are Trusted Web Activities made with
+[Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap): each is a small Android
 app that opens the live page full screen. The apps themselves live in
 [davenndotcom](https://github.com/davenn/davenndotcom).
 
 | Folder | Page | Package ID | Status |
 |---|---|---|---|
 | `cribbage/` | `/cribbage.html` | `com.davenn.cribbage` | Generated, not on Play yet |
+| `wifichat/` | none, see below | `com.davenn.wifichat` | Hand-written, not on Play |
 
 A package ID can never change once the app is on Google Play.
+
+## Wi-Fi Chat
+
+A native app for chatting with no internet, such as on a plane. One Android
+phone runs a hotspot and this app. Everyone else, iPhones included, joins the
+hotspot and opens the address the app shows in a browser. Nothing to install
+or scan.
+
+- `ChatServer.java` is the whole chat: a small web server with no Android in
+  it, so it can be run and tested on a desktop JVM. Its comments describe the
+  endpoints.
+- `assets/chat.html` is the page everyone sees. It is served over plain http
+  from an address, so nothing in it may need a secure page (service workers,
+  wake lock, clipboard).
+- `ChatService.java` keeps the server running while the phone is locked.
+- `MainActivity.java` shows the address, with the same page below it.
+
+Messages are only in memory and are gone when the app stops. The hotspot's
+password is what keeps strangers out; traffic is not otherwise encrypted.
+
+Build with `./gradlew assembleDebug` in `wifichat/`. The Bubblewrap steps below
+do not apply to it.
 
 ## When to rebuild
 

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src data:">
+<title>Wi-Fi Chat</title>
+<link rel="icon" href="data:,">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { color-scheme: light dark; --page: #f5f4f0; --surface: #fff; --surface-2: #e9e7df; --border: #d9d5ca; --text: #111110; --muted: #6b685f; --accent: #0f6b4f; --on-accent: #fff; }
+@media (prefers-color-scheme: dark) { :root { --page: #0a0a0a; --surface: #141414; --surface-2: #1e1e1e; --border: #2e2e2e; --text: #f0efe9; --muted: #95928a; --accent: #5fd3a8; --on-accent: #06231a; } }
+[hidden] { display: none !important; }
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; }
+body { background: var(--page); color: var(--text); font: 16px/1.45 ui-monospace, 'DM Mono', Menlo, monospace; }
+#app { height: 100vh; height: 100dvh; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; padding-bottom: env(safe-area-inset-bottom); }
+input, textarea, button { font: inherit; color: inherit; }
+input, textarea { width: 100%; padding: 11px 16px; border: 1px solid var(--border); border-radius: 24px; background: var(--surface); }
+button { min-height: 48px; padding: 0 20px; border: 0; border-radius: 24px; background: var(--accent); color: var(--on-accent); font-weight: 600; touch-action: manipulation; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#join { padding: 32px 20px; display: flex; flex-direction: column; gap: 14px; }
+h1 { font-size: 22px; } #join p, #who { color: var(--muted); font-size: 14px; }
+#who { padding: 10px 16px; border-bottom: 1px solid var(--border); }
+#log { flex: 1; min-height: 0; overflow-y: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 3px; }
+#log > :first-child { margin-top: auto; }
+.m { max-width: 82%; align-self: flex-start; } .m.me { align-self: flex-end; text-align: right; }
+.n { font-size: 12px; color: var(--muted); margin: 8px 4px 2px; }
+.x { display: inline-block; text-align: left; padding: 8px 13px; border-radius: 16px; background: var(--surface-2); white-space: pre-wrap; overflow-wrap: anywhere; }
+.me .x { background: var(--accent); color: var(--on-accent); }
+.sys { align-self: center; font-size: 12px; color: var(--muted); padding: 6px 0; }
+#bad { padding: 8px 16px; font-size: 14px; background: var(--surface-2); }
+#send { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--border); align-items: flex-end; }
+#send textarea { resize: none; height: 48px; max-height: 130px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <form id="join"><h1>Wi-Fi Chat</h1><label for="name">Your name</label><input id="name" maxlength="20" autocomplete="nickname" enterkeyhint="go"><button>Join</button><p>Messages stay on this Wi-Fi and are gone when the chat ends.</p></form>
+  <div id="who" hidden></div>
+  <div id="log" role="log" aria-live="polite" hidden></div>
+  <div id="bad" role="status" hidden></div>
+  <form id="send" hidden><textarea id="text" rows="1" maxlength="2000" placeholder="Message" aria-label="Message" enterkeyhint="send"></textarea><button>Send</button></form>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
+const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2, '0')).join('');
+const token = store.get('token') || rid(); store.set('token', token);
+let name = store.get('name') || '', es = null, me = 0, boot = '', since = 0, heard = 0, prev = null, unread = 0, retry = null;
+
+const atEnd = () => { const b = $('log'); return b.scrollHeight - b.scrollTop - b.clientHeight < 80; };
+const toEnd = () => { $('log').scrollTop = $('log').scrollHeight; };
+const bad = t => { const end = atEnd(); $('bad').textContent = t; $('bad').hidden = !t; if (end) toEnd(); };
+function el(cls, text) { const d = document.createElement('div'); d.className = cls; if (text != null) d.textContent = text; return d; }
+
+function add(m) {
+  if (m.q <= since) return; since = m.q; const end = atEnd(), mine = m.n === me;
+  if (m.sys) { $('log').append(el('sys', m.sys)); prev = null; }
+  else {
+    const d = el('m' + (mine ? ' me' : ''));
+    if (prev !== m.n) d.append(el('n', (mine ? '' : m.name + ' ') + new Date(m.t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })));
+    d.append(el('x', m.x)); $('log').append(d); prev = m.n;
+    if (document.hidden && !mine) document.title = `(${++unread}) Wi-Fi Chat`;
+  }
+  if (end || mine) toEnd();
+}
+function connect() {
+  if (es) es.close(); clearTimeout(retry); heard = Date.now();
+  const s = es = new EventSource('/events?' + new URLSearchParams({ t: token, name, boot, since }));
+  const on = (k, f) => s.addEventListener(k, e => { if (s !== es) return; heard = Date.now(); f(JSON.parse(e.data)); });
+  on('hi', h => { if (h.boot !== boot) { boot = h.boot; since = 0; prev = null; $('log').replaceChildren(); } me = h.n; bad(''); });
+  on('m', add); on('ping', () => {});
+  on('who', l => { $('who').textContent = 'Here: ' + ['You', ...l.filter(p => p.n !== me).map(p => p.name)].join(', '); });
+  // Not left to the browser: Safari can give up for good after the phone has been locked.
+  s.onerror = () => { if (s !== es) return; s.close(); bad('Reconnecting… Check that you\'re still on the Wi-Fi.'); clearTimeout(retry); retry = setTimeout(connect, 1500); };
+}
+setInterval(() => { if (es) fetch('/here', { method: 'POST', headers: { 'X-Chat': '1' }, body: 't=' + token }).catch(() => {}); }, 20000);
+setInterval(() => { if (es && Date.now() - heard > 20000) { bad('Reconnecting… Check that you\'re still on the Wi-Fi.'); connect(); } }, 3000);
+document.addEventListener('visibilitychange', () => { if (document.hidden) return; unread = 0; document.title = 'Wi-Fi Chat'; if (es && Date.now() - heard > 9000) connect(); });
+
+function enter() { $('join').hidden = true; $('who').hidden = $('log').hidden = $('send').hidden = false; $('who').textContent = 'Connecting…'; connect(); }
+$('join').onsubmit = e => { e.preventDefault(); const n = $('name').value.trim(); if (!n) return $('name').focus(); name = n; store.set('name', n); enter(); $('text').focus(); };
+$('name').value = name; if (name) enter();
+
+const fit = $('text').oninput = () => { const t = $('text'); t.style.height = '48px'; if (t.scrollHeight > 50) t.style.height = t.scrollHeight + 2 + 'px'; };
+$('text').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('send').requestSubmit ? $('send').requestSubmit() : $('send').onsubmit(e); } };
+let failed = null;
+$('send').onsubmit = async e => {
+  e.preventDefault(); const x = $('text').value.trim(); if (!x) return;
+  // The same id again for a message that may already have got through, so it is never posted twice.
+  const m = failed && failed.x === x ? failed.m : rid(); failed = null; $('text').value = ''; fit(); $('text').focus();
+  try {
+    const stop = new AbortController(), t = setTimeout(() => stop.abort(), 8000);
+    const r = await fetch('/send', { method: 'POST', headers: { 'X-Chat': '1', 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams({ t: token, m, x }).toString(), signal: stop.signal });
+    clearTimeout(t); if (!r.ok) throw 0;
+  } catch (err) { failed = { x, m }; if (!$('text').value) { $('text').value = x; fit(); } bad('That didn\'t send. Tap Send to try again.'); }
+};
+// iOS slides the keyboard over the page instead of shrinking it.
+if (window.visualViewport) visualViewport.addEventListener('resize', () => { const end = atEnd(); $('app').style.height = visualViewport.height + 'px'; scrollTo(0, 0); if (end) toEnd(); });
+</script>
+</body>
+</html>
