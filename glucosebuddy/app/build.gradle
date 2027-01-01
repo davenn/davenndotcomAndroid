@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.davenn.glucosebuddy'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.davenn.glucosebuddy'
+        minSdk 29
+        targetSdk 36
+        // GitHub passes buildNumber, so every release is newer than the last: 0.1.7 and so on.
+        versionCode((findProperty('buildNumber') ?: '0').toInteger() + 1)
+        versionName '0.1' + (findProperty('buildNumber') ? '.' + findProperty('buildNumber') : '')
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -11,6 +11,7 @@ app that opens the live page full screen. The apps themselves live in
 | `cribbage/` | `/cribbage.html` | `com.davenn.cribbage` | Generated, not on Play yet |
 | `travelbuddy/` | `/travelbuddy.html` | `com.davenn.travelbuddy` | Native app, not a Trusted Web Activity; see [its README](travelbuddy/README.md) |
 | `lanbuddy/` | none, it works offline | `com.davenn.lanbuddy` | Native app, not tested on a phone yet; see [its README](lanbuddy/README.md) |
+| `glucosebuddy/` | reads `glucose.html`'s data | `com.davenn.glucosebuddy` | Native app for Android Auto, not tested on a phone yet; see [its README](glucosebuddy/README.md) |
 
 A package ID can never change once the app is on Google Play.
 
@@ -45,7 +46,7 @@ repo**. Commit the generated project, including `twa-manifest.json`.
 
 ## Release a native app
 
-For `travelbuddy/` and `lanbuddy/`, which are not on Play. **Merging to `main`
+For `travelbuddy/`, `lanbuddy/` and `glucosebuddy/`, which are not on Play. **Merging to `main`
 is the release.** GitHub builds, signs and publishes whichever app changed, and
 numbers it (0.2.7, 0.2.8). Changing only a `.md` file releases nothing. A push to
 any other branch builds the app as a check.
@@ -55,12 +56,12 @@ a bigger step, such as 0.3, edit `versionName` in the app's `app/build.gradle`.
 
 Once only: in **Settings > Secrets and variables > Actions**, add a repository
 secret named `SIGNING_KEY` holding the keystore file as base64. Until then apps
-are built but not released. Both apps must always be signed with this key, or
+are built but not released. All of them must always be signed with this key, or
 phones refuse the update.
 
 To get updates on a phone, add this repo to
 [Obtainium](https://github.com/ImranR98/Obtainium) once per app, filter release
-titles by `Travel Buddy` or `LAN Buddy`, and turn on falling back to older
+titles by `Travel Buddy`, `LAN Buddy` or `Glucose Buddy`, and turn on falling back to older
 releases.
 
 ## Known problems on Windows

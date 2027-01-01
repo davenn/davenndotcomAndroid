@@ -5,13 +5,13 @@ name: Android apps
 # app without a change. Version numbers come from the run number, so nobody has to bump them.
 on:
   push:
-    paths: ['travelbuddy/**', 'lanbuddy/**', '.github/workflows/android.yml', '!**.md']
+    paths: ['travelbuddy/**', 'lanbuddy/**', 'glucosebuddy/**', '.github/workflows/android.yml', '!**.md']
   workflow_dispatch:
     inputs:
       app:
         description: App to release
         type: choice
-        options: [travelbuddy, lanbuddy]
+        options: [travelbuddy, lanbuddy, glucosebuddy]
         required: true
 
 concurrency:
@@ -29,6 +29,7 @@ jobs:
         include:
           - { app: travelbuddy, name: Travel Buddy }
           - { app: lanbuddy, name: LAN Buddy }
+          - { app: glucosebuddy, name: Glucose Buddy }
     env:
       APP: ${{ matrix.app }}
       NAME: ${{ matrix.name }}
