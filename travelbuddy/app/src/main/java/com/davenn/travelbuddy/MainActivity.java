@@ -34,10 +34,9 @@ public final class MainActivity extends Activity {
         super.onCreate(b);
         db = Db.get(this);
         ScrollView scroll = new ScrollView(this);
-        Ui.fitScreen(scroll);
-        col = Ui.column(this, 20);
+        col = Ui.column(this, 14);
         scroll.addView(col);
-        setContentView(scroll);
+        setContentView(Ui.screen(this, scroll));
     }
 
     @Override protected void onResume() {
@@ -71,7 +70,7 @@ public final class MainActivity extends Activity {
         for (Db.Trip t : trips) {
             LinearLayout card = Ui.card(this, col);
             Ui.text(this, card, t.name, 20, Ui.TEXT);
-            Ui.text(this, card, dates(t), 15, Ui.MUTED);
+            Ui.text(this, card, dates(t), 14, Ui.MUTED);
             StringBuilder sb = new StringBuilder();
             for (Db.Flight f : db.flights("trip = ?", t.id)) {
                 if (sb.length() > 0) sb.append('\n');
@@ -79,13 +78,13 @@ public final class MainActivity extends Activity {
                 if (!f.number.isEmpty()) sb.append("   ").append(f.number);
                 else if (f.status.equals("choose")) sb.append("   Which flight? Tap to choose");
             }
-            Ui.text(this, card, sb.toString(), 16, Ui.TEXT);
-            card.setOnClickListener(v -> startActivity(new Intent(this, TripActivity.class).putExtra("trip", t.id)));
+            Ui.text(this, card, sb.toString(), 15, Ui.TEXT);
+            Ui.tappable(this, card, v -> startActivity(new Intent(this, TripActivity.class).putExtra("trip", t.id)));
         }
         if (trips.isEmpty()) {
             LinearLayout card = Ui.card(this, col);
             Ui.text(this, card, "No trips yet", 18, Ui.TEXT);
-            Ui.text(this, card, "Your next flight will show up here a few minutes after you land.", 15, Ui.MUTED);
+            Ui.text(this, card, "Your next flight will show up here a few minutes after you land.", 14, Ui.MUTED);
         }
         LinearLayout more = Ui.card(this, col);
         Ui.button(this, more, "Map and yearly stats", v ->
@@ -99,7 +98,7 @@ public final class MainActivity extends Activity {
         List<Fix> last = db.fixes(System.currentTimeMillis() - 86_400_000, Long.MAX_VALUE);
         status += last.isEmpty() ? "No location checked in the last day" : "Last location check: "
                 + DateFormat.getDateTimeInstance(DateFormat.MEDIUM, DateFormat.SHORT).format(new Date(last.get(last.size() - 1).t));
-        Ui.text(this, more, status, 14, Ui.MUTED);
+        Ui.text(this, more, status, 13, Ui.MUTED);
     }
 
     /** Whatever is still missing, one step at a time. */
@@ -134,7 +133,7 @@ public final class MainActivity extends Activity {
             go = this::askHome;
         } else if (db.meta("token", null) == null) {
             title = "Sign in to davenn.com";
-            why = "Use your Flight Tracker account, so new trips join the flights you already logged.";
+            why = "Use your Travel Buddy account, so new trips join the flights you already logged.";
             button = "Sign in";
             go = this::askSignIn;
         } else if (db.meta("fa_key", "").isEmpty()) {
@@ -148,8 +147,8 @@ public final class MainActivity extends Activity {
         }
         LinearLayout card = Ui.card(this, col);
         Ui.text(this, card, title, 18, Ui.ACCENT);
-        Ui.text(this, card, why, 15, Ui.TEXT);
-        Ui.button(this, card, button, v -> go.run());
+        Ui.text(this, card, why, 14, Ui.TEXT);
+        Ui.go(this, card, button, v -> go.run());
     }
 
     @Override public void onRequestPermissionsResult(int code, String[] p, int[] r) {

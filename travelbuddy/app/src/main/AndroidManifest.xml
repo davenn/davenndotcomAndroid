@@ -13,7 +13,7 @@
         android:allowBackup="false"
         android:icon="@drawable/ic_launcher"
         android:label="Travel Buddy"
-        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+        android:theme="@style/App">
         <activity
             android:name="com.davenn.travelbuddy.MainActivity"
             android:exported="true">

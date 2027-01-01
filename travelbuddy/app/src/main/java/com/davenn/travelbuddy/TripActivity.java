@@ -50,9 +50,8 @@ public final class TripActivity extends Activity {
         super.onCreate(b);
         db = Db.get(this);
         LinearLayout page = Ui.column(this, 0);
-        Ui.fitScreen(page);
         android.widget.ScrollView top = new android.widget.ScrollView(this);
-        info = Ui.column(this, 20);
+        info = Ui.column(this, 14);
         top.addView(info);
         page.addView(top, new LinearLayout.LayoutParams(-1, 0, 1));
         GridView g = new GridView(this);
@@ -65,11 +64,13 @@ public final class TripActivity extends Activity {
             shareLabel();
         });
         page.addView(g, new LinearLayout.LayoutParams(-1, 0, 1));
-        share = Ui.button(this, page, "", v -> {
+        LinearLayout foot = Ui.column(this, 10);
+        page.addView(foot);
+        share = Ui.go(this, foot, "", v -> {
             if (checkSelfPermission(PHOTOS) != PackageManager.PERMISSION_GRANTED) requestPermissions(new String[] {PHOTOS}, 1);
             else share();
         });
-        setContentView(page);
+        setContentView(Ui.screen(this, page));
     }
 
     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); photos.clear(); chosen.clear(); }
@@ -90,7 +91,7 @@ public final class TripActivity extends Activity {
         trip = t.get(0);
         info.removeAllViews();
         Ui.text(this, info, trip.name, 26, Ui.TEXT);
-        Ui.text(this, info, MainActivity.dates(trip), 15, Ui.MUTED);
+        Ui.text(this, info, MainActivity.dates(trip), 14, Ui.MUTED);
         for (Db.Flight f : db.flights("trip = ?", trip.id)) {
             LinearLayout card = Ui.card(this, info);
             Ui.text(this, card, "✈  " + f.from + " → " + f.to, 18, Ui.TEXT);
@@ -98,12 +99,12 @@ public final class TripActivity extends Activity {
                     : f.status.equals("choose") ? "Which flight was it? Tap to choose"
                     : f.status.equals("unknown") ? "Flight not found. Tap to add it" : db.meta("fa_key", "").isEmpty()
                     ? "Add a FlightAware key to get the flight number" : "Looking up the flight number";
-            Ui.text(this, card, Tracker.date(this, f) + "   " + line, 15, Ui.MUTED);
-            card.setOnClickListener(v -> edit(f));
+            Ui.text(this, card, Tracker.date(this, f) + "   " + line, 14, Ui.MUTED);
+            Ui.tappable(this, card, v -> edit(f));
         }
         for (Db.Leg l : db.legs("trip = ?", trip.id)) {
             Ui.text(this, info, "Drive  " + Tracker.label(l.from) + " → " + Tracker.label(l.to) + ", about "
-                    + Math.round(l.km * 0.621371) + " miles", 15, Ui.TEXT);
+                    + Math.round(l.km * 0.621371) + " miles", 14, Ui.TEXT);
         }
         if (trip.end == 0) Ui.button(this, info, "End this trip now", v -> run(() -> Tracker.endTrip(this)));
         Ui.button(this, info, "Delete this trip", v -> new AlertDialog.Builder(this).setTitle("Delete this trip?")
@@ -167,6 +168,7 @@ public final class TripActivity extends Activity {
         share.setText(!ok ? "Find photos from this trip" : photos.isEmpty() ? "No photos from this trip yet"
                 : "Make an album from " + chosen.size() + " of " + photos.size() + " photos");
         share.setEnabled(!ok || !chosen.isEmpty());
+        share.setAlpha(share.isEnabled() ? 1f : .45f);
     }
 
     /** Camera photos from the trip's dates; near-identical shots are shown but not picked. */

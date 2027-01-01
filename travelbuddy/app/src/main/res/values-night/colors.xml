@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#0F0F0F</color>
+    <color name="surface">#171717</color>
+    <color name="surface2">#242424</color>
+    <color name="border">#1AFFFFFF</color>
+    <color name="text">#FFFFFF</color>
+    <color name="muted">#9EFFFFFF</color>
+    <color name="accent">#4B93F7</color>
+    <color name="accent_ink">#04142B</color>
+    <bool name="light">false</bool>
+</resources>
